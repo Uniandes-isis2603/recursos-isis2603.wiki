@@ -1,1 +1,3 @@
 Persistencia
+
+Asociación shared
