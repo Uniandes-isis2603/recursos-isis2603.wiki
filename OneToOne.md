@@ -4,9 +4,12 @@ En este ejemplo se tienen dos entidades Ciudad (City) y Ciudadano (Citizen). En 
 
 ![ConceptualModel](https://i.imgur.com/62VOlsG.png)
 
-En la transformación al modelo de entidades se debe dos asociaciones para representar la bidireccionalidad. Una asociación entre City y Citizen denominada major, y una asociación entre Citizen y City llamada manage.
+En la transformación al modelo de entidades se deben crear dos asociaciones para representar la bidireccionalidad: una asociación entre City y Citizen denominada _major_, y una asociación entre Citizen y City llamada _manage_.
 
-Como cada extremo tiene una cardinalidad 0..1, eso significa la anotación del extremo, en las dos asociaciones, debe ser OneToOne.
+Como cada extremo tiene una cardinalidad 0..1, eso significa que la anotación del extremo en las dos asociaciones, debe ser OneToOne.
 
-En este se ha decidido que City sea la entidad dueña de la relación. Por eso, en la asociación que aputa a ella (manage), se ha definido en propiedad mappedBy el atributo major. Es muy importante que en este caso el método FETCH sea lazy. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito.
+En este ejemplo se ha decidido que City sea la entidad dueña de la relación. Por eso, en la asociación que apunta a City (manage), se ha definido en la propiedad _mappedBy_ el valor _major_. 
 
+Es muy importante que en este caso el método FETCH sea lazy. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
+
+![Imgur](https://i.imgur.com/o5rt6DE.png)
