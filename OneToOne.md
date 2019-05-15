@@ -14,6 +14,7 @@ Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece
 
 ![Imgur](https://i.imgur.com/o5rt6DE.png)
 
+Este es el código en Java que representa a cada entidad:
 
 ```java
 @Entity
@@ -27,6 +28,7 @@ public class City extends BaseEntity implements Serializable
 
     //...
 }
+
 ```
 
 ```java
@@ -36,14 +38,15 @@ public class Citizen extends BaseEntity implements Serializable
     private String name;
     
     private String address;
-      
-    @javax.persistence.OneToOne(
+
+    @PodamExclude  
+    @OneToOne(
         mappedBy = "major",
     	fetch = FetchType.LAZY
     )
-    City manage;
+    private City manage;
 
     //...
-
 }
+
 ```
