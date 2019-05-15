@@ -1,1 +1,5 @@
-Welcome to the tutorial-back wiki!
+Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de curso.
+
+Los temas en particular son:
+
+* [Asociaciones OneToOne](OneToOne)
