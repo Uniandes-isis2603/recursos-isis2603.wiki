@@ -13,3 +13,37 @@ En este ejemplo se ha decidido que City sea la entidad dueña de la relación. P
 Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
 
 ![Imgur](https://i.imgur.com/o5rt6DE.png)
+
+
+```java
+@Entity
+public class City extends BaseEntity implements Serializable
+{
+    private String name;
+    
+    @PodamExclude
+    @OneToOne
+    private Citizen major;
+
+    //...
+}
+```
+
+```java
+@Entity
+public class Citizen extends BaseEntity implements Serializable
+{
+    private String name;
+    
+    private String address;
+      
+    @javax.persistence.OneToOne(
+        mappedBy = "major",
+    	fetch = FetchType.LAZY
+    )
+    City manage;
+
+    //...
+
+}
+```
