@@ -10,6 +10,6 @@ Como cada extremo tiene una cardinalidad 0..1, eso significa que la anotación d
 
 En este ejemplo se ha decidido que City sea la entidad dueña de la relación. Por eso, en la asociación que apunta a City (manage), se ha definido en la propiedad _mappedBy_ el valor _major_. 
 
-Es muy importante que en este caso el método FETCH sea lazy. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
+Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
 
 ![Imgur](https://i.imgur.com/o5rt6DE.png)
