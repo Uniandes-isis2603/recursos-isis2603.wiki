@@ -2,6 +2,8 @@
 
 En este ejemplo se tienen dos entidades Ciudad (City) y Ciudadano (Citizen). En el modelo conceptual se indica que una ciudad solo puede tener un ciudadano que cumple el rol de alcalde (mayor), y que un ciudadano solo puede administrar (manage) una ciudad.
 
+![alt text](https://imgur.com/a/INcGEHu) 
+
 En la transformación al modelo de entidades se debe dos asociaciones para representar la bidireccionalidad. Una asociación entre City y Citizen denominada major, y una asociación entre Citizen y City llamada manage.
 
 Como cada extremo tiene una cardinalidad 0..1, eso significa la anotación del extremo, en las dos asociaciones, debe ser OneToOne.
