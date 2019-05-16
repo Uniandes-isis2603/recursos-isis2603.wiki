@@ -28,7 +28,7 @@ public class City extends BaseEntity implements Serializable {
 
     @OneToMany(
         mappedBy = "citizen",
-    	cascade = {CascadeType.PERSIST},
+    	cascade = CascadeType.PERSIST,
     	fetch = FetchType.EAGER,
     	orphanRemoval = true
     )
