@@ -1,8 +1,8 @@
-## Asociación compartida - OneToMany/ManyToOne
+## Relación compuesta (Composite) - OneToMany/ManyToOne
 
 En este ejemplo se tienen dos entidades Ciudad (City) y Carro (Car). En el modelo conceptual se indica que en una ciudad se registran varios carros, pero que un carro solo se puede registrar en una ciudad.
 
-Nótese que la asociación de tipo shared implica que tanto ciudad como carro pueden existir independientemente. Es decir, que se puede agregar un carro sin asociarlo obligatoriamente a una ciudad; o que se puede agregar una ciudad sin carros asociados.
+Nótese que la relación de tipo shared implica que tanto ciudad como carro pueden existir independientemente. Es decir, se puede crear un carro sin asociarlo obligatoriamente a una ciudad; o se puede crear una ciudad sin asociarle ningún carro.
 
 ![ConceptualModel](https://i.imgur.com/klErtkc.png)
 
@@ -25,7 +25,7 @@ public class City extends BaseEntity implements Serializable
     
     //...
 
-    @PodamExlude
+    @PodamExclude
     @OneToMany(mappedBy = "city")
     private List<CarEntity> cars = new ArrayList<CarEntity>();
 
@@ -43,6 +43,7 @@ public class Car extends BaseEntity implements Serializable
     
     private Integer model;
     
+    @PodamExclude
     @ManyToOne
     City city;
 

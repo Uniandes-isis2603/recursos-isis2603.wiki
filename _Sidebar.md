@@ -1,6 +1,7 @@
 [Home](home)
 
 #### Persistencia
-* [Asociaciones compartidas OneToOne](OneToOne)
-* [Asociaciones compartidas OneToMany/ManyToOne](SharedOneToMany)
+* [Relaciones compartidas (Shared) OneToOne](OneToOne)
+* [Relaciones compartidas (Shared) OneToMany/ManyToOne](SharedOneToMany)
+* [Relaciones compuestas (Composite) OneToMany/ManyToOne](CompositeOneToMany)
 ------
