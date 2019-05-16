@@ -1,5 +1,6 @@
 [Home](home)
 
 #### Persistencia
-* [Asociaciones OneToOne](OneToOne)
+* [Asociaciones compartidas OneToOne](OneToOne)
+* [Asociaciones compartidas OneToMany/ManyToOne](SharedOneToMany)
 ------

@@ -2,4 +2,5 @@ Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de 
 
 Los temas en particular son:
 
-* [Asociaciones OneToOne](OneToOne)
+* [Asociaciones compartidas OneToOne](OneToOne)
+* [Asociaciones compartidas OneToMany/ManyToOne](SharedOneToMany)

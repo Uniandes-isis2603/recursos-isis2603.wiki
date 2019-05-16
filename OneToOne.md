@@ -2,7 +2,7 @@
 
 En este ejemplo se tienen dos entidades Ciudad (City) y Ciudadano (Citizen). En el modelo conceptual se indica que una ciudad solo puede tener un ciudadano que cumple el rol de alcalde (mayor), y que un ciudadano solo puede administrar (manage) una ciudad.
 
-![ConceptualModel](https://i.imgur.com/62VOlsG.png)
+![ConceptualModel](https://i.imgur.com/800dZ6a.png)
 
 En la transformación al modelo de entidades se deben crear dos asociaciones para representar la bidireccionalidad: una asociación entre City y Citizen denominada _major_, y una asociación entre Citizen y City llamada _manage_.
 
@@ -12,7 +12,7 @@ En este ejemplo se ha decidido que City sea la entidad dueña de la relación. P
 
 Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
 
-![Imgur](https://i.imgur.com/o5rt6DE.png)
+![Imgur](https://i.imgur.com/5zyEBzL.png)
 
 Este es el código en Java que representa a cada entidad:
 
