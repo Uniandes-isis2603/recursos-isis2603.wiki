@@ -1,0 +1,56 @@
+## Relación compuesta (composite) - OneToMany/ManyToOne
+
+En este ejemplo se tienen dos entidades Ciudadano (Citizen) y Licencia de conducción (DriverLicense). En el modelo conceptual se indica que en un ciudadano tiene varias licencias de conducción (una por categoría, por ejemplo), pero que una licencia de conducción solo le pertenece a un ciudadano.
+
+Nótese que la relación de tipo _composite_ implica que no es posible crear una licencia de conducción de forma aislada, sino que que debe estar asociada a un ciudadano. 
+
+![ConceptualModel](https://i.imgur.com/f3tNyMN.png)
+
+En la transformación al modelo de entidades se deben crear dos asociaciones: una asociación entre Citizen y DriverLicense denominada _driverLicences_, y una asociación entre DriverLicense y Citizen llamada _citizen_.
+
+En la asociación _driverLicences_, la cardinalidad se establece como _OneToMany_ (un ciudadano tiene varias licencias). En el atributo "Cascade" de la relación se establece el valor "PERSIST". Además, si una licencia de conducción queda "huérfana", es decir si se elimina el ciudadano al que pertenece, esta licencia también debe eliminarse, por eso se marca la opción _Orphan removal_.
+
+![EntityModel](https://i.imgur.com/u3n7Gc6.png)
+
+
+En la asociación _citize_, la cardinalidad se establece como _ManyToOne_ (varias licencias pertenecen a un ciudadano). 
+
+Este es el código en Java que representa a cada entidad:
+
+```java
+@Entity
+public class City extends BaseEntity implements Serializable {
+    private String name;
+    
+    //...
+
+    @PodamExclude
+
+    @OneToMany(
+        mappedBy = "citizen",
+    	cascade = {CascadeType.PERSIST},
+    	fetch = FetchType.EAGER,
+    	orphanRemoval = true
+    )
+    List<DriverLicense> driverLicenses = new ArrayList<DriverLicense>();
+
+    //... 
+}
+
+```
+
+```java
+@Entity
+public class DriverLicense extends BaseEntity implements Serializable {
+    private String category;
+    
+    private Date dueDate;
+        
+    @ManyToOne
+    Citizen citizen;
+
+    //...
+    
+}
+
+```

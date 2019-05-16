@@ -1,4 +1,4 @@
-## Relación compuesta (Composite) - OneToMany/ManyToOne
+## Relación compartida (shared) - OneToMany/ManyToOne
 
 En este ejemplo se tienen dos entidades Ciudad (City) y Carro (Car). En el modelo conceptual se indica que en una ciudad se registran varios carros, pero que un carro solo se puede registrar en una ciudad.
 
