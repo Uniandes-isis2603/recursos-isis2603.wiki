@@ -51,4 +51,4 @@ public class Citizen extends BaseEntity implements Serializable
 
 ```
 
-Un video con el paso a paso de la explicación puede consultarse ![en este link](https://youtu.be/XXBTwa3l8Tg)
+Un video con el paso a paso de la explicación puede consultarse [en este link](https://youtu.be/XXBTwa3l8Tg)
