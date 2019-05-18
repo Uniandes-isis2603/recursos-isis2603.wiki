@@ -31,7 +31,8 @@ public class CityEntity extends BaseEntity implements Serializable {
     	fetch = FetchType.EAGER,
     	orphanRemoval = true
     )
-    List<DriverLicenseEntity> driverLicenses = new ArrayList<DriverLicenseEntity>();
+    List<DriverLicenseEntity> driverLicenses = 
+        new ArrayList<DriverLicenseEntity>();
 
     //... 
 }
