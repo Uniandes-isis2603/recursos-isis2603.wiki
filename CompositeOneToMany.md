@@ -6,20 +6,20 @@ Nótese que la relación de tipo _composite_ implica que no es posible crear una
 
 ![ConceptualModel](https://i.imgur.com/f3tNyMN.png)
 
-En la transformación al modelo de entidades se deben crear dos asociaciones: una asociación entre Citizen y DriverLicense denominada _driverLicences_, y una asociación entre DriverLicense y Citizen llamada _citizen_.
+En la transformación al modelo de entidades se deben crear dos asociaciones: una asociación entre CitizenEntity y DriverLicenseEntity denominada _driverLicences_, y una asociación entre DriverLicenseEntity y CitizenEntity llamada _citizen_.
 
 En la asociación _driverLicences_, la cardinalidad se establece como _OneToMany_ (un ciudadano tiene varias licencias). En el atributo "Cascade" de la relación se establece el valor "PERSIST". Además, si una licencia de conducción queda "huérfana", es decir si se elimina el ciudadano al que pertenece, esta licencia también debe eliminarse, por eso se marca la opción _Orphan removal_.
 
 ![EntityModel](https://i.imgur.com/u3n7Gc6.png)
 
 
-En la asociación _citize_, la cardinalidad se establece como _ManyToOne_ (varias licencias pertenecen a un ciudadano). 
+En la asociación _citizen_, la cardinalidad se establece como _ManyToOne_ (varias licencias pertenecen a un ciudadano). 
 
 Este es el código en Java que representa a cada entidad:
 
 ```java
 @Entity
-public class City extends BaseEntity implements Serializable {
+public class CityEntity extends BaseEntity implements Serializable {
     private String name;
     
     //...
@@ -32,7 +32,7 @@ public class City extends BaseEntity implements Serializable {
     	fetch = FetchType.EAGER,
     	orphanRemoval = true
     )
-    List<DriverLicense> driverLicenses = new ArrayList<DriverLicense>();
+    List<DriverLicenseEntity> driverLicenses = new ArrayList<DriverLicenseEntity>();
 
     //... 
 }
@@ -41,13 +41,13 @@ public class City extends BaseEntity implements Serializable {
 
 ```java
 @Entity
-public class DriverLicense extends BaseEntity implements Serializable {
+public class DriverLicenseEntity extends BaseEntity implements Serializable {
     private String category;
     
     private Date dueDate;
         
     @ManyToOne
-    Citizen citizen;
+    CitizenEntity citizen;
 
     //...
     

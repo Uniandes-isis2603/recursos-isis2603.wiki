@@ -6,7 +6,7 @@ Nótese que la relación de tipo shared implica que tanto ciudad como carro pued
 
 ![ConceptualModel](https://i.imgur.com/klErtkc.png)
 
-En la transformación al modelo de entidades se deben crear dos asociaciones: una asociación entre City y Car denominada _cars_, y una asociación entre Car y City llamada _city_.
+En la transformación al modelo de entidades se deben crear dos asociaciones: una asociación entre CityEntity y CarEntity denominada _cars_, y una asociación entre CarEntity y CityEntity llamada _city_.
 
 En la asociación _cars_, la cardinalidad se establece como _OneToMany_ (una ciudad tiene registrado muchos carros). Nótese que no se define ningún tipo de propiedadad para el atributo "Cascade" de la relación, dado que cada entidad se persiste por su lado.
 
@@ -19,7 +19,7 @@ Este es el código en Java que representa a cada entidad:
 
 ```java
 @Entity
-public class City extends BaseEntity implements Serializable
+public class CityEntity extends BaseEntity implements Serializable
 {
     private String name;
     
@@ -36,7 +36,7 @@ public class City extends BaseEntity implements Serializable
 
 ```java
 @Entity
-public class Car extends BaseEntity implements Serializable
+public class CarEntity extends BaseEntity implements Serializable
 {
     
     private String plate;
@@ -45,7 +45,7 @@ public class Car extends BaseEntity implements Serializable
     
     @PodamExclude
     @ManyToOne
-    City city;
+    CityEntity city;
 
     //...
     
