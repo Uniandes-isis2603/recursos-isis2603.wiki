@@ -10,7 +10,7 @@ En la transformación al modelo de entidades se deben crear dos asociaciones: un
 
 En la asociación _cars_, la cardinalidad se establece como _OneToMany_ (una ciudad tiene registrado muchos carros). Nótese que no se define ningún tipo de propiedadad para el atributo "Cascade" de la relación, dado que cada entidad se persiste por su lado.
 
-![Imgur](https://i.imgur.com/Lo6vBPD.png)
+![Imgur](https://i.imgur.com/YlPaUjy.png)
 
 
 En la asociación _city_, la cardinalidad se establece como _ManyToOne_ (muchos carros se registran en una ciudad). 
