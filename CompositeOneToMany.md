@@ -10,8 +10,7 @@ En la transformación al modelo de entidades se deben crear dos asociaciones: un
 
 En la asociación _driverLicences_, la cardinalidad se establece como _OneToMany_ (un ciudadano tiene varias licencias). En el atributo "Cascade" de la relación se establece el valor "PERSIST". Además, si una licencia de conducción queda "huérfana", es decir si se elimina el ciudadano al que pertenece, esta licencia también debe eliminarse, por eso se marca la opción _Orphan removal_.
 
-![Imgur](https://i.imgur.com/sgsqVGX.png)
-
+<img src="https://i.imgur.com/sgsqVGX.png" width="400"/>
 
 En la asociación _citizen_, la cardinalidad se establece como _ManyToOne_ (varias licencias pertenecen a un ciudadano). 
 
