@@ -1,6 +1,6 @@
 En este video explicaré como crear dos entidades y cómo relacionarlas mediante una asociación uno a uno.
 
-En este modelo conceptual existen dos entidades Ciudad (City) y Ciudadano (Citizen). En el modelo se indica que una ciudad solo puede tener un ciudadano que cumple el rol de alcalde (mayor), y que un ciudadano solo puede administrar (manage) una ciudad.
+En este modelo conceptual existen dos clases: Ciudad (City) y Ciudadano (Citizen). En el modelo se indica que una ciudad solo puede tener un ciudadano que cumple el rol de alcalde (mayor), y que un ciudadano solo puede administrar (manage) una ciudad.
 
 La ciudad tiene dos atributos (el id, de tipo long y el nombre de tipo cadena de caracteres), mientras que ciudadano tiene tres atributos (id, de tipo long, y  nombre y dirección, ambos de tipo cadena de caracteres).
 
@@ -23,7 +23,10 @@ Ciudad extiende de BaseEntity. Esto es importante, porque BaseEntity tiene un at
 
 Creamos el atributo name, de tipo string.
 
-Luego incluimos la anotación OneToOne para el atributo mayor de tipo Citizen. Importamos los paquetes necesarios. 
+Luego incluimos la anotación OneToOne para el atributo _mayor_ de tipo Citizen. Importamos los paquetes necesarios. 
+
+Como cuando se ejecuten las pruebas unitarias no queremos que se cree un ciudadano, incluimos la anotación @PodamExclude
+
 
 Como la clase Citizen no está aun creada, vamos a crearla.
 
