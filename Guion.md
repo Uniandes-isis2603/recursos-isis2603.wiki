@@ -14,9 +14,12 @@ Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece
 
 A nivel de código, debemos ir a proyecto back, y en el paquete "entities" vamos a crear las entidades.
 
-Iniciamos creando una clase denominada City, la cual extiende de BaseEntity. Esto es importante, porque BaseEntity tiene un atributo ID que se incrementa automáticamente cada vez que se agrega un nuevo registro a la base de datos, y este atributo será heredado por la clase Ciudad. También se debe indicar que la clase implementa la interfaz Serializabe. Esto se requiere dado que los datos del objeto deben poderse convertir en un arreglo de Bytes, para ser, por ejemplo, enviados a través de la red a un cliente. 
+Iniciamos creando una clase denominada City. Anotamos esa nueva clase con @Entity
 
-Anotamos esa nueva clase con @Entity
+
+Ciudad extiende de BaseEntity. Esto es importante, porque BaseEntity tiene un atributo ID que se incrementa automáticamente cada vez que se agrega un nuevo registro a la base de datos, y este atributo será heredado por la clase Ciudad. También se debe indicar que la clase implementa la interfaz Serializabe. Esto se requiere dado que los datos del objeto deben poderse convertir en un arreglo de Bytes, para ser, por ejemplo, enviados a través de la red a un cliente. 
+
+
 
 Creamos el atributo name, de tipo string.
 

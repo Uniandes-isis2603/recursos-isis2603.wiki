@@ -12,7 +12,7 @@ En este ejemplo se ha decidido que CityEntity sea la entidad dueña de la relaci
 
 Es muy importante que en este caso el método Fetch sea LAZY. Si no se establece esa propiedad, cuando se cargan los datos de la ciudad, también se cargarían los datos del ciudadano, y con los datos del ciudadano también se cargarían los datos de la ciudad, quedando así en un loop infinito de carga de datos.
 
-![Imgur](https://i.imgur.com/3qvBF2w.png)
+![Imgur](https://i.imgur.com/yx7xgBi.png)
 
 Este es el código en Java que representa a cada entidad:
 
