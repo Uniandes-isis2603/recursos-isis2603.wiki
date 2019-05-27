@@ -1,6 +1,6 @@
 Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase de agrega en el paquete _persistente_.
 
-Toda clase en persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) son _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
+Toda clase en persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
 
 ```java
 @Stateless
@@ -115,7 +115,7 @@ public void delete(Long cityId) {
     LOGGER.log(Level.INFO, "Borrando la ciudad con id={0}", cityId);
     // Se hace uso de mismo método que esta explicado en public CityEntity find(Long id) para obtener la ciudad a borrar.
     CityEntity cityEntity = em.find(CityEntity.class, cityId);
-    /* Note que una vez obtenido el objeto desde la base de datos llamado "entity", volvemos hacer uso de un método propio del
+    /* Note que una vez obtenido el objeto desde la base de datos llamado "cityEntity", volvemos hacer uso de un método propio del
     EntityManager para eliminar de la base de datos el objeto que encontramos y queremos borrar.
     Es similar a "delete from CityEntity where id=id;" - "DELETE FROM table_name WHERE condition;" en SQL.*/
     em.remove(cityEntity);
