@@ -120,5 +120,8 @@ public void delete(Long cityId) {
     Es similar a "delete from CityEntity where id=id;" - "DELETE FROM table_name WHERE condition;" en SQL.*/
     em.remove(cityEntity);
 }
+```
+
+Referencias:
 
 [1]. http://javierferrandiz.com/?p=428
