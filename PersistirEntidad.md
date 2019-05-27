@@ -16,7 +16,7 @@ private static final Logger LOGGER = Logger.getLogger(CityPersistence.class.getN
 A continuación se incluye una anotación para definir un contexto de persistencia. Este contexto conoce la configuración de base de datos para persistir la información. También se define un administrador de entidades (EntityManager), sobre el que se harán todas las operaciones de persistencia.
 
 ```java
-@PersistenceContext(unitName = "BookStorePU")
+@PersistenceContext(unitName = "ejemploPU")
 protected EntityManager em;
 ```
 
