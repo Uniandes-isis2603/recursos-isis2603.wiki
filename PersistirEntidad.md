@@ -1,6 +1,6 @@
 Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase de agrega en el paquete _persistente_.
 
-Toda clase en persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) son _"gestionadas por un contenedor EJB (en nuestro caso, Payara) que se ocupa de inicializarlos y destruirlos. No tienen estado por lo que no tiene sentido guardar cualquier tipo de información en los atributos de un bean de esta clase, ya que no esta asegurado que se ejecute la misma instancia de bean en sucesivas llamadas a sus métodos. Lo que quiere decir, es que cada vez que el cliente ejecute un método de un bean, el contenedor puede, crear una nueva instancia del bean o hacer uso de una de las instancias del bean existentes en el pool que no tiene por que ser la misma que hubieramos usado antes. Una vez ejecutado un método del bean el contenedor puede eliminarlo del pool o mantenerlo, todo depende de la implementación del contenedor"_. [1] 
+Toda clase en persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) son _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
 
 ```java
 @Stateless
@@ -124,4 +124,4 @@ public void delete(Long cityId) {
 
 Referencias:
 
-[1]. http://javierferrandiz.com/?p=428
+[1]. https://docs.oracle.com/cd/E19798-01/821-1841/gipin/index.html
