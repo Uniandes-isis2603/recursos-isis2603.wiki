@@ -1,13 +1,15 @@
-Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase de agrega en el paquete _persistente_.
+Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad denominada _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase se agrega en el paquete _persistente_.
 
-Toda clase en persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
+Toda clase de persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
+
+Un EJB si estado se define con la anotación @Stateless
 
 ```java
 @Stateless
 public class AuthorPersistence {
 ```
 
-Luego definimos un Logger para llevar un registro de todos los enventos que ocurren cuando se ejecutan las diferentes operaciones en la persistencia. 
+Luego definimos un Logger para llevar un registro de todos los eventos que ocurren cuando se ejecutan las diferentes operaciones en la persistencia. 
 
 ```java
 private static final Logger LOGGER = Logger.getLogger(CityPersistence.class.getName());
@@ -20,7 +22,7 @@ A continuación se incluye una anotación para definir un contexto de persistenc
 protected EntityManager em;
 ```
 
-Luego, se documentan los parámetros para cada método. El siguiente es el métido _create_, el cual recibe como parámetro un CityEntity, lo persiste en la base de datos, y retona el mismo objeto que ahora tendrá un ID que ha sido definido por la base de datos. 
+Luego, se documentan los parámetros para cada método. El siguiente es el método _create_, el cual recibe como parámetro un CityEntity, lo persiste en la base de datos, y retona el mismo objeto que ahora tendrá un ID que ha sido definido por la base de datos. 
 
 ```java
 /**
