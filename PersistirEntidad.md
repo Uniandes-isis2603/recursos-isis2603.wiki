@@ -15,9 +15,7 @@ Luego definimos un Logger para llevar un registro de todos los eventos que ocurr
 private static final Logger LOGGER = Logger.getLogger(CityPersistence.class.getName());
 ```
 
-A continuación se incluye una anotación para definir un contexto de persistencia. Este contexto conoce la configuración de base de datos para persistir la información. También se define un administrador de entidades (EntityManager), sobre el que se harán todas las operaciones de persistencia.
-
-El valor del atributo unitName en la anotación @PersistenceContext se puede consultar en Netbeans en la ruta proyecto back > Other Sources > src/main/resources > META-INF > persistence.xml.
+A continuación se define un atributo de tipo _EntityManager_ el cual se encargará de realizar todas las operaciones de persistencia. Este atributo se anota con @PersistenceContext. El valor del atributo _unitName_ en la anotación se puede validar en Netbeans en la ruta proyecto back > Other Sources > src/main/resources > META-INF > persistence.xml.
 
 ```java
 @PersistenceContext(unitName = "ejemploPU")
