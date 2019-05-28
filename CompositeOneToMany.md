@@ -18,7 +18,7 @@ Este es el código en Java que representa a cada entidad:
 
 ```java
 @Entity
-public class CityEntity extends BaseEntity implements Serializable {
+public class CitizenEntity extends BaseEntity implements Serializable {
     private String name;
     
     //...
