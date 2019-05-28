@@ -1,4 +1,4 @@
-Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad denominada _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase se agrega en el paquete _persistente_.
+Para persistir una entidad se requiere crear una nueva clase. Para este ejemplo persistiremos la entidad denominada _CityEntity_, por tanto creamos la clase _CityPersistence_. Esta clase se agrega en el paquete _persistence_.
 
 Toda clase de persistencia debe definirse como un EJB si estado (Stateless). Esto es importante, ya que estos Beans (clases) _"no mantienen un estado de conversación con el cliente. Cuando un cliente invoca los métodos de un bean sin estado, las variables de instancia del bean pueden contener un estado específico para ese cliente, pero solo durante la invocación. Cuando el método finaliza, el estado específico del cliente no debe mantenerse. Sin embargo, los clientes pueden cambiar el estado de las variables de instancia en beans sin estado agrupados, y este estado se mantiene en la siguiente invocación del bean sin estado agrupado"_. [1] 
 
@@ -16,6 +16,8 @@ private static final Logger LOGGER = Logger.getLogger(CityPersistence.class.getN
 ```
 
 A continuación se incluye una anotación para definir un contexto de persistencia. Este contexto conoce la configuración de base de datos para persistir la información. También se define un administrador de entidades (EntityManager), sobre el que se harán todas las operaciones de persistencia.
+
+El valor del atributo unitName en la anotación @PersistenceContext se puede consultar en Netbeans en la ruta proyecto back > Other Sources > src/main/resources > META-INF > persistence.xml.
 
 ```java
 @PersistenceContext(unitName = "ejemploPU")
