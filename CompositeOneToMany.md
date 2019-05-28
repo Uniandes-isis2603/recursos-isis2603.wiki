@@ -30,7 +30,7 @@ public class CitizenEntity extends BaseEntity implements Serializable {
     	fetch = FetchType.EAGER,
     	orphanRemoval = true
     )
-    List<DriverLicenseEntity> driverLicenses = 
+    private List<DriverLicenseEntity> driverLicenses = 
         new ArrayList<DriverLicenseEntity>();
 
     //... 
@@ -47,7 +47,7 @@ public class DriverLicenseEntity extends BaseEntity implements Serializable {
     
     @PodamExclude
     @ManyToOne
-    CitizenEntity citizen;
+    private CitizenEntity citizen;
 
     //...
     

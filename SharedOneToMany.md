@@ -44,7 +44,7 @@ public class CarEntity extends BaseEntity implements Serializable
     
     @PodamExclude
     @ManyToOne
-    CityEntity city;
+    private CityEntity city;
 
     //...
     
