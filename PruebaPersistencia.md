@@ -1,6 +1,6 @@
 ### Prueba de persistencia
 
-Para realizar la prueba de persistencia, se debe crear una nueva clase, en este caso la clase CityPersistenceTest, la cual se agrega al paquete Test/Persistence.
+Para realizar la prueba de persistencia, se debe crear una nueva clase, en este caso la clase _CityPersistenceTest_, la cual se agrega al paquete _Test/Persistence_.
 
 Se inicia anotando la clase con `@RunWith(Arquillian.class)`
 
@@ -30,10 +30,10 @@ El siguiente paso es definir un manejador para la transacción:
 UserTransaction utx;
 ```
 
-Para la carga inicial de los datos, se define una lista de entidades:
+Para la carga inicial de los datos, se define una lista auxiliar de entidades:
 
 ```java
-private List<AuthorEntity> data = new ArrayList<>();
+private List<CityEntity> data = new ArrayList<>();
 ```
 
 Luego, se incluye un método _createDeployment_ que se encargará de hacer el despliegue de la aplicación. Este método se debe anotar con _@Deployment_.
@@ -48,7 +48,7 @@ public static JavaArchive createDeployment() {
             .addAsManifestResource("META-INF/beans.xml", "beans.xml");
 }
 ```
-Antes de ejecutar la prueba se requiere iniciar la transacción, limpiar los datos que puedan existir en la tabla _CityEntity_, insertar unos datos de prueba y hacer commit a la transacción. Para ello se incluye un método _configTest_, anotado con _@Before_.
+Antes de ejecutar la prueba se requiere iniciar una transacción, limpiar los datos que puedan existir en la tabla _CityEntity_, insertar datos de prueba y hacer _commit_ a la transacción. Para ello se incluye un método _configTest_, anotado con _@Before_.
 
 ```java
 @Before
@@ -92,7 +92,7 @@ private void insertData() {
 ```
 A continuación se definen las pruebas para crear una ciudad, obtener la lista de ciudades, consultar los datos de una ciudad en particular, actualizar una ciudad y eliminar una ciudad.
 
-En la creación de una nueva ciudad se debe garantizar que el resultado de la persistencia de la entidad no sea null, y que cuando se consulte esa nueva entidad creada exista un resultado en la base de datos, y que el atributo nombre de la entidad creada con la persistida sea el mismo.
+En la creación de una nueva ciudad se debe garantizar (i) que el resultado de la persistencia de la entidad no sea null, (ii) que cuando se consulte esa nueva entidad creada exista un resultado en la base de datos, y (iii) que el atributo _name_ de la entidad creada con la entidad persistida sea el mismo.
 
 ```java
 @Test
@@ -109,7 +109,7 @@ public void createCityTest() {
 }
 ```
 
-Para la consulta de todos los autores, se llama al método _findAll_ de la persistencia. Lo primero que debe comprobarse es que el tamaño de la lista auxiliar sea igual al tamaño de la lista devuelto por la persistencia. Luego se comprueba que cada item de la lista auxiliar tenga su correspondiente en la persistencia. 
+Para la consulta de todos los autores, se llama al método _findAll_ de la persistencia. Lo primero que debe comprobarse es que el tamaño de la lista auxiliar sea igual al tamaño de la lista devuelto por la persistencia. Luego se comprueba que cada item de la lista auxiliar tenga su equivalente en la persistencia. 
 
 ```java
 /**
