@@ -13,5 +13,9 @@
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
+------
+
+#### Lógica
+* [Lógica](Logica)
 
 
