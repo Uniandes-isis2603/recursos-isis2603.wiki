@@ -77,7 +77,7 @@ public CityEntity find(Long cityId) {
     el tipo de la clase y el objeto que nos hara el filtro en la base de datos en este caso el "id"
     Suponga que es algo similar a "select * from CityEntity where id=id;" - "SELECT * FROM table_name WHERE condition;" en SQL.
     */
-    return em.find(AuthorEntity.class, authorsId);
+    return em.find(CityEntity.class, authorsId);
 }
 ```
 
@@ -123,6 +123,9 @@ public void delete(Long cityId) {
     em.remove(cityEntity);
 }
 ```
+
+Un video con el paso a paso de la explicación puede consultarse [en este link](https://youtu.be/_ZzV8FOq-yU)
+
 
 Referencias:
 
