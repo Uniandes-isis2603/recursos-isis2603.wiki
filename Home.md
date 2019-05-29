@@ -9,6 +9,7 @@ Los temas en particular son:
 
 #### Persistencia
 * [Persistir una entidad](PersistirEntidad)
+* [Probar la persistencia](PruebaPersistencia)
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
