@@ -17,5 +17,3 @@
 
 #### Lógica
 * [Lógica](Logica)
-
-
