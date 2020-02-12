@@ -1,6 +1,6 @@
 ### Prueba lógica
 
-Para realizar la prueba de lógica, se debe crear una nueva clase, en este caso la clase _CityLogicTest_, la cual se agrega al paquete _Test/Logic_.
+Para realizar la prueba de la lógica, se debe crear una nueva clase, en este caso la clase `CityLogicTest`, la cual se agrega al paquete `Test/Logic`.
 
 Se inicia anotando la clase con `@RunWith(Arquillian.class)`
 
@@ -9,11 +9,11 @@ Se inicia anotando la clase con `@RunWith(Arquillian.class)`
 public class CityLogicTest 
 ```
 
-A continuación se debe hacer uso de una inyección de dependencia de la clase _CityLogic_. Eso se realiza para dejar que el contenedor de EJB sea quien se encargue del ciclo de vida del objeto.
+A continuación se debe hacer uso de una inyección de dependencia de la clase `CityLogic`. Eso se realiza para dejar que el contenedor de EJB sea quien se encargue del ciclo de vida del objeto.
 
 ```java
 @Inject
-private CityLogic cityLogic ;
+private CityLogic cityLogic;
 ```
 
 Luego se define el entity manager:
@@ -36,7 +36,7 @@ Para la carga inicial de los datos, se define una lista auxiliar de entidades:
 private List<CityEntity> data = new ArrayList<>();
 ```
 
-Luego, se incluye un método _createDeployment_ que se encargará de hacer el despliegue de la aplicación. Este método se debe anotar con _@Deployment_.
+Luego, se incluye un método `createDeployment` que se encargará de hacer el despliegue de la aplicación. Este método se debe anotar con `@Deployment`.
 
 ```java
 @Deployment
@@ -49,7 +49,7 @@ public static JavaArchive createDeployment() {
             .addAsManifestResource("META-INF/beans.xml", "beans.xml");
 }
 ```
-Antes de ejecutar la prueba se requiere iniciar una transacción, limpiar los datos que puedan existir en la tabla _CityEntity_, insertar datos de prueba y hacer _commit_ a la transacción. Para ello se incluye un método _configTest_, anotado con _@Before_.
+Antes de ejecutar la prueba se requiere iniciar una transacción, limpiar los datos que puedan existir en la tabla `CityEntity`, insertar datos de prueba y hacer `commit` a la transacción. Para ello se incluye un método `configTest`, anotado con `@Before`.
 
 ```java
 @Before
