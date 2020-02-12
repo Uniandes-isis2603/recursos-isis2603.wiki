@@ -1,5 +1,3 @@
-### Relaciones shared en la lógica
-
 Tomando como referencia el ejemplo usado en la [persistencia](OneToOne), se tienen dos entidades: Ciudad (`City`) y Ciudadano (`Citizen`). Ambas entidades están relacionadas por una asociación compartida OneToOne. Las entidades son independientes y los objetos se crean individualmente, entonces, necesitamos un método en la lógica que nos permita asociar una ciudad y un ciudadano o también, podría ser un método que nos permita asociar un ciudadano con una ciudad. Esta decisión dependerá del diseño de la aplicación. 
 
 #### Agregar un ciudadano a una ciudad
