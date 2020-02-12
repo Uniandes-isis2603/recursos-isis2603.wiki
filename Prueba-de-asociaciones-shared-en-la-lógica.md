@@ -1,5 +1,3 @@
-### Prueba de asociaciones en la lógica
-
 Para probar las asociaciones, vamos a modificar la clase `CityLogicTest` para agregar el método `addCitizen`.
 
 ```java
