@@ -43,6 +43,8 @@ public class CitizenEntity extends BaseEntity implements Serializable {
 public class DriverLicenseEntity extends BaseEntity implements Serializable {
     private String category;
     
+    @Temporal(TemporalType.DATE)
+    @PodamStrategyValue(DateStrategy.class)
     private Date dueDate;
     
     @PodamExclude
