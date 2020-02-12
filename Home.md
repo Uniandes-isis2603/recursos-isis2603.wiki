@@ -3,13 +3,13 @@ Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de 
 Los temas en particular son:
 
 #### Entidades y relaciones
-* [Relaciones compartidas (Shared) OneToOne](OneToOne)
-* [Relaciones compartidas (Shared) OneToMany/ManyToOne](SharedOneToMany)
-* [Relaciones compuestas (Composite) OneToMany/ManyToOne](CompositeOneToMany)
+* [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
+* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
+* [Relaciones compuestas (Composite) OneToMany/ManyToOne](Relación-compuesta-(composite)---OneToMany-ManyToOne)
 
 #### Persistencia
-* [Persistir una entidad](PersistirEntidad)
-* [Probar la persistencia](PruebaPersistencia)
+* [Persistir una entidad](Persistir-una-entidad)
+* [Probar la persistencia](Probar-la-persistencia)
 
 #### Lógica
 * [Lógica](Logica)

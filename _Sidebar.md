@@ -1,14 +1,15 @@
 [Home](home)
 
+
 #### Entidades y relaciones
-* [Relaciones compartidas (shared) OneToOne](OneToOne)
-* [Relaciones compartidas (shared) OneToMany/ManyToOne](SharedOneToMany)
-* [Relaciones compuestas (composite) OneToMany/ManyToOne](CompositeOneToMany)
+* [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
+* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
+* [Relaciones compuestas (Composite) OneToMany/ManyToOne](Relación-compuesta-(composite)---OneToMany-ManyToOne)
 ------
 
 #### Persistencia
-* [Persistir una entidad](PersistirEntidad)
-* [Probar la persistencia](PruebaPersistencia)
+* [Persistir una entidad](Persistir-una-entidad)
+* [Probar la persistencia](Probar-la-persistencia)
 ------
 
 #### Lógica
@@ -18,12 +19,8 @@
 * [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociaciones)
 * [Asociaciones _composite_ en la lógica ](RelacionesCompositeLogica)
 * [Prueba de asociaciones _shared_ en la lógica](Prueba-Logica-Asociaciones-Composite)
-
-
 ------
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
 ------
-
-
