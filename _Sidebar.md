@@ -13,8 +13,8 @@
 
 #### Lógica
 * [Lógica](Logica)
-* [Asociaciones en la lógica](RelacionesLogica)
 * [Prueba de la lógica](PruebaLogica)
+* [Asociaciones en la lógica](RelacionesLogica)
 * [Prueba de asociaciones en la lógica](PruebaLogicaAsociaciones)
 ------
 
