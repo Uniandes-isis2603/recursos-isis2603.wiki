@@ -17,7 +17,7 @@ Los temas en particular son:
 * [Asociaciones _shared_ en la lógica ](RelacionesLogica)
 * [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociaciones)
 * [Asociaciones _composite_ en la lógica ](RelacionesCompositeLogica)
-* [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociacionesComposite)
+* [Prueba de asociaciones _shared_ en la lógica](Prueba-Logica-Asociaciones-Composite)
 
 #### Casos de uso
 * [Casos de uso](CasoUso)

@@ -4,7 +4,7 @@ Tomando como referencia el ejemplo usado en la [persistencia](OneToOne), se tien
 
 #### Agregar un ciudadano a una ciudad
 
-Vamos a super que nuestro método es asociar un ciudadano con una ciudad. En la clase de la lógica de la ciudad (`CityLogic`) se agrega un método `addCitizen` que recibe los dos ids, ciudadano y ciudad, como parámetros. Lo primero que hace el método es buscar el ciudadano y la ciudad correspondientes, para que estos objetos queden en el `contexto de persistencia`.  
+Vamos a super que nuestro decisión de diseño es asociar un ciudadano con una ciudad. En la clase de la lógica de la ciudad (`CityLogic`) se agrega un método `addCitizen` que recibe los dos ids (ciudadano y ciudad) como parámetros. Lo primero que hace el método es buscar el ciudadano y la ciudad correspondientes, para que estos objetos queden en el `contexto de persistencia`.  
 
 ```java
 public CityEntity addCitizen(Long citizenId, Long cityId ) {
@@ -13,7 +13,7 @@ public CityEntity addCitizen(Long citizenId, Long cityId ) {
     //...
 }
 ```
-Sabemos que cualquier modificación de estos objetos se persistirá automáticamente. Sin embargo, debemos saber en cuál de los dos objetos se crea la asociación. Para esto debemos tener en cuenta en cuál entidad está indicado el atributo `mappedBy` en la anotación `@OneToOne`.
+Sabemos que cualquier modificación de estos objetos se persistirá automáticamente en la base de datos. Sin embargo, debemos saber en cuál de los dos objetos se crea la asociación. Para esto debemos tener en cuenta en cuál entidad está indicado el atributo `mappedBy` de la anotación `@OneToOne`.
 
 ```java
 @Entity
@@ -51,13 +51,13 @@ public CityEntity addCitizen(Long citizenId, Long cityId ) {
 }
 ```
 
-Como dijimos que, debido al atributo `mappedBy` de la anotación `OneToOne`, será siempre la entidad `City` la que se encargue de agregar el `Citizen`, usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`. 
+Como dijimos que, debido al atributo `mappedBy` de la anotación `OneToOne`, será siempre la entidad `City` la que se encargue de agregar el `Citizen`. Por eso  usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`. 
 
 Finalmente, el método retorna la ciudad que tendrá asociado el ciudadano que hace las veces de alcalde. Note que no hay necesidad de hacer una actualización explícita en la base de datos, gracias a que los objetos están en el contexto de persistencia. 
 
 #### Agregar una ciudad a un ciudadano
 
-Modificar la clase _CitizenLogic_ y agregar un método _addCity_
+Con esta decisión de diseño se debe modificar la clase `CitizenLogic` y agregar un método `addCity`.
 
 ```java
 public CitizenEntity addCity(Long citizenId, Long cityId ) {
