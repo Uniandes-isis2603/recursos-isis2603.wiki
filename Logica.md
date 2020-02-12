@@ -8,6 +8,9 @@ La lógica es la capa encargada de:
 
 Todas las clases encargadas de procesar la lógica serán EJB sin estado, por tanto se anotan con _@Stateless_.
 
+En este ejemplo, haremos la lógica de la clase _City, por tanto se creará una nueva clase CityLogic.
+
+
 ```java
 @Stateless
 public class CityLogic
