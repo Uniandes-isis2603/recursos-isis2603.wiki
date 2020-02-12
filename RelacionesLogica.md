@@ -72,9 +72,10 @@ public CitizenEntity addCity(Long citizenId, Long cityId ) {
 En este método se está indicando que a un ciudadano se le va a asignar una ciudad. No obstante, note que es el mismo código del caso anterior. Es decir, es la entidad `City` la que se encarga de agregar el `Citizen` porque no tiene el `mappedBy`. Por esa razón usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`.
 
 
-#### Estrategia 3
+#### Separación de responsabilidades
 
-Crear una nueva clase que se encarge de validar la lógica de las asociaciones. Por tanto se podria crear una clase denominada `CityCitizenLogic` que contenga el método `addCitizen`, o una clase `CitizenCityLogic` que contenga el método `addCity`. Recuerde que en cualquiera de las estrategias usadas, es la entidad `City` la que se encarga de agregar el `Citizen`.
+Si en nuestra aplicación nos damos cuenta que la manipulación de la asociación requiere de distintos servicios, es más conveniente crear una clase de lógica solo para estos métodos. 
+Es decir, crear una nueva clase que se encargue de validar la lógica de las asociaciones. Por tanto se podría crear una clase denominada `CityCitizenLogic` que contenga el método `addCitizen`, o una clase `CitizenCityLogic` que contenga el método `addCity`. Recuerde que en cualquiera de las estrategias usadas, es la entidad `City` la que se encarga de agregar el `Citizen`.
 
 
 
