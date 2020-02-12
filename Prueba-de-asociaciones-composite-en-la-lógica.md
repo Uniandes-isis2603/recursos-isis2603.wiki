@@ -1,5 +1,3 @@
-### Prueba de asociaciones composite en la lógica
-
 Para probar las asociaciones, vamos a modificar la clase `DriverLicenseLogicTest` para agregar el método `createLicenseTest`.
 
 ```java
