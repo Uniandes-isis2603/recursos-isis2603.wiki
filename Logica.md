@@ -1,14 +1,14 @@
-### Lógica
+### Lógica Entidad Individual
 
 La lógica es la capa encargada de:
 
 * Realizar la conexión entre la API y la persistencia; 
 * Analizar las reglas de negocio
-* Crear las asociaciones entre las clases.
+* Crear las asociaciones entre las entidades.
 
 Todas las clases encargadas de procesar la lógica serán EJB sin estado, por tanto se anotan con _@Stateless_.
 
-En este ejemplo, haremos la lógica de la clase _City, por tanto se creará una nueva clase CityLogic.
+En este ejemplo, haremos la lógica de la clase _City_, por tanto se creará una nueva clase CityLogic.
 
 
 ```java
@@ -16,24 +16,26 @@ En este ejemplo, haremos la lógica de la clase _City, por tanto se creará una 
 public class CityLogic
 ```
 
-Se incluye un Logger para registar los eventos.
+Se incluye un Logger para registrar los eventos.
 
 ```java
 private static final Logger LOGGER = Logger.getLogger(CityLogic.class.getName());
 ```
 
-También debe crease una inyección de dependencias de la persistencia.
+También debe crear una inyección de dependencias de la persistencia.
 
 ```java
 @Inject
 private CityPersistence cityPersistence;
 ```
 
-Para cada una de las operaciones en persistencia se debe crear un método en la lógica.
+Para cada una de las operaciones en persistencia se debe crear un método en la lógica cuya responsabilidad es, entre otras cosas, delegarlo a la persistencia. 
+
+En los métodos de crear y actualizar se deben validar las reglas de negocio. En algunos casos, también se deben validar reglas de negocio al borrar.
 
 #### Crear ciudad
 
-El método para crear ciudad recibe una entidad, y retorna una nueva entidad la cual contiene el id generado por la base de datos. En este método también se comprueba una regla de negocio en la que se garantiza que no se puedan crear dos ciudades con el mismo nombre. Si esto llega a suceder, se lanza una excepción.
+El método para crear ciudad recibe una entidad, y retorna una nueva entidad la cual contiene el `id` generado por la base de datos. En este método también se comprueba una regla de negocio en la que se garantiza que no se puedan crear dos ciudades con el mismo nombre. Si esto llega a suceder, se lanza una excepción con el mensaje adecuado que será utilizado para describirle al usuario el problema. 
 
 ```java
 /**
@@ -45,11 +47,22 @@ El método para crear ciudad recibe una entidad, y retorna una nueva entidad la 
 
 public CityEntity createCity(CityEntity cityEntity) throws BusinessLogicException{
     LOGGER.log(Level.INFO, "Inicia proceso de creación de la ciudad");
-    if(cityPersistence.findByName(cityEntity.getName()) != null){
+    if (cityPersistence.findByName(cityEntity.getName()) != null){
         throw new BusinessLogicException ("Ya existe una ciudad con el nombre " + city.getName());
     }
     CityEntity newCityEntity = cityPersistence.create(cityEntity);
     LOGGER.log(Level.INFO, "Termina proceso de creación de la ciudad");
+    return newCityEntity;
+}
+```
+
+#### Actualizar una ciudad
+
+```java
+public CityEntity updateCity(Long cityId, CityEntity cityEntity) {
+    LOGGER.log(Level.INFO, "Inicia proceso de actualizar la ciudad con id = {0}", cityId);
+    CityEntity newCityEntity = cityPersistence.update(cityEntity);
+    LOGGER.log(Level.INFO, "Termina proceso de actualizar la ciudad con id = {0}", cityId);
     return newCityEntity;
 }
 ```
@@ -77,16 +90,7 @@ public CityEntity getCity(Long cityId) {
     return cityEntity;
 }
 ```
-#### Actualizar una ciudad
 
-```java
-public CityEntity updateCity(Long cityId, CityEntity cityEntity) {
-    LOGGER.log(Level.INFO, "Inicia proceso de actualizar la ciudad con id = {0}", cityId);
-    CityEntity newCityEntity = cityPersistence.update(cityEntity);
-    LOGGER.log(Level.INFO, "Termina proceso de actualizar la ciudad con id = {0}", cityId);
-    return newCityEntity;
-}
-```
 
 #### Borrar una ciudad
 
