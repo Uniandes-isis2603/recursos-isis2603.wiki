@@ -6,7 +6,7 @@ Un EJB si estado se define con la anotación @Stateless
 
 ```java
 @Stateless
-public class AuthorPersistence {
+public class CityPersistence {
 ```
 
 Luego definimos un Logger para llevar un registro de todos los eventos que ocurren cuando se ejecutan las diferentes operaciones en la persistencia. 
@@ -77,7 +77,7 @@ public CityEntity find(Long cityId) {
     el tipo de la clase y el objeto que nos hara el filtro en la base de datos en este caso el "id"
     Suponga que es algo similar a "select * from CityEntity where id=id;" - "SELECT * FROM table_name WHERE condition;" en SQL.
     */
-    return em.find(CityEntity.class, authorsId);
+    return em.find(CityEntity.class, cityId);
 }
 ```
 
@@ -113,7 +113,6 @@ El siguiente método se encaga de borrar una ciudad de la base de datos:
 */
 
 public void delete(Long cityId) {
-
     LOGGER.log(Level.INFO, "Borrando la ciudad con id={0}", cityId);
     // Se hace uso de mismo método que esta explicado en public CityEntity find(Long id) para obtener la ciudad a borrar.
     CityEntity cityEntity = em.find(CityEntity.class, cityId);
@@ -121,6 +120,36 @@ public void delete(Long cityId) {
     EntityManager para eliminar de la base de datos el objeto que encontramos y queremos borrar.
     Es similar a "delete from CityEntity where id=id;" - "DELETE FROM table_name WHERE condition;" en SQL.*/
     em.remove(cityEntity);
+}
+```
+El siguiente método se encaga de buscar una ciudad por nombre:
+
+```java
+/**
+    * Busca una ciudad en la base de datos recibiendo como argumento el nombre de
+    * la ciudad
+    *
+    * @param name: el nombre de la ciudad a buscar.
+*/
+
+public CityEntity findByName(String name) {
+    LOGGER.log(Level.INFO, "Consultando ciudades por nombre ", name);
+    // Se crea un query para buscar ciudades con el nombre que recibe el método como argumento. ":name" es un placeholder que debe ser remplazado
+    TypedQuery query = em.createQuery("Select e From CityEntity e where e.name = :name", CityEntity.class);
+    // Se remplaza el placeholder ":isbn" con el valor del argumento 
+    query = query.setParameter("name", name);
+    // Se invoca el query se obtiene la lista resultado
+    List<CityEntity> sameName = query.getResultList();
+    CityEntity result;
+    if (sameName == null) {
+        result = null;
+    } else if (sameName.isEmpty()) {
+        result = null;
+    } else {
+        result = sameName.get(0);
+    }
+    LOGGER.log(Level.INFO, "Saliendo de consultar ciudades por nombre ", name);
+    return result;
 }
 ```
 

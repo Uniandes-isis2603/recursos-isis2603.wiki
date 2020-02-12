@@ -16,3 +16,4 @@ Los temas en particular son:
 
 #### Lógica
 * [Lógica](Logica)
+* [Asociaciones en la lógica](RelacionesLogica)
