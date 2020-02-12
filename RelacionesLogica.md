@@ -42,9 +42,11 @@ public CityEntity addCitizen(Long citizenId, Long cityId ) {
 }
 ```
 
-El método anterior recibe como parámetros los IDs del ciudadano y de la ciudad. Luego, se busca la ciudad y el ciudadano que correspondan con los parámetros del método. 
+El método anterior recibe como parámetros los IDs del ciudadano y de la ciudad y los busca en la base de datos. 
 
-Como dijimos que será siempre la entidad `City` la que se encargue de agregar el `Citizen`, usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`.
+Como dijimos que, debido al atributo `mappedBy` de la anotación `OneToOne`, será siempre la entidad `City` la que se encargue de agregar el `Citizen`, usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`. 
+
+Finalmente, el método retorna la ciudad que tendrá asociado el ciudadano que hace las veces de alcalde. 
 
 #### Estrategia 2
 
@@ -60,12 +62,16 @@ public CitizenEntity addCity(Long citizenId, Long cityId ) {
     return citizenPersistence.find(citizenId);
 }
 ```
-A pesar de que el método se llama addCity, la entidad `City` es la que se encargue de agregar el `Citizen`. Por esa razón usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`.
+En este método se está indicando que a un ciudadano se le va a asignar una ciudad. No obstante, tenga en cuenta que es la entidad `City` la que se encarga de agregar el `Citizen`. Por esa razón usamos el médodo `cityEntity.setMayor()`, pasándole como parámetro `citizenEntity`.
 
 
 #### Estrategia 3
 
-Crear una clase que se encarge de validar la lógica de las asociaciones. Por tanto se podria crear una clase denominada `CityCitizenLogic` que contenga el método `addCitizen`, o una clase `CitizenCityLogic` que contenga el método `addCity`. Recuerde que en cualquiera de las estrategias usadas, es la entidad City la que se encarga de agregar el Citizen 
+Crear una nueva clase que se encarge de validar la lógica de las asociaciones. Por tanto se podria crear una clase denominada `CityCitizenLogic` que contenga el método `addCitizen`, o una clase `CitizenCityLogic` que contenga el método `addCity`. Recuerde que en cualquiera de las estrategias usadas, es la entidad `City` la que se encarga de agregar el `Citizen`.
+
+
+
+
 
 
 
