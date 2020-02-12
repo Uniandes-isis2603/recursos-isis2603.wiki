@@ -1,19 +1,19 @@
-### Relaciones en la lógica
+### Relaciones shared en la lógica
 
 Tomando como referencia el ejemplo usado en la persistencia, se tienen dos entidades: Ciudad (`City`) y Ciudadano (`Citizen`). Ambas entidades están relacionadas por una asociación compartida OneToOne. Las entidades son independientes y los objetos se crean individualmente, entonces, necesitamos un método en la lógica que nos permita asociar una ciudad y un ciudadano o también, podría ser un método que nos permita asociar un ciudadano con una ciudad. Esta decisión dependerá del diseño de la aplicación. 
 
 #### Agregar un ciudadano a una ciudad
 
-Vamos a super que nuestro método es asociar un ciudadano con una ciudad. En la clase de la lógica del la ciudad (`City`) se agrega un método `addCitizen` que recibe los dos ids, ciudadano y ciudad, como parámetro. Lo primero que hace el método es buscar el ciudadano y la ciudad correspondientes, para que estos objetos queden en el `contexto de persistencia`.  
+Vamos a super que nuestro método es asociar un ciudadano con una ciudad. En la clase de la lógica de la ciudad (`CityLogic`) se agrega un método `addCitizen` que recibe los dos ids, ciudadano y ciudad, como parámetros. Lo primero que hace el método es buscar el ciudadano y la ciudad correspondientes, para que estos objetos queden en el `contexto de persistencia`.  
 
 ```java
 public CityEntity addCitizen(Long citizenId, Long cityId ) {
     CityEntity cityEntity = cityPersistence.find(cityId);
     CitizenEntity citizenEntity = citizenPersistence.find(citizenId);...
-    ...
+    //...
 }
 ```
-Sabemos que cualquier modificación de estso objetos se persistirá automáticamente. Sin embargo, debemos saber en cuál de los dos objetos se crea la asociación. Para  esto debemos tener en cuenta en cuál entidad está indicado el atributo `mappedBy` en la anotación `@OneToOne`.
+Sabemos que cualquier modificación de estos objetos se persistirá automáticamente. Sin embargo, debemos saber en cuál de los dos objetos se crea la asociación. Para esto debemos tener en cuenta en cuál entidad está indicado el atributo `mappedBy` en la anotación `@OneToOne`.
 
 ```java
 @Entity

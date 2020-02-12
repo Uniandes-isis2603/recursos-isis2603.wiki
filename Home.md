@@ -14,8 +14,10 @@ Los temas en particular son:
 #### Lógica
 * [Lógica](Logica)
 * [Prueba de la lógica](PruebaLogica)
-* [Asociaciones en la lógica](RelacionesLogica)
-* [Prueba de asociaciones en la lógica](PruebaLogicaAsociaciones)
+* [Asociaciones _shared_ en la lógica ](RelacionesLogica)
+* [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociaciones)
+* [Asociaciones _composite_ en la lógica ](RelacionesCompositeLogica)
+* [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociacionesComposite)
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
