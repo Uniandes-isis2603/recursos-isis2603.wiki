@@ -13,9 +13,9 @@ public void addCitizen() throws BusinessLogicException {
 }
 ```
 
-En este método se crea una nueva ciudad (newCity). Luego se llama al método addCitizen de la lógica que recibe como parámetros los IDs del ciudadano y de la ciudad.
+En este método se crea una nueva ciudad (`newCity`). Luego se llama al método `addCitizen `de la lógica que recibe como parámetros los IDs del ciudadano y de la ciudad.
 
-Tenga en cuenta que el objeto citizen se creó previamente en el método inserData(), el cual se ejecuta antes de inciar los tests.
+Tenga en cuenta que el objeto citizen se creó previamente en el método `insertData()`, el cual se ejecuta antes de iniciar los tests.
 
 ```java
 public void insertData() {
@@ -34,7 +34,7 @@ public void insertData() {
 
 ### Mejorar la prueba
 
-Luego de agregar el ciudadano a la ciudad, se puede probar si los atributos del ciudadano (id, nombre y dirección) que quedó asociado con la ciudad son los mismos del ciudadano que se creó previamente. Para eso incluya las siguientes líneas en el método addCitizen:
+Luego de agregar el ciudadano a la ciudad, se puede probar si los atributos del ciudadano (id, nombre y dirección) que quedó asociado con la ciudad son los mismos del ciudadano que se creó previamente. Para eso incluya las siguientes líneas en el método `addCitizen`:
 
 ```java
 CitizenEntity newCitizen = cityLogic.getCity(newCity.getId()).getMayor();
