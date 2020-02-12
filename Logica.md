@@ -2,13 +2,13 @@
 
 La lógica es la capa encargada de:
 
-* Realizar la conexión entre la API y la persistencia; 
+* Realizar la conexión entre la API y la persistencia
 * Analizar las reglas de negocio
 * Crear las asociaciones entre las entidades.
 
-Todas las clases encargadas de procesar la lógica serán EJB sin estado, por tanto se anotan con _@Stateless_.
+Todas las clases encargadas de procesar la lógica serán EJB sin estado, por tanto se anotan con `@Stateless`.
 
-En este ejemplo, haremos la lógica de la clase _City_, por tanto se creará una nueva clase CityLogic.
+En este ejemplo, haremos la lógica de la clase `City`, por tanto se creará una nueva clase `CityLogic`.
 
 
 ```java
@@ -16,7 +16,7 @@ En este ejemplo, haremos la lógica de la clase _City_, por tanto se creará una
 public class CityLogic
 ```
 
-Se incluye un Logger para registrar los eventos.
+Se incluye un `Logger` para registrar los eventos.
 
 ```java
 private static final Logger LOGGER = Logger.getLogger(CityLogic.class.getName());
