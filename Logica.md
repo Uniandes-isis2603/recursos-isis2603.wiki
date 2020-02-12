@@ -24,7 +24,7 @@ private CityPersistence cityPersistence;
 
 Para cada una de las operaciones en persistencia se debe crear un método en la lógica.
 
-En este caso, se ejemplificará el método _createCity_.
+#### Crear ciudad
 
 El método para crear ciudad recibe una entidad, y retorna una nueva entidad la cual contiene el id generado por la base de datos. En este método también se comprueba una regla de negocio en la que se garantiza que no se puedan crear dos ciudades con el mismo nombre. Si esto llega a suceder, se lanza una excepción.
 
@@ -44,5 +44,49 @@ public CityEntity createCity(CityEntity cityEntity) throws BusinessLogicExceptio
     CityEntity newCityEntity = cityPersistence.create(cityEntity);
     LOGGER.log(Level.INFO, "Termina proceso de creación de la ciudad");
     return newCityEntity;
+}
+```
+
+#### Obtener las cuidades
+
+```java
+public List<CityEntity> getCities() {
+    LOGGER.log(Level.INFO, "Inicia proceso de consultar todas las ciudades");
+    List<CityEntity> lista = cityPersistence.findAll();
+    LOGGER.log(Level.INFO, "Termina proceso de consultar todas las ciudades");
+    return lista;
+}
+```
+
+#### Obtener una ciudad en particular
+```java
+public CityEntity getCity(Long cityId) {
+    LOGGER.log(Level.INFO, "Inicia proceso de consultar la ciudad con id = {0}", cityId);
+    CityEntity cityEntity = cityPersistence.find(cityId);
+    if (cityEntity == null) {
+        LOGGER.log(Level.SEVERE, "La ciudad con el id = {0} no existe", cityId);
+    }
+    LOGGER.log(Level.INFO, "Termina proceso de consultar la ciudad con id = {0}", cityId);
+    return cityEntity;
+}
+```
+#### Actualizar una ciudad
+
+```java
+public CityEntity updateCity(Long cityId, CityEntity cityEntity) {
+    LOGGER.log(Level.INFO, "Inicia proceso de actualizar la ciudad con id = {0}", cityId);
+    CityEntity newCityEntity = cityPersistence.update(cityEntity);
+    LOGGER.log(Level.INFO, "Termina proceso de actualizar la ciudad con id = {0}", cityId);
+    return newCityEntity;
+}
+```
+
+#### Borrar una ciudad
+
+```java
+public void deleteCity(Long cityId) {
+    LOGGER.log(Level.INFO, "Inicia proceso de borrar la ciudad con id = {0}", cityId);
+    cityPersistence.delete(cityId);
+    LOGGER.log(Level.INFO, "Termina proceso de borrar la ciudad con id = {0}", cityId);
 }
 ```
