@@ -1,5 +1,3 @@
-### Prueba lógica
-
 Para realizar la prueba de la lógica, se debe crear una nueva clase, en este caso la clase `CityLogicTest`, la cual se agrega al paquete `Test/Logic`.
 
 Se inicia anotando la clase con `@RunWith(Arquillian.class)`
