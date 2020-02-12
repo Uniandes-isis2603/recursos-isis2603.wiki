@@ -1,5 +1,3 @@
-### Relaciones composite en la lógica
-
 Tomando como referencia el ejemplo usado en la persistencia, se tienen dos entidades: Ciudadano (`Citizen`) y Licencia de Conducción (`DriverLicense`). Ambas entidades están relacionadas por una asociación compuesta OneToMany (un ciudadano puede tener varias licencias de conducción). En este caso no puede crearse una licencia de forma aislada, sino que debe estar asociada a un ciudadano, entonces, necesitamos un método en la lógica que nos permita asociar una licencia con un  ciudadano. 
 
 En la clase de la lógica de la licencia (`DriverLicenseLogic`) se crea el método `createLicense` que recibe el id del ciudadano y una `DriverLicenseEntity` como parámetros. Lo primero que hace el método es buscar el ciudadano correspondiente, para que este objeto quede en el `contexto de persistencia`.  
