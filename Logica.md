@@ -1,8 +1,12 @@
 ### Lógica
 
-La lógica es la capa encargada de realizar la conexión entre la API y la persistencia; es la encargada de procesar las reglas de negocio, y además tiene como responsbilidad crear las asociaciones entre las clases.
+La lógica es la capa encargada de:
 
-Todas las clases en la lógica serán EJB sin estado, por tanto se anotan con _@Stateless_.
+* Realizar la conexión entre la API y la persistencia; 
+* Analizar las reglas de negocio
+* Crear las asociaciones entre las clases.
+
+Todas las clases encargadas de procesar la lógica serán EJB sin estado, por tanto se anotan con _@Stateless_.
 
 ```java
 @Stateless
