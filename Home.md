@@ -12,12 +12,12 @@ Los temas en particular son:
 * [Probar la persistencia](Probar-la-persistencia)
 
 #### Lógica
-* [Lógica](Lógica)
+* [Lógica entidad individual](Lógica-Entidad-Individual)
 * [Prueba de la lógica](Prueba-de-la-lógica)
 * [Asociaciones _shared_ en la lógica ](Asociaciones-shared-en-la-lógica)
 * [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-shared-en-la-lógica)
 * [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
-* [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
+* [Prueba de asociaciones _composite_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
