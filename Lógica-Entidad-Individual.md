@@ -1,5 +1,3 @@
-### Lógica Entidad Individual
-
 La lógica es la capa encargada de:
 
 * Realizar la conexión entre la API y la persistencia
