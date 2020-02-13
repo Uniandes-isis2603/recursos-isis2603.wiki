@@ -1,5 +1,3 @@
-### Prueba de persistencia
-
 Para realizar la prueba de persistencia, se debe crear una nueva clase, en este caso la clase _CityPersistenceTest_, la cual se agrega al paquete _Test/Persistence_.
 
 Se inicia anotando la clase con `@RunWith(Arquillian.class)`
