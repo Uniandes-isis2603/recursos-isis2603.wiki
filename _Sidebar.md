@@ -18,7 +18,7 @@
 * [Asociaciones _shared_ en la lógica ](Asociaciones-shared-en-la-lógica)
 * [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-shared-en-la-lógica)
 * [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
-* [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
+* [Prueba de asociaciones _composite_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
 -----
 
 #### Casos de uso
