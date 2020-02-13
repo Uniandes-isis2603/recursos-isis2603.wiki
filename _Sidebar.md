@@ -13,7 +13,7 @@
 -----
 
 #### Lógica
-* [Lógica](Lógica)
+* [Lógica entidad individual](Lógica-Entidad-Individual)
 * [Prueba de la lógica](Prueba-de-la-lógica)
 * [Asociaciones _shared_ en la lógica ](Asociaciones-shared-en-la-lógica)
 * [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-shared-en-la-lógica)
