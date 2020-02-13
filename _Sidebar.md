@@ -5,22 +5,22 @@
 * [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Relación-compuesta-(composite)---OneToMany-ManyToOne)
-------
+-----
 
 #### Persistencia
 * [Persistir una entidad](Persistir-una-entidad)
 * [Probar la persistencia](Probar-la-persistencia)
-------
+-----
 
 #### Lógica
-* [Lógica](Logica)
-* [Prueba de la lógica](PruebaLogica)
-* [Asociaciones _shared_ en la lógica ](RelacionesLogica)
-* [Prueba de asociaciones _shared_ en la lógica](PruebaLogicaAsociaciones)
-* [Asociaciones _composite_ en la lógica ](RelacionesCompositeLogica)
-* [Prueba de asociaciones _shared_ en la lógica](Prueba-Logica-Asociaciones-Composite)
-------
+* [Lógica](Lógica)
+* [Prueba de la lógica](Prueba-de-la-lógica)
+* [Asociaciones _shared_ en la lógica ](Asociaciones-shared-en-la-lógica)
+* [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-shared-en-la-lógica)
+* [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
+* [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
+-----
 
 #### Casos de uso
 * [Casos de uso](CasoUso)
-------
+-----
