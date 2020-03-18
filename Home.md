@@ -3,6 +3,7 @@ Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de 
 Los temas en particular son:
 # Tecnologías front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
+* [Typescript](Typescript)
 
 # Tecnologías back
 #### Entidades y relaciones
