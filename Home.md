@@ -23,5 +23,5 @@ Los temas en particular son:
 * [Casos de uso](CasoUso)
 
 #### Tecnologías web
-* [Tecnologías web](TecnologiasWeb)
+* [HTML, CSS y Bootstrap](TecnologiasWeb)
 
