@@ -24,3 +24,6 @@
 #### Casos de uso
 * [Casos de uso](CasoUso)
 -----
+
+#### Tecnologías web
+* [HTMl, CSS y Bootstrap](TecnologiasWeb)
