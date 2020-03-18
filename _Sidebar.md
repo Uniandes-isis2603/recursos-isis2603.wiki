@@ -1,8 +1,9 @@
 [Home](home)
 
-#### Tecnologías web
+## Tecnologías front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 
+## Tecnologías Back
 -----
 #### Entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
