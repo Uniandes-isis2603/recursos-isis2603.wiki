@@ -1,6 +1,9 @@
 [Home](home)
 
+#### Tecnologías web
+* [HTML, CSS y Bootstrap](TecnologiasWeb)
 
+-----
 #### Entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
@@ -25,5 +28,3 @@
 * [Casos de uso](CasoUso)
 -----
 
-#### Tecnologías web
-* [HTML, CSS y Bootstrap](TecnologiasWeb)
