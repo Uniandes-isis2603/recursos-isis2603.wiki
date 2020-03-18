@@ -26,4 +26,4 @@
 -----
 
 #### Tecnologías web
-* [HTMl, CSS y Bootstrap](TecnologiasWeb)
+* [HTML, CSS y Bootstrap](TecnologiasWeb)
