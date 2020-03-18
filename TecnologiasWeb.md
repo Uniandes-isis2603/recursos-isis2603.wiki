@@ -15,5 +15,5 @@
 * [Selector de atributo](https://vimeo.com/396941297/ff0dd0e8a2)
 * [Colores](https://vimeo.com/396938036/79cb237695)
 * [Maquetacion](https://vimeo.com/397149492/4b2ff5b2b9)
-* [Tarjetas](https://vimeo.com/396810335/4f261bfe3c)
-* [Acordeón](https://vimeo.com/396810373/b160e41bf8)
+* [Tarjetas en Bootstrap](https://vimeo.com/396810335/4f261bfe3c)
+* [Acordeón en Bootstrap](https://vimeo.com/396810373/b160e41bf8)
