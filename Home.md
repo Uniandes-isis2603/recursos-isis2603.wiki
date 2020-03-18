@@ -1,10 +1,10 @@
 Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de curso.
 
 Los temas en particular son:
-#Tecnologías front
+# Tecnologías front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 
-#Tecnologías back
+# Tecnologías back
 #### Entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
