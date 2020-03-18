@@ -2,6 +2,7 @@
 
 ## Tecnologías front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
+* [Typescript](Typescript)
 
 ## Tecnologías Back
 -----
