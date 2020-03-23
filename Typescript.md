@@ -5,3 +5,4 @@
 * [Tipos de datos primitivos: number, boolean, any, undefined,..](https://youtu.be/fbzoX8n0Owk)
 * [Tipos de datos: enum, arreglos, tuplas](https://youtu.be/KbdT3qZ8aqU)
 * [Estructura de Control](https://youtu.be/EINbUKTPsUA)
+* [Funciones](https://youtu.be/KUvtzgKKdOo)
