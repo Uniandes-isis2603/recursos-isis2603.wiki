@@ -6,4 +6,4 @@
 * [Tipos de datos: enum, arreglos, tuplas](https://youtu.be/KbdT3qZ8aqU)
 * [Estructura de Control](https://youtu.be/EINbUKTPsUA)
 * [Funciones](https://youtu.be/F0GXfq2F75k)
-
+* [Clases e Interfaces](https://youtu.be/OqgzFtpW63Y)
