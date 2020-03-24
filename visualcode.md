@@ -12,3 +12,7 @@ En la máquina virtual ya está instalado el VSCode. Sin embargo, Ud. puede inst
 
 ## Configuración básica para HTML y Typescript (TS)
 
+### Instalar Live Server
+
+### Utilizar Live Server
+
