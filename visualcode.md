@@ -14,5 +14,17 @@ En la máquina virtual ya está instalado el VSCode. Sin embargo, Ud. puede inst
 
 ### Instalar Live Server
 
+Vaya a las extensiones de VSCode, busque e instale Live Server.
+
+![instalar live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/liveserver.PNG)
+
 ### Utilizar Live Server
+
+Cree una carpeta para su proyecto. Entre a VSCode y abra su carpeta. Cree un archivo index.html. Luego seleccione el archivo, clic derecho y abralo con Live Server.
+
+![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/liveserver2.PNG)
+
+Esto debe abrir una pestaña con su página.
+
+
 
