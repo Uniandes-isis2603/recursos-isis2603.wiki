@@ -1,16 +1,32 @@
 # VSCode y Typescript
 
-Para realizar el front utilizaremos Visual Studio Code `VSCode` que es un editor más apropiado para escribir código en Typescript. De hecho el editor está escrito en Typescript. Este editor fue desarrollado por Microsoft y se distribuye de forma gratuita con licencia MIT.
+Para realizar el front utilizaremos Visual Studio Code `VSCode` que es un editor más apropiado para escribir código en `Typescript`. De hecho el editor está escrito en `Typescript`. Este editor fue desarrollado por Microsoft y se distribuye de forma gratuita con licencia `MIT`.
+
 
 ## Instalación
 
-En la máquina virtual ya está instalado el VSCode. Sin embargo, Ud. puede instalarlo fácilmente en su máquina. Lo puede  descargarlo de [descargarVSCode](https://code.visualstudio.com/download). 
+En la máquina virtual ya está instalado el `VSCode`. Sin embargo, Ud. puede instalarlo fácilmente en su máquina. Lo puede  descargar de [descargarVSCode](https://code.visualstudio.com/download). 
 
-`VSCode`  es un editor para muchos lenguajes y en cada caso se requiere instalar librerias especiales del lenguaje. En el caso de Typescript, se necesita tener instalado typescript. EN su máquina virtual ya está instalado pero si8 ud quiere instalarlo en otra máquina debe.
+`VSCode`  es un editor para muchos lenguajes y en cada caso se requiere instalar librerias especiales del lenguaje. 
+
+En el caso de `Typescript`, se necesita tener instalado el compilador de typescript (`tsc`). En su máquina virtual ya está instalado pero si ud. debe instalarlo en otra máquina.
+
 * Instalar [nodejs](https://nodejs.org/en/)
-* Instalar Typescript. Node.js trae un software llamado npm (Node package Management) que se utiliza para instalar otras herramientas y librerias como Typescript. Las instrucciones para instalar Typescript [aquí](https://code.visualstudio.com/docs/typescript/typescript-tutorial). 
+* Instalar Typescript. Utilizando `npm `(Node package Management) que se instaló cuando instaló `node.js`, puede instalar otras herramientas y librerías como Typescript. 
+
+`npm install -g typescript`
+
+Más detalles sobre instrucciones para instalar Typescript [aquí](https://code.visualstudio.com/docs/typescript/typescript-tutorial). 
 
 ## Configuración básica para HTML y Typescript (TS)
+
+### Crear el folder del proyecto y el archivo de configuración de Typescript
+
+Abra un terminal dentro de VSCode.
+
+1. Cree un folder para su proyecto nuevo.
+2. Dentro del folder ejecute `tsc --init`
+
 
 ### Instalar Live Server
 
