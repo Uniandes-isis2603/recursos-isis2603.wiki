@@ -61,5 +61,40 @@ Esto debe abrir una pestaña con su página.
 |---|
 
 
+### Integrar código Typescript
+
+#### Crear el archivo del código typescript. Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en la etiqueta `h1` con la siguiente línea:
+
+|![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/maints.png)|
+|---|
+
+#### Compilar el archivo Typescript a Javascript
+
+EL comando básico para compilar un archivo typescript a javascript es:
+
+`tsc`
+
+VSCode permite configurar distinto tipo de tareas sobre un proyecto (compilar, empaquetar, probar, ...). La más básica es compilar. Para esto, en el mené Terminal seleccionamos la opción "Configure default Task"  y seleccionamos:
+
+`tsc: build- tsconfig.json`
+
+Significa que cada vez que ejecutemos `Ctrl+Shift+B` se compilarán todos los archivos `.ts`  del proyecto. 
+El resultado de esta operación es un archivo `.js` por cada archivo `.ts`.
+
+#### Incluir el archivo Javascript en el index.html
+
+Falta incluir el archivo `main.js` en el index.html. Este es un archivo de scripts que agregaremos al final.
+
+```html
+<body>
+    <h1>Ejemplo Básico</h1>
+ <script src="main.js"></script>
+</body>
+</html>
+```
+
+Si ejecutamos `Ctrl+Shift+B` y recargamos la página, obtendremos: 
 
 
+|![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguehtmlbasico2.png)|
+|---|
