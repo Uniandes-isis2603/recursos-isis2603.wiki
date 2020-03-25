@@ -27,6 +27,7 @@ Abra un terminal dentro de VSCode.
 1. Cree un folder para su proyecto nuevo.
 2. Dentro del folder ejecute `tsc --init`
 
+![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/createtsconfig.gif)
 
 ### Instalar Live Server
 
