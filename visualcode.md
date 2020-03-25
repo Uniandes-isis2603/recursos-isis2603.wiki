@@ -37,7 +37,7 @@ Desde VSCode abra el folder del proyecto. Debe ver el archivo `tsconfig.json` co
 
 Cree un archivo `index.html`. Una forma super fácil de crear las etiquetas básicas de html consiste en abrir el archivo y teclear "!" enter.
 
-![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/crearhtml.gif)
+![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/createhtml.gif)
 
 ### Instalar Live Server
 
