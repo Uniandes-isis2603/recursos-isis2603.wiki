@@ -57,5 +57,5 @@ Luego seleccionar el archivo, clic derecho y abrirlo con Live Server.
 
 Esto debe abrir una pestaña con su página.
 
-![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguehtmlbasico.PNG)
+![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguehtmlbasico.png)
 
