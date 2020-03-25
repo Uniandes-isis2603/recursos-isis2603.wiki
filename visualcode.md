@@ -49,7 +49,7 @@ Vaya a las extensiones de VSCode, busque e instale Live Server.
 
 Podemos escribir en la etiqueta `body `la línea:
 
-` <h1>Ejemplo Básico</h1> `
+`<h1>Ejemplo Básico</h1> `
 
 Luego seleccionar el archivo, clic derecho y abrirlo con Live Server.
 
@@ -63,14 +63,16 @@ Esto debe abrir una pestaña con su página.
 
 ### Integrar código Typescript
 
-#### Crear el archivo del código typescript. Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en la etiqueta `h1` con la siguiente línea:
+#### Crear el archivo del código typescript. 
+
+Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en la etiqueta `h1` con la siguiente línea:
 
 |![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/maints.png)|
 |---|
 
 #### Compilar el archivo Typescript a Javascript
 
-EL comando básico para compilar un archivo typescript a javascript es:
+El comando básico para compilar un archivo typescript a javascript es:
 
 `tsc`
 
