@@ -67,7 +67,7 @@ Esto debe abrir una pestaña con su página.
 
 Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en la etiqueta `h1` con la siguiente línea:
 
-|![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/maints.png)|
+|![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/maints.PNG)|
 |---|
 
 #### Compilar el archivo Typescript a Javascript
