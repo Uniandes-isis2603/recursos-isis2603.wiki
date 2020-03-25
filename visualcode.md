@@ -1,28 +1,26 @@
 # VSCode y Typescript
 
-Para realizar el front utilizaremos Visual Studio Code `VSCode` que es un editor más apropiado para escribir código en `Typescript`. De hecho el editor está escrito en `Typescript`. Este editor fue desarrollado por Microsoft y se distribuye de forma gratuita con licencia `MIT`.
+Para realizar el front de la aplicación utilizaremos Visual Studio Code `VSCode` que es un editor más apropiado para escribir código en `Typescript`. De hecho el editor está escrito en `Typescript`. Este editor fue desarrollado por Microsoft y se distribuye de forma gratuita con licencia `MIT`.
 
 
 ## Instalación
 
-En la máquina virtual ya está instalado el `VSCode`. Sin embargo, Ud. puede instalarlo fácilmente en su máquina. Lo puede  descargar de [descargarVSCode](https://code.visualstudio.com/download). 
+En la máquina virtual ya está instalado `VSCode`. Sin embargo, Ud. puede instalarlo fácilmente en su máquina. Lo puede descargar de [VSCode](https://code.visualstudio.com/download). 
 
-`VSCode`  es un editor para muchos lenguajes y en cada caso se requiere instalar librerias especiales del lenguaje. 
+`VSCode` es un editor para varios lenguajes y en cada caso se requiere instalar librerías especiales del lenguaje. 
 
-En el caso de `Typescript`, se necesita tener instalado el compilador de typescript (`tsc`). En su máquina virtual ya está instalado pero si ud. debe instalarlo en otra máquina.
+En el caso de `Typescript`, se necesita tener instalado el compilador de typescript (`tsc`). En su máquina virtual ya está instalado pero si ud. debe instalarlo en otra máquina necesita:
 
-* Instalar [nodejs](https://nodejs.org/en/)
-* Instalar Typescript. Utilizando `npm `(Node package Management) que se instaló cuando instaló `node.js`, puede instalar otras herramientas y librerías como Typescript. 
-
-`npm install -g typescript`
+* Instalar [Node.js](https://nodejs.org/en/)
+* Instalar Typescript. Utilizando `npm` (Node package Management) que se instaló cuando instaló `Node.js`, puede instalar otras herramientas y librerías como Typescript. Para esto, desde una consola de comandos escriba `npm install -g typescript`
 
 Más detalles sobre instrucciones para instalar Typescript [aquí](https://code.visualstudio.com/docs/typescript/typescript-tutorial). 
 
 ## Configuración básica para HTML y Typescript (TS)
 
-### Crear el folder del proyecto y el archivo de configuración de Typescript
+### Crear la carpeta del proyecto y el archivo de configuración de Typescript
 
-Abra un terminal dentro de VSCode.
+Abra un terminal dentro de VSCode. 
 
 1. Cree un folder para su proyecto nuevo.
 2. Dentro del folder ejecute `tsc --init`
@@ -35,7 +33,7 @@ Desde VSCode abra el folder del proyecto. Debe ver el archivo `tsconfig.json` co
 
 ### Crear archivos
 
-Cree un archivo `index.html`. Una forma super fácil de crear las etiquetas básicas de html consiste en abrir el archivo y teclear "!" enter.
+Cree un archivo `index.html`. Una forma fácil de crear las etiquetas básicas de html consiste en abrir el archivo y teclear "!" y enter.
 
 ![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/createhtml.gif)
 
@@ -47,9 +45,9 @@ Vaya a las extensiones de VSCode, busque e instale Live Server.
 
 ### Utilizar Live Server
 
-Podemos escribir en la etiqueta `body `la línea:
+Podemos escribir en la etiqueta `body` la línea:
 
-`<h1>Ejemplo Básico</h1> `
+`<h1>Ejemplo Básico</h1>`
 
 Luego seleccionar el archivo, clic derecho y abrirlo con Live Server.
 
@@ -59,7 +57,6 @@ Esto debe abrir una pestaña con su página.
 
 |![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguehtmlbasico.png)|
 |---|
-
 
 ### Integrar código Typescript
 
@@ -72,15 +69,13 @@ Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en
 
 #### Compilar el archivo Typescript a Javascript
 
-El comando básico para compilar un archivo typescript a javascript es:
+El comando básico para compilar un archivo typescript a javascript es `tsc`
 
-`tsc`
-
-VSCode permite configurar distinto tipo de tareas sobre un proyecto (compilar, empaquetar, probar, ...). La más básica es compilar. Para esto, en el mené Terminal seleccionamos la opción "Configure default Task"  y seleccionamos:
+VSCode permite configurar distintos tipos de tareas sobre un proyecto (compilar, empaquetar, probar, entre otras). La más básica es compilar. Para esto, en el menú Terminal seleccionamos la opción "Configure default Task"  y seleccionamos:
 
 `tsc: build- tsconfig.json`
 
-Significa que cada vez que ejecutemos `Ctrl+Shift+B` se compilarán todos los archivos `.ts`  del proyecto. 
+Significa que cada vez que ejecutemos `Ctrl + Shift + B` se compilarán todos los archivos `.ts`  del proyecto. 
 El resultado de esta operación es un archivo `.js` por cada archivo `.ts`.
 
 #### Incluir el archivo Javascript en el index.html
@@ -94,9 +89,7 @@ Falta incluir el archivo `main.js` en el index.html. Este es un archivo de scrip
 </body>
 </html>
 ```
-
 Si ejecutamos `Ctrl+Shift+B` y recargamos la página, obtendremos: 
-
 
 |![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguehtmlbasico2.png)|
 |---|
