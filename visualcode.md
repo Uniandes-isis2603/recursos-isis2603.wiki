@@ -29,6 +29,16 @@ Abra un terminal dentro de VSCode.
 
 ![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/createtsconfig.gif)
 
+### Abrir el folder del proyecto
+
+Desde VSCode abra el folder del proyecto. Debe ver el archivo `tsconfig.json` con las opciones básicas de compilación habilitadas y las demás en comentarios. 
+
+### Crear archivos
+
+Cree un archivo `index.html`. Una forma super fácil de crear las etiquetas básicas de html consiste en abrir el archivo y teclear "!" enter.
+
+![crear tsconfig](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/crearhtml.gif)
+
 ### Instalar Live Server
 
 Vaya a las extensiones de VSCode, busque e instale Live Server.
