@@ -10,5 +10,3 @@
 * [Clases e Interfaces](https://youtu.be/OqgzFtpW63Y)
 ----
 * [Typescript Material Complementario](https://dseuniandes.gitlab.io/typescript)
-* [Tutorial/Taller](https://dseuniandes.gitlab.io/typescript/#3Taller)
-* [Taller 2](https://dseuniandes.gitlab.io/typescript/#3Taller2)
