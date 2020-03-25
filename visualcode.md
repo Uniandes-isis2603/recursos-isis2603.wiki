@@ -47,11 +47,15 @@ Vaya a las extensiones de VSCode, busque e instale Live Server.
 
 ### Utilizar Live Server
 
-Cree una carpeta para su proyecto. Entre a VSCode y abra su carpeta. Cree un archivo index.html. Luego seleccione el archivo, clic derecho y abralo con Live Server.
+Podemos escribir en la etiqueta `body `la línea:
+
+` <h1>Ejemplo Básico</h1> `
+
+Luego seleccionar el archivo, clic derecho y abrirlo con Live Server.
 
 ![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/liveserver2.PNG)
 
 Esto debe abrir una pestaña con su página.
 
-
+![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/desplieguebasico.PNG)
 
