@@ -10,7 +10,9 @@
 * [Estructura de Control](https://youtu.be/EINbUKTPsUA)
 * [Funciones](https://youtu.be/F0GXfq2F75k)
 * [Clases e Interfaces](https://youtu.be/OqgzFtpW63Y)
+* [Manipular el HTML desde TypeScript](dom)
 * [Material Complementario](https://dseuniandes.gitlab.io/typescript)
+
 ----
 ## Talleres
 
