@@ -1,5 +1,7 @@
 # Typescript
 
+## Material de estudio
+
 * [Introducción](https://youtu.be/4Z436ui4H8w)
 * [VSCode y Typescript](visualcode)
 * [Tipos de datos primitivos: string](https://youtu.be/2Erq53A6yKo)
@@ -8,8 +10,10 @@
 * [Estructura de Control](https://youtu.be/EINbUKTPsUA)
 * [Funciones](https://youtu.be/F0GXfq2F75k)
 * [Clases e Interfaces](https://youtu.be/OqgzFtpW63Y)
+* [Material Complementario](https://dseuniandes.gitlab.io/typescript)
 ----
-* [Typescript Material Complementario](https://dseuniandes.gitlab.io/typescript)
-* [Tutorial/Taller](https://dseuniandes.gitlab.io/typescript/#3Taller)
-* [Taller 2](https://dseuniandes.gitlab.io/typescript/#3Taller2)
+## Talleres
+
+* [Tutorial/Taller No. 1](https://dseuniandes.gitlab.io/typescript/#3Taller)
+* [Taller No. 2](https://dseuniandes.gitlab.io/typescript/#3Taller2)
 
