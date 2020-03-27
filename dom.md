@@ -122,3 +122,8 @@ nodoH1.insertAdjacentElement('afterend', nuevoParrafo);   // agrego un elemento 
 nodoH1.insertAdjacentHTML('afterend', '<p id="two">Otro Párrafo</p>') // agrego un elemento con el texto html
 ```
 
+El resultado al desplegar el HTML es:
+
+|![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/domv2-ejemploh1-nuevos.png)|
+|  :---:  |
+|Figura 3|
