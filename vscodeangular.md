@@ -2,9 +2,9 @@
 
 * [Instalar Angular](#instalar-angular)
 * [Crear la aplicación](#crear-la-aplicacion)
-* [Ejecutar la Aplicación]()
-* [Instalar Extensiones] ()
-* [Entender la aplicación]()
+* [Ejecutar la Aplicación](#ejecutar-la-aplicacion)
+* [Instalar Extensiones] (instalar-extensiones)
+* [Entender la aplicación](entender-la-aplicacion)
 
 ## Instalar Angular
 
@@ -64,3 +64,5 @@ Vaya al Marketplace  e instale:
 
 |![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS3.PNG)|
 |---|
+
+## Entender la aplicación
