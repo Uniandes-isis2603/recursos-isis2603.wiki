@@ -4,6 +4,7 @@ Los temas en particular son:
 # Tecnologías front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Typescript](Typescript)
+* [Angular](angular)
 
 # Tecnologías back
 #### Entidades y relaciones
