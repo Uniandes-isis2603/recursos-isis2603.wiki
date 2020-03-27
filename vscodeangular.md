@@ -1,10 +1,10 @@
 # Primera aplicación Angular
 
-[Instalar Angular](instalar-angular)
-[Crear la aplicación](crear-la-aplicacion)
-[Ejecutar la Aplicación]()
-[Instalar Extensiones] ()
-[Entender la aplicación]()
+* [Instalar Angular](#instalar-angular)
+* [Crear la aplicación](#crear-la-aplicacion)
+* [Ejecutar la Aplicación]()
+* [Instalar Extensiones] ()
+* [Entender la aplicación]()
 
 ## Instalar Angular
 
