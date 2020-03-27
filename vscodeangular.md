@@ -15,6 +15,9 @@ Desde una ventana de comandos o desde una Terminal de VSCode, abriendo primero e
 
 `ng new primeraApp`
 
+|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS1.PNG)|
+|---|
+
 La aplicación angular-cli le pregunta:
 - Would you like to add Angular routing? No  // POr ahora digamos No
 
@@ -37,3 +40,5 @@ Al final verá un mensaje:
 `i ｢wdm｣: Compiled successfully.`
 
 * Vaya la navegador y teclee `http://localhost:4200/ `
+
+Debe ver, entre otras cosas:
