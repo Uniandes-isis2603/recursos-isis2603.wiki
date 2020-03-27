@@ -9,15 +9,31 @@ Si Ud. no está en su máquina virtual, debe instalar `Angular`. Suponiendo que 
 
 Defina primero dónde va a alojar su aplicación. En la siguiente figura el folder es: 
 
-`D:\wsAngular\angularBasico`>
+`D:\wsAngular`>
 
-Desde una ventana de comandos o desde una Terminal de VSCode teclee:
+Desde una ventana de comandos o desde una Terminal de VSCode, abriendo primero el folder que acaba de crear, teclee:
 
 `ng new primeraApp`
 
 La aplicación angular-cli le pregunta:
 - Would you like to add Angular routing? No  // POr ahora digamos No
 
-Luego el formato de stylesheet, podemos seleccionar  CSS.
+- Luego el formato de `stylesheet`, podemos seleccionar  CSS.
 
-El proceso toma un momento por favor espere!
+El proceso toma un momento por favor espere! (Instala casi 300M en más de 30 mil archivos)
+
+## Ejecutar la Aplicación
+
+* En la ventana Terminal vaya a la carpeta raíz de su nuevo proyecto y teclee:
+
+`ng serve`
+
+Al final verá un mensaje:
+
+`** Angular Live Development Server is listening on localhost:4200, open your`
+
+`browser on http://localhost:4200/ **`
+
+`i ｢wdm｣: Compiled successfully.`
+
+* Vaya la navegador y teclee `http://localhost:4200/ `
