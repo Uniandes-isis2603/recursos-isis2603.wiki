@@ -34,7 +34,7 @@ Por cada uno de los elementos del archivo existe una marca html para definirlo, 
 En el listado anterior, las dos últimas líneas son la marca de cierre para `</body>` y luego, una marca de cierre para `</html>`. 
 El documento estará bien construido si su estructura es arborescente. La representación en árbol del listado anterior es:
 
-|![Figura 1](https://i.imgur.com/Pnq6S6M.png)|
+|![Figura 1](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/domv2.png)|
 |  :---:  |
 |Figura 1|
 
