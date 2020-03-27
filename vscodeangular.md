@@ -1,3 +1,11 @@
+# Primera aplicación Angular
+
+[Instalar Angular](instalar-angular)
+[Crear la aplicación](crear-la-aplicacion)
+[Ejecutar la Aplicación]()
+[Instalar Extensiones] ()
+[Entender la aplicación]()
+
 ## Instalar Angular
 
 Si Ud. no está en su máquina virtual, debe instalar `Angular`. Suponiendo que ya tiene instalado Node.js, vaya a una ventana de comando (CMD) y teclee el comando:
@@ -5,7 +13,7 @@ Si Ud. no está en su máquina virtual, debe instalar `Angular`. Suponiendo que 
 `npm install -g @angular/cli`
 
 
-## Crear la aplicación
+## Crear la aplicaciOn
 
 Defina primero dónde va a alojar su aplicación. En la siguiente figura el folder es: 
 
