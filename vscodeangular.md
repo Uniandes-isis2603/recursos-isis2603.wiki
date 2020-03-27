@@ -2,7 +2,7 @@
 
 * [Instalar Angular](#instalar-angular)
 * [Crear la aplicación](#crear-la-aplicacion)
-* [Ejecutar la Aplicación](#ejecutar-la-aplicacion)
+* [Ejecutar la Aplicación](#ejecutar-la-aplicación)
 * [Instalar Extensiones](instalar-extensiones)
 * [Entender la aplicación](entender-la-aplicacion)
 
