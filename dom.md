@@ -60,16 +60,26 @@ Dado un nodo del árbol DOM, a partir de ese punto se puede buscar un/unos eleme
 |getElementsByName()|	Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre especificado. 
 |getElementsByTagName()|Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre de la etiqueta especificada.|
 
-Veamos un ejemplo utilizando nuestro HTML inicial representado en el árbol de la figura 2.
+Veamos un ejemplo utilizando nuestro HTML inicial representado en el árbol de la figura 1. 
+
+Queremos obtener el elemento que está identificado con el `id `cuyo valor es `"principal"`. Utilizamos el método `getElementById`. La variable `document`, es una variable global que representa todo el documento HTML actual. 
+
+El nodo que recuperamos tiene una propiedad llamada `innerText ` que contiene el valor del elemento (el texto que aparece en la página).  
 
 ```javascript
 var nodoH1 = document.getElementById("principal");
 
 console.log(nodoH1.innerText); // Encabezado nivel 1
 ```
-
+Ahora, podemos usar la propiedad `innerText `  para cambiar el valor y ver en consola el resultado. 
 ```javascript
 nodoH1.innerText = "Hola mundo contaminado";
 
 console.log(nodoH1.innerText); // Hola mundo contaminado
 ```
+
+Al desplegar en el navegador tenemos:
+
+|![Figura 2](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/domv2-ejemploh1.png)|
+|  :---:  |
+|Figura 2|
