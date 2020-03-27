@@ -69,4 +69,4 @@ Vaya al Marketplace  e instale:
 
 En el siguiente video revisamos la estructura de la aplicación tal como la creó Angular-cli:
 
-[NG-EstructuraInicial](https://youtu.be/DMs1KzfGIbs)
+[NG-EstructuraInicial](https://youtu.be/cB0ZQ2OtaBQ)
