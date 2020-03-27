@@ -1,4 +1,4 @@
-# El Document Object Model (DOM)
+## El Document Object Model (DOM)
 
 Vamos a explicar los elementos de estructura de HTML con el siguiente ejemplo simple:
 
@@ -47,4 +47,17 @@ El API DOM nos provee servicios para:
 * modificar un elemento. Por ejemplo, cambiar el contenido del primer párrafo (etiqueta p).
 * crear nuevos elementos. Por ejemplo, crear un nuevo párrafo (etiqueta p).
 
+La documentación oficial del API [aquí](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API).
+En este tutorial vamos a ver algunos servicios básicos.
 
+## Encontrar un elemento en el documento HTML
+
+Dado un nodo del árbol DOM, a partir de ese punto se puede buscar un/unos elemento/s utilizando las siguientes funciones:
+|Función|Descripción|
+|---|---|
+|getElementById()|	Devuelve el elemento que tiene el atributo ID con el valor especificado.|
+|getElementsByClassName()|	Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre de clase especificado.|
+|getElementsByName()|	Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre especificado. 
+|getElementsByTagName()|Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre de la etiqueta especificada.|
+
+Veamos un ejemplo utilizando nuestro HTML inicial representado en el árbol de la figura 2.
