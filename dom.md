@@ -67,3 +67,9 @@ var nodoH1 = document.getElementById("principal");
 
 console.log(nodoH1.innerText); // Encabezado nivel 1
 ```
+
+```javascript
+nodoH1.innerText = "Hola mundo contaminado";
+
+console.log(nodoH1.innerText); // Hola mundo contaminado
+```
