@@ -43,7 +43,7 @@ Al final verá un mensaje:
 
 Debe ver, entre otras cosas:
 
-|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS1.PNG)|
+|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS2.PNG)|
 |---|
 
 Voila ! 
