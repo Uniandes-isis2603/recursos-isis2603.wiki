@@ -1,10 +1,10 @@
 # Primera aplicación Angular
 
 * [Instalar Angular](#instalar-angular)
-* [Crear la aplicación](#crear-la-aplicacion)
+* [Crear la aplicación](#crear-la-aplicación)
 * [Ejecutar la Aplicación](#ejecutar-la-aplicación)
 * [Instalar Extensiones](instalar-extensiones)
-* [Entender la aplicación](entender-la-aplicacion)
+* [Entender la aplicación](entender-la-aplicacin)
 
 ## Instalar Angular
 
@@ -13,7 +13,7 @@ Si Ud. no está en su máquina virtual, debe instalar `Angular`. Suponiendo que 
 `npm install -g @angular/cli`
 
 
-## Crear la aplicaciOn
+## Crear la aplicación
 
 Defina primero dónde va a alojar su aplicación. En la siguiente figura el folder es: 
 
