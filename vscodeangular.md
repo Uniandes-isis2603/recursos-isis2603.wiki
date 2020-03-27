@@ -47,3 +47,12 @@ Debe ver, entre otras cosas:
 |---|
 
 Voila ! 
+
+## Instalar Extensiones 
+
+Hay varias extensiones de Angular para VSCode. Al menos debemos tener [Angular Essentials](https://marketplace.visualstudio.com/items?itemName=johnpapa.angular-essentials)(que incluye varias de las otras. 
+
+Vaya al Marketplace  e instale:
+
+|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS3.PNG)|
+|---|
