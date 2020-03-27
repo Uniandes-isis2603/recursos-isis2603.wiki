@@ -10,7 +10,7 @@ Vamos a explicar los elementos de estructura de HTML con el siguiente ejemplo si
   <title>Título de la Página</title>
  </head>
  <body>
-  <h1>Encabezado nivel 1</h1>
+  <h1 id="principal">Encabezado nivel 1</h1>
   <p>Er zijn vele variaties van passages van Lorem Ipsum beschikbaar maar
    het merendeel heeft te lijden gehad van wijzigingen in een of andere vorm, 
    door ingevoegde humor of willekeurig gekozen woorden die nog niet half 
