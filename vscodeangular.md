@@ -3,8 +3,8 @@
 * [Instalar Angular](#instalar-angular)
 * [Crear la aplicación](#crear-la-aplicación)
 * [Ejecutar la Aplicación](#ejecutar-la-aplicación)
-* [Instalar Extensiones](instalar-extensiones)
-* [Entender la aplicación](entender-la-aplicacin)
+* [Instalar Extensiones](#instalar-extensiones)
+* [Entender la aplicación](#entender-la-aplicación)
 
 ## Instalar Angular
 
