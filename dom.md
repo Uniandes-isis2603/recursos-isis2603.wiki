@@ -67,7 +67,7 @@ Queremos obtener el elemento que está identificado con el `id `cuyo valor es `"
 El nodo que recuperamos tiene una propiedad llamada `innerText ` que contiene el valor del elemento (el texto que aparece en la página).  
 
 ```javascript
-var nodoH1 = document.getElementById("principal");
+let nodoH1 = document.getElementById("principal");
 
 console.log(nodoH1.innerText); // Encabezado nivel 1
 ```
@@ -83,3 +83,42 @@ Al desplegar en el navegador tenemos:
 |![Figura 2](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/domv2-ejemploh1.png)|
 |  :---:  |
 |Figura 2|
+
+En el código anterior la variable `nodoH1` no tenía ningún tipo definido. La función `getElementById` retorna un Element o null si no lo encuentra. Entonces la declaración correcta de la variable sería:
+
+```javascript
+let nodoH1 :HTMLElement | null = document.getElementById("principal");
+```
+
+Sin embargo, en el modo estricto de tipos en TypeScript, si una variable puede ser `null`, está no puede accederse directamente, a menos que vaya en un condicional sobre `null `. Es decir, el código `nodoH1.innerText` va a producir un error. Una forma de resolverlo es agregando un condicional: 
+
+```javascript
+var nodoH1 : HTMLElement | null = document.getElementById("principal");
+
+console.log(nodoH1 == null? '': nodoH1.innerText); // Encabezado nivel 1
+```
+
+La solución anterior, además, tiene otro problema y es el tipo de `nodeH1 `no es el esperado para otras funciones que necesitan `HTMLElement`. Necesitamos que el tipo de `nodeH1 `  sea `HTMLElement` pero que pueda tomar el valor de `null `. 
+Esto se logra con el operado (sufijo) `!` al final de la función que retorna el elemento:
+
+```javascript
+var nodoH1 : HTMLElement | null = document.getElementById("principal")!;
+
+console.log(nodoH1.innerText); // Encabezado nivel 1
+```
+
+
+## Crear un nuevo elemento en el documento HTML
+
+Existen varios métodos para crear nuevos elementos en un DOM. La idea básica es crear el nuevo elemento con la función `createElement` o con el texto HTML '<p>hola</p>', tener localizado el lugar (el elemento) dónde se va a insertar el nuevo. Este puede ser agregado ya sea de forma adyacente al elemento actual o como hijo del elemento actual. Vemos un ejemplo:
+
+```javascript
+var nuevoParrafo = document.createElement("p"); // creo el nuevo elemento
+nuevoParrafo.innerText = "Párrafo nuevo";
+
+// Se va a crear el elemento con respecto al `h1 `del HTML, la posición se define con respecto a ese h1.
+
+nodoH1.insertAdjacentElement('afterend', nuevoParrafo);   // agrego un elemento creado
+nodoH1.insertAdjacentHTML('afterend', '<p id="two">Otro Párrafo</p>') // agrego un elemento con el texto html
+```
+
