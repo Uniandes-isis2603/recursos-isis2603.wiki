@@ -61,3 +61,9 @@ Dado un nodo del árbol DOM, a partir de ese punto se puede buscar un/unos eleme
 |getElementsByTagName()|Devuelve una colección HTMLCollection que contiene todos los elementos con el nombre de la etiqueta especificada.|
 
 Veamos un ejemplo utilizando nuestro HTML inicial representado en el árbol de la figura 2.
+
+```javascript
+var nodoH1 = document.getElementById("principal");
+
+console.log(nodoH1.innerText); // Encabezado nivel 1
+```
