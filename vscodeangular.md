@@ -42,3 +42,8 @@ Al final verá un mensaje:
 * Vaya la navegador y teclee `http://localhost:4200/ `
 
 Debe ver, entre otras cosas:
+
+|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS1.PNG)|
+|---|
+
+Voila ! 
