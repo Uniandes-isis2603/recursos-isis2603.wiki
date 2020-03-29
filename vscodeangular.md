@@ -65,6 +65,9 @@ Vaya al Marketplace  e instale:
 |![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS3.PNG)|
 |---|
 
+Instale también `Angular Files`
+
+
 ## Entender la aplicación
 
 En el siguiente video revisamos la estructura de la aplicación tal como la creó Angular-cli:
