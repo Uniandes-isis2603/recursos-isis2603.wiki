@@ -1,6 +1,6 @@
-# Indice Angular
+# Índice Angular
 
-## Configurar VSCode con Angular
+### Configurar VSCode con Angular
   * [Instalar Angular](vscodeangular#instalar-angular)
   * [Crear la aplicación](vscodeangular#crear-la-aplicación)
   * [Instalar bootstrap en la aplicación](vscodeangular#instalar-bootstrap)
