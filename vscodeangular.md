@@ -8,7 +8,7 @@
 
 ## Instalar Angular
 
-Si Ud. no está en su máquina virtual, debe instalar `Angular`. Suponiendo que ya tiene instalado Node.js, vaya a una ventana de comando (CMD) y teclee el comando:
+Primero que todo, debe instalar `Angular`. Suponiendo que ya tiene instalado `Node.js`, vaya a una ventana de comando (CMD) y teclee el comando:
 
 `npm install -g @angular/cli`
 
