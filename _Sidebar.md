@@ -3,9 +3,9 @@
 ## Tecnologías front
 * [Indice a HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Indice a Typescript](Typescript)
-# Índice Angular
+### Índice Angular
 
-### Configurar VSCode con Angular
+#### Configurar VSCode con Angular
 * Tutorial inicial
   * [Instalar Angular](vscodeangular#instalar-angular)
   * [Crear la aplicación](vscodeangular#crear-la-aplicación)
@@ -14,7 +14,7 @@
   * [Instalar Extensiones](vscodeangular#instalar-extensiones)
   * [Entender la aplicación](vscodeangular#entender-la-aplicación)
 
-### Tutoriales componentes de despliegue
+#### Tutoriales componentes de despliegue
 * [Tutorial crear lista de cursos en Angular](https://codelabs-builder.glitch.me/codelabs/angular-courses-basico/index.html#0)
 
 ------
