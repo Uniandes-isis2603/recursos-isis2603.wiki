@@ -2,6 +2,7 @@
 
 * [Instalar Angular](#instalar-angular)
 * [Crear la aplicación](#crear-la-aplicación)
+* [Instalar bootstrap en la aplicación](#instalar-bootstrap)
 * [Ejecutar la Aplicación](#ejecutar-la-aplicación)
 * [Instalar Extensiones](#instalar-extensiones)
 * [Entender la aplicación](#entender-la-aplicación)
@@ -32,6 +33,25 @@ La aplicación angular-cli le pregunta:
 - Luego el formato de `stylesheet`, podemos seleccionar  CSS.
 
 El proceso toma un momento por favor espere! (Instala casi 300M en más de 30 mil archivos)
+
+## Instalar Bootstrap
+
+Paso 1: Vaya a la raíz de su proyecto y ejecute:
+
+`npm install --save bootstrap`
+
+Después de que este proceso termine, se habrá:
+*  instalado Bootstrap dentro de la carpeta node_modules de su proyecto.
+*  modificado el archivo `package.json`  para incluir la nueva dependencia `"bootstrap": "^4.4.1",`
+
+Paso 2: Agregue los estilos Bootstrap en el archivo `angular.json`. En el atributo styles, debe quedar:`
+
+```json
+         "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "src/styles.css"
+            ],
+``
 
 ## Ejecutar la Aplicación
 
