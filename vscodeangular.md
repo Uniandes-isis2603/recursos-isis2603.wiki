@@ -67,6 +67,8 @@ Vaya al Marketplace  e instale:
 
 Instale también `Angular Files`
 
+|![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS4.PNG)|
+|---|
 
 ## Entender la aplicación
 
