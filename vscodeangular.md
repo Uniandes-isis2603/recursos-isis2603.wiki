@@ -51,7 +51,7 @@ Paso 2: Agregue los estilos Bootstrap en el archivo `angular.json`. En el atribu
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
               "src/styles.css"
             ],
-``
+```
 
 ## Ejecutar la Aplicación
 
