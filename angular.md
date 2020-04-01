@@ -14,4 +14,5 @@
 * [Tutorial desplegar la galería de libros](https://codelabs-builder.glitch.me/codelabs/angular-books-listar/index.html#0)
 
 ------
+* [Diseño global de la aplicación Front-end](https://codelabs-builder.glitch.me/codelabs/angular-app-disenio/index.html#0)
 * [Ambiente Desarrollo para el front](https://codelabs-builder.glitch.me/codelabs/ambiente-front/index.html#0)
