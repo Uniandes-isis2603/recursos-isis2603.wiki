@@ -11,3 +11,5 @@
 
 ### Tutoriales componentes de despliegue
 * [Tutorial crear lista de cursos en Angular](https://codelabs-builder.glitch.me/codelabs/angular-courses-basico/index.html#0)
+* [Tutorial desplegar la galería de libros](https://codelabs-builder.glitch.me/codelabs/angular-books-listar/index.html#0)
+
