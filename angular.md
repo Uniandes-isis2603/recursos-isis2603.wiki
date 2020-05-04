@@ -15,6 +15,8 @@
 * [Tutorial desplegar el detalle de un libro](https://codelabs-builder.glitch.me/codelabs/angular-books-listar-detalle/index.html#0)
 * [Tutorial manejo de error](https://codelabs-builder.glitch.me/codelabs/angular-interceptor/index.html#0)
 * [Tutorial rutas y navegación](https://codelabs-builder.glitch.me/codelabs/angular-routing/index.html)
+* [Tutorial para crear un formulario](https://codelabs-builder.glitch.me/codelabs/angular-create-simple/index.html#0)
+
 ------
 * [Diseño global de la aplicación Front-end](https://codelabs-builder.glitch.me/codelabs/angular-app-disenio/index.html#0)
 * [Ambiente Desarrollo para el front](https://codelabs-builder.glitch.me/codelabs/ambiente-front/index.html#0)
