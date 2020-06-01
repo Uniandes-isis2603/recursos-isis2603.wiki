@@ -15,18 +15,22 @@
   * [Entender la aplicación](vscodeangular#entender-la-aplicación)
 
 #### Tutoriales componentes de despliegue
-* [Tutorial crear lista de cursos en Angular](https://codelabs-builder.glitch.me/codelabs/angular-courses-basico/index.html#0)
-* [Tutorial desplegar la galería de libros](https://codelabs-builder.glitch.me/codelabs/angular-books-listar/index.html#0)
-* [Tutorial desplegar el detalle de un libro](https://codelabs-builder.glitch.me/codelabs/angular-books-listar-detalle/index.html#0)
-* [Tutorial manejo de error](https://codelabs-builder.glitch.me/codelabs/angular-interceptor/index.html#0)
-* [Tutorial rutas y navegación](https://codelabs-builder.glitch.me/codelabs/angular-routing/index.html)
-* [Tutorial para crear un formulario](https://codelabs-builder.glitch.me/codelabs/angular-create-simple/index.html#0)
-* [Tutorial para manejo de roles](https://codelabs-builder.glitch.me/codelabs/ng-roles/index.html#0)
+* [Tutorial crear lista de cursos en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-courses-basico/index.html)
+* [Tutorial desplegar la galería de libros](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-books-listar/index.html)
+* [Tutorial desplegar el detalle de un libro](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-books-listar-detalle/index.html)
+* [Tutorial manejo de error](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-interceptor/index.html)
+* [Tutorial rutas y navegación](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-routing/index.html)
+* [Tutorial para crear un formulario](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-create-simple/index.html#0)
+* [Tutorial para manejo de roles](https://misovirtual.virtual.uniandes.edu.co/codelabs/ng-roles/index.html)
+* [Tutorial API en memoria](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-in-memory/index.html )
 ------
-* [Diseño global de la aplicación Front-end](https://codelabs-builder.glitch.me/codelabs/angular-app-disenio/index.html#0)
-* [Ambiente Desarrollo para el front](https://codelabs-builder.glitch.me/codelabs/ambiente-front/index.html#0)
+* [Diseño global de la aplicación Front-end](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-app-disenio/index.html)
+* [Ambiente desarrollo para el front](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-front/index.html)
 
 ## Tecnologías Back
+
+* [Ambiente de desarrollo para el back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back/index.html)
+
 -----
 #### Entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
