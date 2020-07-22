@@ -34,6 +34,11 @@ Los temas en particular son:
 * [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
 * [Prueba de asociaciones _composite_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
 
+#### Pruebas
+* [Postman - parte 1](https://www.youtube.com/watch?v=ZHrWk92_WSc&feature=youtu.be)
+* [Postman - parte 2](https://www.youtube.com/watch?v=X-3ft3ARk-Q&feature=youtu.be)
+* [Postman - parte 3](https://www.youtube.com/watch?v=g-XmOocx9VA&feature=youtu.be)
+
 #### Casos de uso
 * [Casos de uso](CasoUso)
 
