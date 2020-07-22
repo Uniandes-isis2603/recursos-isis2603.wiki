@@ -1,6 +1,16 @@
 Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de curso.
 
 Los temas en particular son:
+
+# UML
+* [Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)
+* [Herencia](https://www.youtube.com/watch?v=IlyJqtJ1hq8&feature=youtu.be)
+* [Asociaciones](https://youtu.be/Tafbzd-PmSA)
+* [Tipos de asociaciones](https://www.youtube.com/watch?v=HyyimjQVsNs&feature=youtu.be)
+* [Caso de estudio: la biblioteca](https://www.youtube.com/watch?v=FL2lKdSWub8&feature=youtu.be)
+* [Caso de estudio: la empresa](https://youtu.be/ItvruyhOEZs)
+
+
 # Tecnologías front
 * [Indice a HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Indice a Typescript](Typescript)
