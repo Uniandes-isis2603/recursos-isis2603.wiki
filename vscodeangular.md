@@ -9,10 +9,9 @@
 
 ## Instalar Angular
 
-Primero que todo, debe instalar `Angular`. Suponiendo que ya tiene instalado `Node.js`, vaya a una ventana de comando (CMD) y teclee el comando:
+Suponiendo que ya tiene instalado `Node.js`, abra una terminal y teclee el comando:
 
 `npm install -g @angular/cli`
-
 
 ## Crear la aplicación
 
@@ -28,15 +27,15 @@ Desde una ventana de comandos o desde una Terminal de VSCode, abriendo primero e
 |---|
 
 La aplicación angular-cli le pregunta:
-- Would you like to add Angular routing? No  // POr ahora digamos No
+- Would you like to add Angular routing? No  // Por ahora seleccionamos `No`
 
-- Luego el formato de `stylesheet`, podemos seleccionar  CSS.
+- Luego el formato de `stylesheet`, seleccionamos  CSS.
 
-El proceso toma un momento por favor espere! (Instala casi 300M en más de 30 mil archivos)
+El proceso toma un momento dado que se instalan casi 300M en más de 30 mil archivos.
 
 ## Instalar Bootstrap
 
-Paso 1: Vaya a la raíz de su proyecto y ejecute:
+Vaya a la raíz de su proyecto y ejecute:
 
 `npm install --save bootstrap`
 
@@ -44,7 +43,7 @@ Después de que este proceso termine, se habrá:
 *  instalado Bootstrap dentro de la carpeta node_modules de su proyecto.
 *  modificado el archivo `package.json`  para incluir la nueva dependencia `"bootstrap": "^4.4.1",`
 
-Paso 2: Agregue los estilos Bootstrap en el archivo `angular.json`. En el atributo styles, debe quedar:`
+Agregue los estilos Bootstrap en el archivo `angular.json`. En el atributo styles, debe quedar:`
 
 ```json
          "styles": [
@@ -55,7 +54,7 @@ Paso 2: Agregue los estilos Bootstrap en el archivo `angular.json`. En el atribu
 
 ## Ejecutar la Aplicación
 
-* En la ventana Terminal vaya a la carpeta raíz de su nuevo proyecto y teclee:
+En una consola vaya a la carpeta raíz de su nuevo proyecto y teclee:
 
 `ng serve`
 
@@ -67,7 +66,7 @@ Al final verá un mensaje:
 
 `i ｢wdm｣: Compiled successfully.`
 
-* Vaya la navegador y teclee `http://localhost:4200/ `
+Vaya al navegador y teclee `http://localhost:4200/ `
 
 Debe ver, entre otras cosas:
 
@@ -80,7 +79,7 @@ Voila !
 
 Hay varias extensiones de Angular para VSCode. Al menos debemos tener [Angular Essentials](https://marketplace.visualstudio.com/items?itemName=johnpapa.angular-essentials)(que incluye varias de las otras. 
 
-Vaya al Marketplace  e instale:
+Vaya al Marketplace e instale:
 
 |![new app](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/angularVS3.PNG)|
 |---|
