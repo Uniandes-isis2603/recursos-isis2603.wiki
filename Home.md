@@ -44,6 +44,8 @@ Los temas en particular son:
 * [Ejemplo Backstepbystep - Paso 2](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso2)
 * [Ejemplo Backstepbystep - Paso 3](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso3)
 * [Ejemplo Backstepbystep - Paso 4](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso4)
+* [Ejemplos de APIS](https://uniandes.sharepoint.com/sites/isis_csw/Documentos%20compartidos/Forms/AllItems.aspx?id=%2Fsites%2Fisis%5Fcsw%2FDocumentos%20compartidos%2FIsis2603%2F202010%2FCiclo1%2FSemana5%2FEjemplosAPIREST%2Epdf&parent=%2Fsites%2Fisis%5Fcsw%2FDocumentos%20compartidos%2FIsis2603%2F202010%2FCiclo1%2FSemana5&p=true&originalPath=aHR0cHM6Ly91bmlhbmRlcy5zaGFyZXBvaW50LmNvbS86Yjovcy9pc2lzX2Nzdy9FUldYTFVLM3MxWkh1d0xyYkMyNFdwY0IwUndhZW1DNG1UazA0Uk16UWVmRHpRP3J0aW1lPVEyZVp0ZEpSMkVn)
+* [Conexión API y lógica](https://www.youtube.com/watch?v=Q2Iv4fyvi5Q&feature=emb_logo) 
 
 #### Pruebas
 * [Postman - parte 1](https://www.youtube.com/watch?v=ZHrWk92_WSc&feature=youtu.be)
