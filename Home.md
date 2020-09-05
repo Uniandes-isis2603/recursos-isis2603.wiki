@@ -34,6 +34,17 @@ Los temas en particular son:
 * [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
 * [Prueba de asociaciones _composite_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
 
+#### API REST
+* [Conceptos básicos](https://dseuniandes.gitlab.io/arquitectura-rest/#1Conceptos)
+* [Diseño](https://dseuniandes.gitlab.io/arquitectura-rest/#2Diseno)
+* [Implementación](https://dseuniandes.gitlab.io/arquitectura-rest/#3Implementacion)
+* [Lista de chequeo](https://github.com/Uniandes-isis2603/backstepbystep/wiki/lqapi) 
+* [Ejemplo de implementación](https://www.youtube.com/watch?v=25k-iBHQ6us&feature=emb_logo)
+* [Ejemplo Backstepbystep - Paso 1](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso1)
+* [Ejemplo Backstepbystep - Paso 2](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso2)
+* [Ejemplo Backstepbystep - Paso 3](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso3)
+* [Ejemplo Backstepbystep - Paso 4](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso4)
+
 #### Pruebas
 * [Postman - parte 1](https://www.youtube.com/watch?v=ZHrWk92_WSc&feature=youtu.be)
 * [Postman - parte 2](https://www.youtube.com/watch?v=X-3ft3ARk-Q&feature=youtu.be)
