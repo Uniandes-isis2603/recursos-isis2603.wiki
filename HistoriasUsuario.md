@@ -4,6 +4,6 @@ Las HU son simples y se pueden escribir en varios niveles de granularidad para r
 
 Una HU se debe poder escribir en una tarjeta de 7 x 12 cm, usando el siguiente patrón lingüístico:
 
-"**Como** un <rol del usuario> **quiero** <objetivo> **para** <beneficio>"
+"**Como** un _rol del usuario_ **quiero** _objetivo_ **para** _beneficio_"
 
  
