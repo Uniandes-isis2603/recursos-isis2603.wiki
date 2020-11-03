@@ -8,11 +8,8 @@ Una HU se debe poder escribir en una tarjeta de 7 x 12 cm, usando el siguiente p
 
 Un ejemplo de una historia de usuario sería el siguiente:
 
-|**Título**|
+|**Ver comentarios de restaurantes cercanos**|
 |---|
-|Ver comentarios de restaurantes cercanos|
-|---|
-|**Descripción**|
 |Como un usuario quiero ver los comentarios de restaurantes cercanos para reservar uno en particular.|
 
  
