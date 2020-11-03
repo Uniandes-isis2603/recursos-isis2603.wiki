@@ -53,7 +53,7 @@ Los temas en particular son:
 * [Postman - parte 3](https://www.youtube.com/watch?v=g-XmOocx9VA&feature=youtu.be)
 
 # Casos de uso
-* [Casos de uso](CasoUso)
+* [Historias de usuario](HistoriasUsuario)
 
 
 
