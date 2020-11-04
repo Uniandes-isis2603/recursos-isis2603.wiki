@@ -45,7 +45,7 @@ A continuación se presenta una historia de usuario junto con sus criterios de a
 [Bill Wake](https://www.coursera.org/lecture/uva-darden-getting-started-agile/bill-wake-on-invest-sWjWB) ha definido seis criterios útiles
 para evaluar si nuestras historias son aptas para el uso previsto o si requieren algun trabajo adicional.
 
-Esos criterios están representados por el acrónimo INVEST: Independiente, Negociable, Valioso, Estimable, Pequeño (_small_: del tamaño adecuado) y comprobable (_testeable_). 
+Esos criterios están representados por el acrónimo INVEST: Independiente, Negociable, Valiosa, Estimable, Pequeña (_small_: del tamaño adecuado) y comprobable (_testeable_). 
 
 ### Independiente
 
@@ -54,3 +54,11 @@ Las historias de usuario deben ser independientes o muy poco acopladas entre sí
 ### Negociable
 
 Los detalles de las historias deberían ser negociables. Las historias no son un contrato escrito; por el contrario, las historias son marcadores de posición para las conversaciones donde se negociarán los detalles. Las buenas historias capturan claramente la esencia de la funcionalidad deseada pero dejan espacio para que el propietario del producto, las partes interesadas y el equipo negocien los detalles.
+
+### Valiosa
+
+Las historias deben ser valiosas para un cliente, un usuario o ambos. Si una historia no es valiosa para ninguno de los dos, no pertenece al listado de productos a desarrollar (_product backlog_). 
+
+### Estimable
+
+Las historias deben ser estimables por el equipo que las diseñará, construirá y probará. Las estimaciones proporcionan una indicación del tamaño y, por lo tanto, del esfuerzo y costo de las historias. De este modo, las historias más grandes requieren más esfuerzo y, por lo tanto, cuesta más dinero desarrollarlas que las historias más pequeñas.
