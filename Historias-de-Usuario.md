@@ -1,3 +1,5 @@
+## Definición
+
 Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles para todos los stakeholders (clientes, usuarios, desarrolladores).
 
 Las HU son simples y se pueden escribir en varios niveles de granularidad para refinarlas progresivamente.
@@ -36,3 +38,19 @@ A continuación se presenta una historia de usuario junto con sus criterios de a
 |- Verficar que los videos tengan extensión .mp4 y un tamaño menor a 1 GB|
 |- Verificar que el archivo no tenga restricciones de DRM|
  
+## INVEST
+
+¿Cómo sabemos si las historias que hemos escrito son buenas historias? 
+
+[Bill Wake](https://www.coursera.org/lecture/uva-darden-getting-started-agile/bill-wake-on-invest-sWjWB) ha definido seis criterios útiles
+para evaluar si nuestras historias son aptas para el uso previsto o si requieren algun trabajo adicional.
+
+Esos criterios están representados por el acrónimo INVEST: Independiente, Negociable, Valioso, Estimable, Pequeño (_small_: del tamaño adecuado) y comprobable (_testeable_). 
+
+### Independiente
+
+Las historias de usuario deben ser independientes o muy poco acopladas entre sí. Las historias que muestran un alto grado de interdependencia complican la estimación, la priorización y la planificación.
+
+### Negociable
+
+Los detalles de las historias deberían ser negociables. Las historias no son un contrato escrito; por el contrario, las historias son marcadores de posición para las conversaciones donde se negociarán los detalles. Las buenas historias capturan claramente la esencia de la funcionalidad deseada pero dejan espacio para que el propietario del producto, las partes interesadas y el equipo negocien los detalles.
