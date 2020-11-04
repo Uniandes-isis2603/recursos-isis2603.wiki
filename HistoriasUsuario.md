@@ -21,13 +21,13 @@ Si el anverso de la carta tiene una descripción de unas pocas líneas de la HU,
 
 Los CA son una forma importante de capturar y comunicar, desde la perspectiva del propietario del producto, cómo determinar si la historia se ha implementado correctamente.
 
-Los CA también pueden ser una forma útil de crear historias iniciales y refinarlas a medida que se conocen más detalles. Este enfoque a veces se denomina Acceptance-Test-Driven Development (ATTD)(ATTD). La idea es bastante intuitiva.
+Los CA también pueden ser una forma útil de crear historias iniciales y refinarlas a medida que se conocen más detalles. Este enfoque a veces se denomina Acceptance-Test-Driven Development (ATTD)(ATTD).
 
 A continuación se presenta una historia de usuario junto con sus criterios de aceptación.
 
 |**Subir archivos**|
 |---|
-|Como un usuario de la Wiki quiero subir archivos para compartirlo con mis colegas.|
+|Como usuario de la Wiki quiero subir archivos para compartirlos con mis colegas.|
 
 |**Criterios de aceptación**|
 |---|
