@@ -1,4 +1,4 @@
-Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles tanto para todos los stakeholders (clientes, usuarios, desarrolladores).
+Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles para todos los stakeholders (clientes, usuarios, desarrolladores).
 
 Las HU son simples y se pueden escribir en varios niveles de granularidad para refinarlas progresivamente.
 
