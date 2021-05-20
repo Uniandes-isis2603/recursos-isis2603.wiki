@@ -12,7 +12,7 @@ Un ejemplo de una historia de usuario sería el siguiente:
 
 |**Ver comentarios de restaurantes cercanos**|
 |---|
-|Como **cliente del restaurante** quiero ver los comentarios de restaurantes cercanos para reservar uno en particular.|
+|Como _cliente del restaurante_ quiero ver los comentarios de restaurantes cercanos para reservar uno en particular.|
 
 Como se observa, las tarjetas no están destinadas a capturar toda la información del requisito. De hecho, se usan deliberadamente tarjetas pequeñas con espacio limitado para promocionar la brevedad. Una tarjeta debe contener algunas frases que capturen la esencia o la intención de un requisito. Por tanto, sirven como marcador de posición para discusiones más detalladas que tomarán lugar entre las partes interesadas, el propietario del producto y el equipo de desarrollo.
 
