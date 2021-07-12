@@ -10,6 +10,9 @@ Los temas en particular son:
 * [Caso de estudio: la biblioteca](https://www.youtube.com/watch?v=FL2lKdSWub8&feature=youtu.be)
 * [Caso de estudio: la empresa](https://youtu.be/ItvruyhOEZs)
 
+# Persistencia
+* [JPA](JPA)
+
 
 # Tecnologías front
 * [Indice a HTML, CSS y Bootstrap](TecnologiasWeb)
