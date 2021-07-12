@@ -47,12 +47,11 @@ Veamos el ejemplo en java de la entidad <span style="font-family:courier new,cou
 
 
 ```java
-@javax.persistence.Entity
-public class EmployeeEntity implements java.io.Serializable
+@Entity
+public class EmployeeEntity
 {
-    private static final long serialVersionUID = 1L;
 
-    @javax.persistence.Id
+    @Id
     private Long id;
 
     private Double salary;
@@ -86,12 +85,7 @@ public class EmployeeEntity implements java.io.Serializable
 }
 ```
 
-
-Tenemos que la clase debe ser serializable y que está anotada por <span style="font-family:courier new,courier,monospace">@Entity</span> (<span style="font-family:courier new,courier,monospace">@iavax.persistence.Entity</span>). Adicionalmente, el atributo id, que fue definido como la llave primaria está anotado por <span style="font-family:courier new,courier,monospace">@Id</span>  (<span style="font-family:courier new,courier,monospace">@iavax.persistence.Id</span>).
-
-
-
-
+Tenemos que la clase debe estar anotada por `@Entity`. Adicionalmente, el atributo id, que fue definido como la llave primaria está anotado por `@Id`.
 
 # ![](https://i.imgur.com/TxMjTBf.png)  <a id="2acceso"></a> Acceso a la base de datos utilizando JPA.
 
