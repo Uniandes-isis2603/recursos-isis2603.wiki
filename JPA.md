@@ -41,10 +41,7 @@ En la [Guía de las anotaciones en JPA](http://www.objectdb.com/api/java/jpa/ann
 |||GenerationType.TABLE|
 |||GenerationType.SEQUENCE|
 
-
 Veamos el ejemplo en java de la entidad <span style="font-family:courier new,courier,monospace">EmployeeEntity</span>:
-
-
 
 ```java
 @Entity
@@ -89,17 +86,18 @@ Tenemos que la clase debe estar anotada por `@Entity`. Adicionalmente, el atribu
 
 # ![](https://i.imgur.com/TxMjTBf.png)  <a id="2acceso"></a> Acceso a la base de datos utilizando JPA.
 
-Como vimos en la sección anterior el concepto de <span style="font-family:courier new,courier,monospace">`Entity`</span> en JPA permite representar objetos persistentes que se guardan en registros de la base de datos.
+Como vimos en la sección anterior el concepto de `Entity` en JPA permite representar objetos persistentes que se guardan en registros de la base de datos.
 
-El interface <span style="font-family:courier new,courier,monospace">`EntityManager` </span>es el elemento principal de JPA para acceder a la base de datos. Tiene servicios para crear queries, crear objetos persistentes, borrarlos, etc. Las siguientes líneas de código ilustran lo anterior.
+La interface `JpaRepository` es una herramienta en Spring para acceder a la base de datos. Tiene servicios para crear queries, crear objetos persistentes, borrarlos, etc. Las siguientes líneas de código ilustran lo anterior.
 
 ```java
-...
-    @PersistenceContext(unitName = "CompanyPU")
-    EntityManager em;
-    CompanyEntity company = em.find(CompanyEntity.class, id);
-   ...
+
+   @Repository
+   public interface EmployeeRepository extends JpaRepository<EmployeeEntity, Long> {
+
+   }
 ```
+Se está definiendo una interface `EmployeeRepository` que extiende de `JpaRepository`.
 
 En la línea 3 se está declarando un  <span style="font-family:courier new,courier,monospace">EntityManager</span> llamado <span style="font-family:courier new,courier,monospace">em</span>. Luego se utiliza para buscar un objeto <span style="font-family:courier new,courier,monospace">CompanyEntity</span> dado un <span style="font-family:courier new,courier,monospace">id</span> (llave primaria) utilizando el método <span style="font-family:courier new,courier,monospace">find (línea 4)</span>. Este método, predefinido en el API de JPA, busca el registro en la base de datos en la tabla <span style="font-family:courier new,courier,monospace">COMPANYENTITY</span> utilizando el <span style="font-family:courier new,courier,monospace">id</span> dado y retorna un objeto de la clase java <span style="font-family:courier new,courier,monospace">CompanyEntity</span> que queda referenciado por la variable company<span style="font-family:courier new,courier,monospace">.</span>
 
