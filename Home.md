@@ -14,7 +14,7 @@ Los temas en particular son:
 * [JPA](JPA)
 ## Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
-* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared)-OneToMany)
+* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
 
 
