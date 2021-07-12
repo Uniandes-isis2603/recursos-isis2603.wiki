@@ -154,7 +154,7 @@ Cada relación entre las clases debe anotarse de acuerdo con la semántica de la
     1. Un departamento tiene muchos empleados (_one to many_)
     2. Un empleado trabaja para un departamento (_many to one_)
 
-Podemos utilizar un diagrama de entidades para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre _Company_ y _Department_. En términos de las entidades, esta relación es bidireccional, es decir, hay dos relaciones que se deben definir: una compañía puede tener muchos departamentos (_one to many_) y un departamento le pertenece a una única compañía (_many to one_). 
+Podemos utilizar un diagrama de entidades (ver Figura 6) para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre _Company_ y _Department_. En términos de las entidades, esta relación es bidireccional, es decir, hay dos relaciones que se deben definir: una compañía puede tener muchos departamentos (_one to many_) y un departamento le pertenece a una única compañía (_many to one_). 
 
 Note que lo más importante es definir las propiedades del extremo de la relación. En el caso del extremo `departments`, la propiedad de cardinalidad dice `OneToMany` y que está `mappedBy`, es decir, el atributo correspondiente al otro lado se llama `company`.  El extremo `departments` también tiene seleccionada la opción `Fetch= Lazy` que significa que cuando cargue una compañía, no cargue al mismo tiempo los departamentos sino que lo haga "perezosamente" hasta cuando los necesite. Esto puede tener un impacto importante en el desempeño de la aplicación.  
 
@@ -165,22 +165,19 @@ En el caso del extremo `company`, la cardinalidad es `ManyToOne`.
 |Figura 6|
 
 
-La relación entre <span style="font-family:courier new,courier,monospace">Department</span> y <span style="font-family:courier new,courier,monospace">Employee</span> se modela de la misma forma que la anterior. Cuando este modelo de entidades, lo llevamos  a java, los extremos se convierten en atributos de las clases. En el caso del extremo "departments" este será un atributo de la clase <span style="font-family:courier new,courier,monospace">CompanyEntity</span> que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad OneTomany, su tipo de dato debe ser una colección: <span style="font-family:courier new,courier,monospace">Collection<span style="color:#333333"><</span>DepartmentEntity<span style="color:#333333">></span></span> . Veamos el código: 
+La relación entre `Department` y `Employee` se modela de la misma forma que la anterior. Cuando este modelo de entidades lo llevamos  a java, los extremos se convierten en atributos de las clases. En el caso del extremo `departments`, este será un atributo de la clase `CompanyEntity` que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad `OneToMany`, su tipo de dato debe ser una colección: `Collection<DepartmentEntity>`. Veamos el código: 
 
 ```java
-@javax.persistence.Entity
-public class CompanyEntity implements java.io.Serializable
-{
-    private static final long serialVersionUID = 1L;
-
-    @javax.persistence.Id
+@Entity
+public class CompanyEntity{
+    @Id
     private Long id;
 
     private String name;
 
-    @javax.persistence.OneToMany(
+    @OneToMany(
         mappedBy = "company",
-        fetch = javax.persistence.FetchType.LAZY
+        fetch = FetchType.LAZY
     )
     Collection<DepartmentEntity> departments;
 
@@ -211,26 +208,23 @@ public class CompanyEntity implements java.io.Serializable
 }
 ```
 
-
-En la clase <span style="font-family:courier new,courier,monospace">DepartmenEntity</span> debe obligatoriamente definirse el atributo "company" al que se hace referencia en la anotación <span style="font-family:courier new,courier,monospace">OneToMany (ver línea 13 en el código anterior). </span>Podemos ver el código de la clase <span style="font-family:courier new,courier,monospace">DepartmentEntity</span> para ver cómo se definió el atributo <span style="font-family:courier new,courier,monospace">company</span> y también para ver cómo se define el extremo que relaciona <span style="font-family:courier new,courier,monospace">Department</span> con <span style="font-family:courier new,courier,monospace">Employee</span>, en este caso llamado <span style="font-family:courier new,courier,monospace">employees</span>: 
+En la clase `DepartmenEntity` debe obligatoriamente definirse el atributo `company` al que se hace referencia en la anotación `OneToMany`. Podemos ver a continuación el código de la clase `DepartmentEntity` para ver cómo se definió el atributo `company` y también para ver cómo se define el extremo que relaciona `Department` y `Employee`, en este caso llamado `employees`: 
 
 ```java
-@javax.persistence.Entity
-public class DepartmentEntity implements java.io.Serializable
-{
-    private static final long serialVersionUID = 1L;
+@Entity
+public class DepartmentEntity {
 
-    @javax.persistence.Id
+    @Id
     private Long id;
 
     private String name;
 
-    @javax.persistence.ManyToOne(
-    )
+    @ManyToOne
     Company company;
-    @javax.persistence.OneToMany(
+
+    @OneToMany(
         mappedBy = "department", 
-        fetch = javax.persistence.FetchType.LAZY
+        fetch = FetchType.LAZY
     )
     Collection<EmployeeEntity> employees;
 
@@ -269,8 +263,7 @@ public class DepartmentEntity implements java.io.Serializable
 
 ```
 
-
-La línea 14 tienen la definición del atributo <span style="font-family:courier new,courier,monospace">company</span> que tiene una anotacion <span style="font-family:courier new,courier,monospace">@ManyToOne</span>. La línea 19 tiene la definición del atributo <span style="font-family:courier new,courier,monospace">employees</span>, que es una coleción de <span style="font-family:courier new,courier,monospace">EmployeeEntity</span> y que tiene una anotación <span style="font-family:courier new,courier,monospace">OneToMany.</span>
+En el código se observa la definición del atributo `company` que tiene una anotacion `@ManyToOne`. También se tiene la definición del atributo `employees` que es una coleción de `EmployeeEntity` con una anotación `OneToMany`.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="21tomany"></a>Relaciones OneToMany, ManyToMany
 
