@@ -22,7 +22,7 @@ Como se observa en la Figuara 3, cada instancia de la clase `EmployeeEntity` pue
 |  :--:  |
 |Figura 3|
 
-> En nuestra convención de nombramiento, a cada clase del modelo conceptual que se convierte en una entidad, al nombre de la clase se le agrega la palabra "<span style="font-family:courier new,courier,monospace">Entity</span>". Si la clase en el modelo conceptual era <span style="font-family:courier new,courier,monospace">Employee</span>, en el modelo de entidades será <span style="font-family:courier new,courier,monospace">EmployeeEntity</span>.
+> En nuestra convención de nombramiento, al nombre de cada clase del modelo conceptual que se convierte en una entidad se le agrega la palabra `Entity`. Si la clase en el modelo conceptual era, por ejemplo, `Employee`, en el modelo de entidades será `EmployeeEntity`.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12anotaciones"></a>Anotaciones básicas para definir las Entidades
 
