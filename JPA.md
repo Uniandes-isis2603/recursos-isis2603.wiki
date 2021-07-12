@@ -88,7 +88,9 @@ Tenemos que la clase debe estar anotada por `@Entity`. Adicionalmente, el atribu
 
 Como vimos en la sección anterior el concepto de `Entity` en JPA permite representar objetos persistentes que se guardan en registros de la base de datos.
 
-La interface `JpaRepository` es una herramienta en Spring para acceder a la base de datos. Tiene servicios para crear queries, crear objetos persistentes, borrarlos, etc. Las siguientes líneas de código ilustran lo anterior.
+La interface `JpaRepository` es una herramienta en Spring para acceder a la base de datos. Tiene servicios para crear objetos persistentes, obtenerlos, borrarlos y  crear queries personalizadas. 
+
+En el siguiente ejemplo se está definiendo una interface `EmployeeRepository` que extiende de `JpaRepository`.
 
 ```java
 
@@ -97,25 +99,16 @@ La interface `JpaRepository` es una herramienta en Spring para acceder a la base
 
    }
 ```
-Se está definiendo una interface `EmployeeRepository` que extiende de `JpaRepository`.
 
-En la línea 3 se está declarando un  <span style="font-family:courier new,courier,monospace">EntityManager</span> llamado <span style="font-family:courier new,courier,monospace">em</span>. Luego se utiliza para buscar un objeto <span style="font-family:courier new,courier,monospace">CompanyEntity</span> dado un <span style="font-family:courier new,courier,monospace">id</span> (llave primaria) utilizando el método <span style="font-family:courier new,courier,monospace">find (línea 4)</span>. Este método, predefinido en el API de JPA, busca el registro en la base de datos en la tabla <span style="font-family:courier new,courier,monospace">COMPANYENTITY</span> utilizando el <span style="font-family:courier new,courier,monospace">id</span> dado y retorna un objeto de la clase java <span style="font-family:courier new,courier,monospace">CompanyEntity</span> que queda referenciado por la variable company<span style="font-family:courier new,courier,monospace">.</span>
-
-<span style="font-family:courier new,courier,monospace"></span>La anotación <span style="font-family:courier new,courier,monospace">@PersistenceContext</span> es muy importante porque permite asociar el entity manager con la unidad de persistencia llamada "CompanyPU". La configuración de esta unidad de persistencia se hace por fuera del código en un archivo de configuración llamado <span style="font-family:courier new,courier,monospace">persistence.xml</span>. Allí se define la información necesaria para conectarse con la base de datos que se esté utilizando.
-
-## ![](https://i.imgur.com/SGWYM1c.png)  <a id="21em"></a> Clases de Persistencia y el "Entity Manager"
-
-La decisión de diseño para la capa de persistencia consiste en tener una clase de persistencia por cada entidad. Cada clase de persistencia es EJB sin estado (<span style="font-family:courier new,courier,monospace">@Stateless</span>). La lógica de la aplicación se comunica con estas clases que manipulan las entidades persistentes utilizando un Entity Manager. En el ejemplo company hay tres clases de persistencia, una por cada entidad: <span style="font-family:courier new,courier,monospace">CompanyPersistence</span>, <span style="font-family:courier new,courier,monospace">DeparmentPersistence</span> y <span style="font-family:courier new,courier,monospace">EmployeePersistence</span>. Cada clase de persistencia tiene una dependencia hacia la entidad que maneja.
-
-Para responder a los servicios básicos CRUD, cada clase de persistencia tiene los métodos:
+La decisión de diseño para la capa de persistencia consiste en tener una clase de persistencia (o Repository) por cada entidad. La lógica de la aplicación se comunica con estas clases que manipulan las entidades persistentes. Para responder a los servicios básicos CRUD, cada clase de persistencia tiene acceso a los métodos:
 
 ||Método|Parámetros|Retorno|
 |:---:|:---:|:---:|:---:|
-|C|create|el objeto de la entidad que se quiere persistir.|retorna el objeto que se persistió incluido el `id`(llave primaria) que la base de datos generó.|
-|R|find|`id`: llave primaria de la entidad que se va a buscar.|objeto de la entidad correspondiente si la encuentra `null` si no.|
-|R|finAll||retorna la colección de todos los objetos que existen en la base de datos de la entidad correspondiente.|
-|U|update|el objeto de la entidad que se quiere actualizar.|el objeto actualizado.|
-|D|delete|`id`: llave primaria de la entidad que se va a borrar.|void|
+|C|save|El objeto de la entidad que se quiere persistir|El objeto que se persistió incluido el `id`(llave primaria) que la base de datos generó|
+|R|findById|`id`: llave primaria de la entidad que se va a buscar|Objeto de la entidad correspondiente|
+|R|findAll||Retorna la colección de todos los objetos que existen en la base de datos de la entidad correspondiente.|
+|U|save|El objeto de la entidad que se quiere actualizar|El objeto actualizado|
+|D|deleteById|`id`: llave primaria de la entidad que se va a borrar.|void|
 
 
 Una clase de persistencia puede tener muchos otros métodos adicionales al CRUD, la mayoría de estos pueden estar relacionados con consultas y cálculos sobre la base de datos. del ejemplo anterior, en la clase CompanyPersistence tenemos un método que se ocupa de devolver la entidad compañía que coincide con un nombre dado.
