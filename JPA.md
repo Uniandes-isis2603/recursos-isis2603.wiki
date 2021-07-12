@@ -129,37 +129,36 @@ El Contexto de Persistencia es el conjunto de todos los objetos (entidades) que 
 
 A estos objetos en el contexto de persistencia les ocurre:
 
-1.  Acceso Base de datos: Solo hay una representación en memoria para un objeto (entity) dado y si se pregunta por ese objeto y ya está en el contexto no se accede de nuevo a la base de datos.
-2.  Actualizaciones automáticas: Si se cambia el valor de un atributo en uno de estos objetos, ese valor se cambiará automáticamente en la base de datos (sin necesidad de hacer una actualización explícita. Si los objetos tienen atributos que representan relaciones con otros objetos y estos atributos están anotados con el atributo `Cascade.Persist` o `Cascade.ALL`, también se actualizarán esos objetos relacionados.
+1.  Acceso Base de datos: solo hay una representación en memoria para un objeto (_entity_) dado y si se pregunta por ese objeto y ya está en el contexto no se accede de nuevo a la base de datos.
+2.  Actualizaciones automáticas: si se cambia el valor de un atributo en uno de estos objetos, ese valor se cambiará automáticamente en la base de datos (sin necesidad de hacer una actualización explícita. Si los objetos tienen atributos que representan relaciones con otros objetos y estos atributos están anotados con el atributo `Cascade.Persist` o `Cascade.ALL`, también se actualizarán esos objetos relacionados.
 
 ## ![](https://i.imgur.com/TeVYj8m.png) <a id="24referencias"></a>Referencias y material complementario 
-
 
 *   [Arquitectura JPA](http://openjpa.apache.org/builds/1.2.3/apache-openjpa/docs/jpa_overview_arch.html)
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="3relaciones"></a>Relaciones entre las clases
 
-
-Vamos a utilizar el diagrama conceptual de la  Figura 5, para explicar cómo con JPA se define, desde las clases Java utilizando anotaciones, la correspondencia con las tablas.  
+Vamos a utilizar el diagrama conceptual de la Figura 5, para explicar cómo con JPA se define, desde las clases Java utilizando anotaciones, la correspondencia con las tablas.  
 
 |![Figura 5](https://i.imgur.com/BtYvEPB.png)|
 |  :--:  |
 |Figura 5|
 
-
-Cada Relación entre las clases debe anotarse de acuerdo con la semántica de la relación. Si tomamos el modelo de clases en la figura anterior, podemos ver que hay dos relaciones:
+Cada relación entre las clases debe anotarse de acuerdo con la semántica de la relación. Si tomamos el modelo de clases en la figura anterior, podemos ver que hay dos relaciones:
 
 1.  La entidad `Company` tiene una relación  con la entidad `Department`:
-    1.  una compañía puede tener muchos departamentos (one to many)
-    2.  un departamento le pertenece a una única compañía (many to one)
+    1. Una compañía puede tener muchos departamentos (_one to many_)
+    2. Un departamento le pertenece a una única compañía (_many to one_)
+
 2.  La entidad `Departement` tiene una relación  con la entidad `Employee`:
+    1. Un departamento tiene muchos empleados (_one to many_)
+    2. Un empleado trabaja para un departamento (_many to one_)
 
-    1.  Un departamento tiene muchos empleados (one to many)
-    2.  Un empleado trabaja para un departamento (many to one)
+Podemos utilizar un diagrama de entidades para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre _Company_ y _Department_. En términos de las entidades, esta relación es bidireccional, es decir, hay dos relaciones que se deben definir: una compañía puede tener muchos departamentos (_one to many_) y un departamento le pertenece a una única compañía (_many to one_). 
 
-Podemos utilizar un diagrama de entidades para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre Company y Departments. En términos de las entidades, esta relación es bidireccional, es decir, hay dos relaciones que se deben definir: - una compañía puede tener muchos departamentos (one to many) y - un departamento le pertenece a una única compañía (many to one). Note que lo más importante es definir las propiedades del extremo de la relación. En el caso del extremo "<span style="font-family:courier new,courier,monospace">departments</span>" , la propiedad de cardinalidad dice <span style="font-family:courier new,courier,monospace">OneToMany</span> y que está <span style="font-family:courier new,courier,monospace">mappedBy</span>, es decir, el atributo correspondiente al otro lado se llama <span style="font-family:courier new,courier,monospace">company</span>.  El extremo "<span style="font-family:courier new,courier,monospace">departments</span>" también tiene seleccionada la opción <span style="font-family:courier new,courier,monospace">Fetch= Lazy</span> que significa que cuando cargue una compañía, no cargue al mismo tiempo los departamentos sino que lo haga "perezosamente" hasta cuando los necesite. Esto puede tener un impacto importante en el desempeño de la aplicación.  
+Note que lo más importante es definir las propiedades del extremo de la relación. En el caso del extremo `departments`, la propiedad de cardinalidad dice `OneToMany` y que está `mappedBy`, es decir, el atributo correspondiente al otro lado se llama `company`.  El extremo `departments` también tiene seleccionada la opción `Fetch= Lazy` que significa que cuando cargue una compañía, no cargue al mismo tiempo los departamentos sino que lo haga "perezosamente" hasta cuando los necesite. Esto puede tener un impacto importante en el desempeño de la aplicación.  
 
-En el caso del extremo "company", la cardinalidad es ManyToOne.
+En el caso del extremo `company`, la cardinalidad es `ManyToOne`.
 
 |![Figura 6](https://i.imgur.com/G8wtDWV.png)|
 |  :--:  |
