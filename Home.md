@@ -12,6 +12,10 @@ Los temas en particular son:
 
 # Persistencia
 * [JPA](JPA)
+## Ejemplos adicionales sobre entidades y relaciones
+* [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
+* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared)-OneToMany)
+* [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
 
 
 # Tecnologías front
