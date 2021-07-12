@@ -110,12 +110,12 @@ La decisión de diseño para la capa de persistencia consiste en tener una clase
 |U|save|El objeto de la entidad que se quiere actualizar|El objeto actualizado|
 |D|deleteById|`id`: llave primaria de la entidad que se va a borrar.|void|
 
-
-Una clase de persistencia puede tener muchos otros métodos adicionales al CRUD, la mayoría de estos pueden estar relacionados con consultas y cálculos sobre la base de datos. del ejemplo anterior, en la clase CompanyPersistence tenemos un método que se ocupa de devolver la entidad compañía que coincide con un nombre dado.
+Una clase de persistencia puede tener muchos otros métodos adicionales al CRUD, la mayoría de estos pueden estar relacionados con consultas y cálculos sobre la base de datos. Por ejemplo, se puede definir un método que se ocupa de devolver un empleado que coincide con un nombre dado.
 
 ||Método|Parámetros|Retorno|
 |:---:|:---:|:---:|:---:|
-|R|findByName|`name`: nombre de la compañía que se quiere buscar.|objeto de la entidad correspondiente si la encuentra `null` si no.|
+|R|findByName|`name`: nombre del empleado que se quiere buscar.|Objeto de la entidad correspondiente si la encuentra.|
+
 
 
 
