@@ -1,14 +1,12 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1modelo"></a> Modelo de entidades en la Persistencia con JPA.
 
-Los desarrolladores de aplicaciones en lenguajes de programación orientados por objetos (OO), como Java, cuyos datos son persistidos en bases de datos relacionales, enfrentan un problema conocido como _impedance mismatch_. Este problema se crea por la no concordancia entre la forma de modelar los datos en OO y en relacional. El desarrollador debe hacer un esfuerzo para "traducir" de un lado para otro. La siguiente figura ilustra el problema. En la figura hay un elemento llamado "Mapping" cuya responsabilidad es realizar la correspondencia entre los modelos.
+Los desarrolladores de aplicaciones en lenguajes de programación orientados por objetos (OO), como Java, cuyos datos son persistidos en bases de datos relacionales, enfrentan un problema conocido como _impedance mismatch_. Este problema se crea por la no concordancia entre la forma de modelar los datos en OO y en relacional. El desarrollador debe hacer un esfuerzo para "traducir" de un lado para otro. La Figura 1 ilustra el problema. El elemento llamado "Mapping" tiene la responsabilidad de realizar la correspondencia entre los modelos.
 
 |![Figura 1](https://i.imgur.com/2RArRMp.png)|
 |  :--:  |
-|Figura 1. Tomada de (https://www.service-architecture.com/articles/object-oriented-databases/impedance_mismatch.html)|
+|Figura 1. Tomada de https://www.service-architecture.com/articles/object-oriented-databases/impedance_mismatch.html|
 
-Para ayudar a los desarrolladores a resolver el problema, existen los ORM Object-relational mapping. En el mundo de java, el más popular es JPA (Java Persistence API). JPA ofrece servicios para realizar las correspondencias o _Mappings_ entre los objetos y las tablas relacionales y servicios para acceder a la base de datos. Es un conjunto de interfaces independientes de un proveedor específico y existen varias implementaciones como por ejemplo _EclipseLink_, Hibernate o TopLink.
-
-En las siguientes secciones vamos a ir desarrollando los distintos servicios del API.
+Para ayudar a los desarrolladores a resolver el problema, existen los Object-relational mapping (ORM). En el mundo de Java, el más popular es Java Persistence API (JPA). JPA ofrece servicios para realizar las correspondencias o _Mappings_ entre los objetos y las tablas relacionales y servicios para acceder a la base de datos. Es un conjunto de interfaces independientes de un proveedor específico y existen varias implementaciones como por ejemplo _EclipseLink_, _Hibernate_ o _TopLink_.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="11mapeo"></a>El mapeo de los objetos a las tablas
 
