@@ -16,15 +16,13 @@ En JPA se utilizan anotaciones sobre las clases, atributos y métodos para defin
 |  :--:  |
 |Figura 2|
 
-Cada instancia de la clase `EmployeeEntity` puede convertirse en una fila en la tabla `EMPLOYEEENTITY`. Luego, al cambiar los valores de los atributos de los objetos, estos valores se cambiarán también en la fila donde están guardados.
+Como se observa en la Figuara 3, cada instancia de la clase `EmployeeEntity` puede convertirse en una fila en la tabla `EMPLOYEEENTITY`. Luego, al cambiar los valores de los atributos de los objetos, estos valores se cambiarán también en la fila donde están guardados.
 
 |![Figura 3](https://i.imgur.com/QQLl7PN.png)|
 |  :--:  |
 |Figura 3|
 
-
-
->   En nuestra convención de nombramiento, a cada clase del modelo conceptual que se convierte en una entidad, al nombre de la clase se le agrega la palabra "<span style="font-family:courier new,courier,monospace">Entity</span>". Si la clase en el modelo conceptual era <span style="font-family:courier new,courier,monospace">Employee</span>, en el modelo de entidades será <span style="font-family:courier new,courier,monospace">EmployeeEntity</span>.
+> En nuestra convención de nombramiento, a cada clase del modelo conceptual que se convierte en una entidad, al nombre de la clase se le agrega la palabra "<span style="font-family:courier new,courier,monospace">Entity</span>". Si la clase en el modelo conceptual era <span style="font-family:courier new,courier,monospace">Employee</span>, en el modelo de entidades será <span style="font-family:courier new,courier,monospace">EmployeeEntity</span>.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12anotaciones"></a>Anotaciones básicas para definir las Entidades
 
