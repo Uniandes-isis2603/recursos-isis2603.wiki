@@ -117,41 +117,15 @@ Una clase de persistencia puede tener muchos otros métodos adicionales al CRUD,
 |R|findByName|`name`: nombre del empleado que se quiere buscar.|Objeto de la entidad correspondiente si la encuentra.|
 
 
-
-
-La clase <span style="font-family:courier new,courier,monospace">`EmployeePersistence` </span>puede tener métodos que devuelvan el empleado que tiene el salario más alto o el promedio de salarios de todos los empleados o el promedio de salarios por departamento o el departamento que tiene el mayor número de empleados.
-
-Los métodos de las clases de persistencia reciben y devuelven entidades y/o valores simples. La capa de persistencia no maneja DTOs. Esto quiere decir que, en este diseño, no hay ninguna relación entre la capa de persistencia y la capa de recursos. En la mitad de los dos está la lógica de la aplicación.
-
-Los métodos se las clases de persistencia se pueden probar de manera aislada sin los recursos o la lógica. Sólo se necesitan las clases de persistencia las clases de las entidades para realizar las pruebas.
-
-## ![](https://i.imgur.com/SGWYM1c.png)  <a id="22transacciones"></a>Transacciones
-
-
-Una transacción define una unidad lógica de trabajo que tiene éxito o no producirá ningún resultado en absoluto. Una transacción distribuida es una transacción donde, por ejemplo, clientes distintos y distribuidos en la red, acceden y actualizan la misma base de datos.
-
-Java Transaction API (JTA) permite a las aplicaciones [JEE](https://rcasalla.gitbooks.io/libro-desarrollo-de-software/content/GLOSSARY.html#jee "Java Enterprise Edition") realizar transacciones distribuidas. Estas transacciones pueden ser:
-
-*   Manejadas por el contenedor (Container-Managed Transactions): en este caso el desarrollador no tiene necesidad de escribir código para iniciar o terminar una transacción (commit/rollback). Cuando inicia la ejecución de un método dentro del contenedor, este se ejecuta en la transacción que esté abierta (si no hay ninguna entonces inicia una), la ejecución del método hará parte de la transacción. Se realizará un `commit` de la transacción cuando el método que la inició termine.
-*   Manejadas por el Bean (Bean-Managed Transactions): en este caso el desarrollador define cuando inicia y termina una transacción. Para esto debe usar la interface`javax.transaction.UserTransaction` que tiene los servicios de creación, commit y rollback de las transacciones.
-
-
-
->  En nuestros ejemplos [JEE](https://rcasalla.gitbooks.io/libro-desarrollo-de-software/content/GLOSSARY.html#jee "Java Enterprise Edition") siempre hemos utilizado transacciones manejadas por el contenedor. Quiere decir que los métodos siempre se ejecutan dentro de una transacción (todo o nada). Esto incluye los métodos que utilizan `EntiyManager` para acceder y/o modificar la base de datos.
-
-
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="23contexto"></a>Contexto de Persistencia y ciclo de vida de las entidades
 
-
-Cuando un objeto de una clase anotada con `Entity` es creado, este está en un estado que no tiene, todavía, ninguna relación con la base de datos. Cuando el objeto es persistido o cuando un objeto es obtenido de la base de datos, queda en un estado manejado por JPA. Cuando estos objetos son removidos o separados de su manejador (detach) salen del estado `Managed` por JTA.
+Cuando un objeto de una clase anotada con `Entity` es creado, este está en un estado que no tiene, todavía, ninguna relación con la base de datos. Cuando el objeto es persistido o cuando un objeto es obtenido de la base de datos, queda en un estado manejado (_Managed_) por JPA. Cuando estos objetos son removidos o separados de su manejador (_detach_) salen del estado _Managed_ (ver Figura 4).
 
 |![Figura 4](https://i.imgur.com/EGdmMKZ.png)|
 |  :--:  |
-|Figura 4|
+|Figura 4. Imagen tomada de: [ObjectDB](http://www.objectdb.com/java/jpa/persistence/managed)|
 
-(Imagen tomada de: [ObjectDB](http://www.objectdb.com/java/jpa/persistence/managed))
-
-El Contexto de Persistencia es el conjunto de todos los objetos (entidades) que se encuentran en el estado manejado por JTA (`Managed` en la figura). Cada `Entity Manager` tiene su propio contexto de persistencia.
+El Contexto de Persistencia es el conjunto de todos los objetos (entidades) que se encuentran en el estado manejado por JTA (_Managed_ en la figura). Cada _Entity Manager_ tiene su propio contexto de persistencia.
 
 A estos objetos en el contexto de persistencia les ocurre:
 
