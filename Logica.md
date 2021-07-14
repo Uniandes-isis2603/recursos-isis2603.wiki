@@ -21,9 +21,9 @@ La Figura 1 presenta los elementos de la arquitectura de las aplicaciones que es
 
 El  diagrama de clases de la Figura 2 presenta para dos módulos su fachada `AuthorService`> y `EditorialService`, y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viaja son entidades. En este caso `AuthorEntity` y `EditorialEntity`.
 
-|![Figura 3](/imagesWiki/LogicLayer.png)| 
+|![Figura 2](https://uniandes-isis2603.github.io/recursos-isis2603/imagesWiki/LogicLayer.png)| 
 |  :---:  |
-|Figura 3|
+|Figura 2|
 
 Veamos ahora cómo la lógica se comunica con la persistencia a través de la inyección de dependencias. 
 
