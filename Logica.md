@@ -1,13 +1,13 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1capa"></a>La capa de lógica
 
-En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del api rest y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
+En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del API REST y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
 
 Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invocar servicios de otras aplicaciones. Por ejemplo:
 
-1.  Que el <span style="font-family:courier new,courier,monospace">isbn</span> del libro exista en el servicio internacional de isbns.
+1.  Que el `ISBN` de un libro exista en el servicio internacional de ISBN.
 2.  Que la fecha de publicación del libro sea mayor que la fecha de nacimiento del autor.
 
-La lógica de la aplicación está implementada utilizando Enterprise Java Beans de Sesión sin estado (Stateless EJBs) del API Java Enterprise Edition ([JEE](https://rcasalla.gitbooks.io/libro-desarrollo-de-software/content/GLOSSARY.html#jee "Java Enterprise Edition")) .
+En el contexto de Spring, la lógica de la aplicación está implementada mediante clases anotadas por `@Service`.
 
 A continuación algunos conceptos básicos de los EJBs.
 
