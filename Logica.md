@@ -1,7 +1,4 @@
-ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2019
-
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1capa"></a>La capa de lógica
-
 
 En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del api rest y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
 
