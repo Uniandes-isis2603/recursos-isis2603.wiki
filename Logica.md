@@ -7,7 +7,9 @@ Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invoc
 1.  Que el `ISBN` de un libro exista en el servicio internacional de ISBN.
 2.  Que la fecha de publicación del libro sea mayor que la fecha de nacimiento del autor.
 
-En el contexto de Spring, la lógica de la aplicación está implementada mediante clases anotadas por `@Service`.
+En el contexto de Spring, la lógica de la aplicación está implementada mediante _beans_, es decir, clases Java cuyo ciclo de vida es manejado por el contenedor de aplicaciones. En los proyectos del curso, las clases de la lógica estarán anotadas por `@Service` y como convención de nombramiento tendrań el sufijo _Service_, por ejemplo `CompanyService`. 
+
+
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12logica"></a>La capa de lógica en nuestros proyectos
 
