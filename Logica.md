@@ -76,7 +76,7 @@ Para ilustrar verificaciones de reglas de negocio en nuestro ejemplo hemos defin
 
 Vamos a explicar la primera regla de negocio. Esta se debe validar en dos ocasiones: cuando se crea una nueva compañía y cuando se modifica una compañía que ya existe. El siguiente fragmento de código presenta el método en la lógica para crear una compañía. 
 
-La lógica recibe el objeto `ComanyEntity` que se quiere crear. Este es un objeto enviado por el API. Lo primero que debe hacer es llamar a la persistencia para que consulte en la base de datos si ya existe una compañía con el nombre de la que se quiere crear (método `findByName`). Si ya existe, significa que la regla de negocio no se está validando y en ese caso se dispara una excepción. Si no existe se procede con la creación de la nueva compañía a través de la persistencia.
+La lógica recibe el objeto `CompanyEntity` que se quiere crear. Este es un objeto enviado por el API. Lo primero que debe hacer es llamar a la persistencia para que consulte en la base de datos si ya existe una compañía con el nombre de la que se quiere crear (método `findByName`). Si ya existe, significa que la regla de negocio no se está validando y en ese caso se dispara una excepción. Si no existe se procede con la creación de la nueva compañía a través de la persistencia.
 
 ```java
 @Service
@@ -99,7 +99,7 @@ public class CompanyService {
 }
 ```
 
-Para la validación de la segunda regla de negocio: "No puede haber dos departamentos de la misma compañía con el mismo nombre" se debe hacer al crear un departamento en la lógica del departamento.
+La validación de la segunda regla de negocio "No puede haber dos departamentos de la misma compañía con el mismo nombre" se debe hacer al momento de crear un departamento en la lógica del departamento.
 
 En este ejemplo, se decidió en el API REST que para crear un departamento se debe hacer a través de la compañía al que pertenece:
 ```java
@@ -108,28 +108,30 @@ POST /companies/123/department
 
 supongamos que el JSON es:
 ```json
-{ "name" : "Relaciones Públicas"}
+{ 
+  "name" : "Relaciones Públicas"
+}
 ```
 
- En la lógica `DepartementLogic` tenemos el método de creación de un departamento dada una compañía (su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método **<span style="font-family:courier new,courier,monospace">createDepartment</span> **recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON (Línea 5). En la línea 6 se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado.  Si ya existe, en la línea 8 se dispara la excepción y si no, en la línea 13 se invoca la creación del departamento. 
+En la lógica `DepartementService` tenemos el método de creación de un departamento dada una compañía (su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. 
 
 ```java
-@Stateless
-public class DepartmentLogic implements IDepartmentLogic {
-...
-@Override
-public DepartmentEntity createDepartment(Long companyid, DepartmentEntity entity) throws BusinessLogicException {
-DepartmentEntity alreadyExist = getDepartmentByName(companyid, entity.getName());
-if (alreadyExist != null) {
-throw new BusinessLogicException("Ya existe un departamento con ese nombre en la compañía ");
-} else {
-CompanyEntity company = companyLogic.getCompany(companyid);
-entity.setCompany(company);
-
-entity = persistence.create(entity);
-}
-return entity;
-}
+@Service
+public class DepartmentService {
+  ...
+  public DepartmentEntity createDepartment(Long companyId, DepartmentEntity entity) throws BusinessLogicException {
+    DepartmentEntity alreadyExist = getDepartmentByName(companyid, entity.getName());
+    if (alreadyExist != null) {
+     throw new IllegalOperationException("Ya existe un departamento con ese nombre en la compañía");
+    } else {
+      Optional<CompanyEntity> company = companyRepository.findById(companyId);
+      if(company.isEmpty()){
+        throw new EntityNotFoundException("No existe una compañía con ese id");
+      }
+      entity.setCompany(company);
+      return departementRepository.save(entity);
+    }
+  }
 ...
 }
 ```
