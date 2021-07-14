@@ -1,8 +1,8 @@
-Esta Wiki incluye una serie de ejemplos para la implementación del proyecto de curso.
+Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarrollo del curso. 
 
-Los temas en particular son:
+# Back
 
-# UML
+## UML
 * [Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)
 * [Herencia](https://www.youtube.com/watch?v=IlyJqtJ1hq8&feature=youtu.be)
 * [Asociaciones](https://youtu.be/Tafbzd-PmSA)
@@ -10,12 +10,16 @@ Los temas en particular son:
 * [Caso de estudio: la biblioteca](https://www.youtube.com/watch?v=FL2lKdSWub8&feature=youtu.be)
 * [Caso de estudio: la empresa](https://youtu.be/ItvruyhOEZs)
 
-# Persistencia
+## Persistencia
 * [JPA](JPA)
+
 ## Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
+
+## Lógica
+* [Capa de lógica](Logica)
 
 
 # Tecnologías front
