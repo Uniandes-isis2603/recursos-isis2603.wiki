@@ -2,7 +2,7 @@
 
 En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del API REST y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
 
-Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invocar servicios de otras aplicaciones. Por ejemplo:
+Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invocar servicios de otras aplicaciones. Algunas reglas de negocío, podrían ser, por ejemplo:
 
 1.  Que el `ISBN` de un libro exista en el servicio internacional de ISBN.
 2.  Que la fecha de publicación del libro sea mayor que la fecha de nacimiento del autor.
@@ -19,7 +19,7 @@ La Figura 1 presenta los elementos de la arquitectura de las aplicaciones que es
 |  :---:  |
 |Figura 1|
 
-El  diagrama de clases de la Figura 2 presenta para dos módulos su fachada `AuthorService`> y `EditorialService`, y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viaja son entidades. En este caso `AuthorEntity` y `EditorialEntity`.
+El  diagrama de clases de la Figura 2 presenta para dos módulos su fachada `AuthorService` y `EditorialService`, y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viajan son entidades. En este caso `AuthorEntity` y `EditorialEntity`.
 
 |![Figura 2](https://uniandes-isis2603.github.io/recursos-isis2603/imagesWiki/LogicLayer.png)| 
 |  :---:  |
