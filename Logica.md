@@ -9,43 +9,15 @@ Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invoc
 
 En el contexto de Spring, la lógica de la aplicación está implementada mediante clases anotadas por `@Service`.
 
-A continuación algunos conceptos básicos de los EJBs.
-
-## ![](https://i.imgur.com/SGWYM1c.png) <a id="11ejbs"></a> Enterprise Java Beans
-
-
-Los Enterprise Java Beans proporcionan un modelo de componentes distribuido del lado del servidor. Son unidades modulares reutilizables entre aplicaciones que se ejecutan dentro de un servidor de aplicaciones (por ejemplo, jboss, glassfish, payara, etc.). Permiten que el desarrollador separe el desarrollo de la lógica de negocio de temas como el manejo del ciclo de vida de los beans, la concurrencia, las transacciones, la persistencia, la seguridad, etc. Los EJBs que conforman una aplicación deben ser desplegados dentro de un servidor de aplicaciones que implemente la especificación [JEE](https://rcasalla.gitbooks.io/libro-desarrollo-de-software/content/GLOSSARY.html#jee "Java Enterprise Edition").
-
-Existen tres tipos de EJBs:
-
-1.  Session beans (pueden ser sin estado _Stateless_ o con estado _Stateful_),
-2.  Entity beans para manejar los datos persistentes (ver Persistencia)
-3.  Message-driven beans para manejar mensajes de manera asincrónica.
-
-Los beans de sesión representan elementos *fachada* que atiende los llamados a los servicios de negocio, es decir, son la fachada al Backend de la aplicación. Dependiendo del diseño de la aplicación puede haber muchos EJBs de sesión; normalmente hay uno por cada módulo funcional que se ocupa de la lógica de negocio del módulo. Los beans de sesión sin estado reciben llamados y devuelven respuestas pero no guardan información del cliente específico que están atendiendo. Los beans de sesión con estado guardan en sus variables de instancia información con el cliente que inició la sesión. Estos valores desaparecen cuando la sesión se termina.
-
-Para propósitos de escalabilidad de una aplicación se utilizan <span style="font-family:courier new,courier,monospace">los beans de sesión sin estado</span> para que cualquier bean pueda atender una petición sin necesidad de guardar una relación entre un usuario y un bean particular. En nuestros ejemplos siempre utilizaremos beans de sesión sin estado. Que denotaremos con la anotación<span style="font-family:courier new,courier,monospace"> `@Stateless`</span>
-
-Un EJB de sesión es una clase Java anotada adecuadamente para indicar que tipo de EJB de sesión es; esta clase implementa los servicios relacionados en el módulo correspondiente. 
-
-El ciclo de vida de los beans de sesión, es decir, la creación/destrucción de las instancias, lo maneja el contenedor. Desde el punto de vista de quien esté utilizando los servicios del bean de sesión, la instancia que lo atiende es indistinguible para él. Por eso, como lo ilustra la Figura 1, para el llamado de un servicio (1) lo atiende un bean `A1` pero, para el mismo cliente, cuando invoca otro servicio (2) lo atiende otro bean `A2`.
-
-|![Figura 1](https://i.imgur.com/dUyTY2z.jpg)|
-|  :---:  |
-|Figura 1|
-
-Imagen tomada de: [http://theopentutorials.com/examples/java-ee/ejb3/stateless-session-bean-pooling-example](http://theopentutorials.com/examples/java-ee/ejb3/stateless-session-bean-pooling-example)
-
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12logica"></a>La capa de lógica en nuestros proyectos
 
-
-El siguiente diagrama (Figura 2) ubica los elementos de la arquitectura de las aplicaciones que estamos desarrollando. La capa de lógica contiene los EJBs sin estado y  son la fachada para el uso de los servicios que ofrece el *Backend* de la aplicación. En nuestros proyectos, el cliente del *Backend* es una API REST (o las pruebas junit). Los objetos que maneja el Backend y transfiere entre las capas son entidades de persistencia, es decir, clase Java anotadas con <span style="font-family:courier new,courier,monospace">@Entity.</span> 
+La Figura 1 presenta los elementos de la arquitectura de las aplicaciones que estamos desarrollando. La capa de lógica contiene las clases anotadas por `@Service` y son la fachada para el uso de los servicios que ofrece el _Backend_ de la aplicación. En los proyectos que estamos desarrollando el cliente del _Backend_ es un API REST (o las pruebas _junit_). Los objetos que maneja el _Backend_ y que transfiere entre las capas son entidades de persistencia, es decir, clase Java anotadas con `@Entity`.
 
 >  El Backend no conoce DTOs ni Json ni ninguna otra representación de los recursos. 
 
-|![Figura 2](https://i.imgur.com/VguEgMz.png)|
+|![Figura 1](https://i.imgur.com/VguEgMz.png)|
 |  :---:  |
-|Figura 2|
+|Figura 1|
 
 El  diagrama de clases de la Figura 3 presenta para dos módulos, su fachada <span style="font-family:courier new,courier,monospace">AuthorLogic</span>, <span style="font-family:courier new,courier,monospace">EditorialLogic</span> y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viaja son entidades. En este caso <span style="font-family:courier new,courier,monospace">AuthorEntity</span> y <span style="font-family:courier new,courier,monospace">EditorialEntity</span>.
 
