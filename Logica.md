@@ -113,7 +113,7 @@ supongamos que el JSON es:
 }
 ```
 
-En la lógica `DepartementService` tenemos el método de creación de un departamento dada una compañía (su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. Antes de crear el departamento, se verifica que la compañía con el id exista. Si no, se lanza la excepción `EntityNotFoundException`.
+En la lógica `DepartmentService` tenemos el método de creación de un departamento dada una compañía (a partir de su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. Antes de crear el departamento, se verifica que la compañía con el id exista. Si no, se lanza la excepción `EntityNotFoundException`.
 
 ```java
 @Service
