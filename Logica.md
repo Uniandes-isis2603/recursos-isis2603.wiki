@@ -113,14 +113,14 @@ supongamos que el JSON es:
 }
 ```
 
-En la lógica `DepartementService` tenemos el método de creación de un departamento dada una compañía (su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. 
+En la lógica `DepartementService` tenemos el método de creación de un departamento dada una compañía (su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. Antes de crear el departamento, se verifica que la compañía con el id exista. Si no, se lanza la excepción `EntityNotFoundException`.
 
 ```java
 @Service
 public class DepartmentService {
   ...
   public DepartmentEntity createDepartment(Long companyId, DepartmentEntity entity) throws BusinessLogicException {
-    DepartmentEntity alreadyExist = getDepartmentByName(companyid, entity.getName());
+    DepartmentEntity alreadyExist = getDepartmentByName(companyId, entity.getName());
     if (alreadyExist != null) {
      throw new IllegalOperationException("Ya existe un departamento con ese nombre en la compañía");
     } else {
@@ -128,7 +128,7 @@ public class DepartmentService {
       if(company.isEmpty()){
         throw new EntityNotFoundException("No existe una compañía con ese id");
       }
-      entity.setCompany(company);
+      entity.setCompany(company.get());
       return departementRepository.save(entity);
     }
   }
@@ -138,6 +138,6 @@ public class DepartmentService {
 
 
 ---
-Este libro fue creado para el curso ISIS2603 Desarrollo de Sw en Equipos en la Universidad de los Andes. © Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés y Jaime Chavarriaga. Universidad de los Andes, Bogotá, Colombia. 2019
+Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
 
 
