@@ -22,10 +22,12 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Capa de lógica](Logica)
 
 
-# Tecnologías front
-* [Indice a HTML, CSS y Bootstrap](TecnologiasWeb)
-* [Indice a Typescript](Typescript)
-* [Indice a Angular](angular)
+# Front
+* [HTML, CSS y Bootstrap](TecnologiasWeb)
+* [Typescript](Typescript)
+* [Angular](angular)
+
+<!---
 
 # Tecnologías back
 #### Entidades y relaciones
@@ -65,6 +67,6 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 
 # Historias de usuario
 * [Historias de usuario](HistoriasUsuario)
-
+-->
 
 
