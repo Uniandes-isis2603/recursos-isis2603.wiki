@@ -19,9 +19,9 @@ La Figura 1 presenta los elementos de la arquitectura de las aplicaciones que es
 |  :---:  |
 |Figura 1|
 
-El  diagrama de clases de la Figura 3 presenta para dos módulos, su fachada <span style="font-family:courier new,courier,monospace">AuthorLogic</span>, <span style="font-family:courier new,courier,monospace">EditorialLogic</span> y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viaja son entidades. En este caso <span style="font-family:courier new,courier,monospace">AuthorEntity</span> y <span style="font-family:courier new,courier,monospace">EditorialEntity</span>.
+El  diagrama de clases de la Figura 2 presenta para dos módulos su fachada `AuthorService`> y `EditorialService`, y su relación con la capa de persistencia. El diagrama no lo muestra pero, cuando la lógica invoca métodos en la persistencia, lo que viaja son entidades. En este caso `AuthorEntity` y `EditorialEntity`.
 
-|![Figura 3](https://i.imgur.com/d2sJDyB.png)| 
+|![Figura 3](/imagesWiki/LogicLayer.png)| 
 |  :---:  |
 |Figura 3|
 
