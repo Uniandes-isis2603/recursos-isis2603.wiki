@@ -66,9 +66,9 @@ public class CompanyService {
 
 # ![](https://i.imgur.com/SGWYM1c.png) <a id="3reglas"></a>Validación de las reglas de negocio
 
-La lógica de la aplicación es responsable de comunicar la capa de servicios (o recursos) con la persistencia. Esta capa no sabe de `DTOs` y solo manipula objetos `Entity`. Esta capa es responsable además de verificar reglas de negocio. 
+La lógica de la aplicación es responsable de comunicar la capa de controladores (o recursos) con la persistencia. Esta capa no sabe de `DTOs` y solo manipula objetos `Entity`. Esta capa es responsable además de verificar reglas de negocio. 
 
-Para ilustrar verificaciones de reglas de negocio en nuestro ejemplo de <span style="font-family:courier new,courier,monospace">compañias</span>, hemos definido las siguientes:
+Para ilustrar verificaciones de reglas de negocio en nuestro ejemplo hemos definido las siguientes:
 
 1.  No puede haber dos compañías con el mismo nombre
 2.  No puede haber dos departamentos de la misma compañía con el mismo nombre
@@ -76,25 +76,25 @@ Para ilustrar verificaciones de reglas de negocio en nuestro ejemplo de <span st
 
 Vamos a explicar la primera regla de negocio. Esta se debe validar en dos ocasiones: cuando se crea una nueva compañía y cuando se modifica una compañía que ya existe. El siguiente fragmento de código presenta el método en la lógica para crear una compañía. 
 
-La lógica recibe el objeto <span style="font-family:courier new,courier,monospace">ComanyEntity</span> que se quiere crear, eso se lo envío el API (línea 7). Lo primero que debe hacer es llamar a la persistencia para que consulte en la base de datos si ya existe una compañía con el nombre de la que se quiere crear (línea 8: <span style="font-family:courier new,courier,monospace">getCompanyByName</span>). Si ya existe, significa que la regla de negocio no se está validando y en ese caso se dispara la excepción (Línea 10). Si, no existe se procede con la creación de la nueva compañía a través de la persistencia (Línea 13).
+La lógica recibe el objeto `ComanyEntity` que se quiere crear. Este es un objeto enviado por el API. Lo primero que debe hacer es llamar a la persistencia para que consulte en la base de datos si ya existe una compañía con el nombre de la que se quiere crear (método `findByName`). Si ya existe, significa que la regla de negocio no se está validando y en ese caso se dispara una excepción. Si no existe se procede con la creación de la nueva compañía a través de la persistencia.
 
 ```java
-@Stateless
-public class CompanyLogic {
-@Inject
-private CompanyPersistence persistence;
-...
-@Override
-public CompanyEntity createCompany(CompanyEntity entity) throws BusinessLogicException {
-    CompanyEntity alreadyExist = getCompanyByName(entity.getName());
-    if (alreadyExist != null) {
-        throw new BusinessLogicException("Ya existe una compañía con ese nombre");
-    } else
-    {
-        persistence.create(entity);
+@Service
+public class CompanyService {
+
+  @Autowired
+  private CompanyRepository repository;
+  
+  ...
+  @Transactional
+  public CompanyEntity createCompany(CompanyEntity entity) throws IllegalOperationException {
+    List<CompanyEntity> alreadyExist = repository.findByName(entity.getName());
+    if(!alreadyExist.isEmpty()) {
+        throw new IllegalOperationException("Ya existe una compañía con ese nombre");
+    } else {
+        return repository.save(entity);
     }
-    return entity;
-} 
+  } 
 ...
 }
 ```
