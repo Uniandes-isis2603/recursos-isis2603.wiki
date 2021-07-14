@@ -35,7 +35,7 @@ La inyección de dependencias permite que un recurso `A` declare una dependencia
 
 Veamos dos ejemplos: i) el controlador inyectando la lógica y ii) la lógica inyectando la persistencia. 
 
-## ![](https://i.imgur.com/SGWYM1c.png) Inyección de la lógica en el recurso
+## ![](https://i.imgur.com/SGWYM1c.png) Inyección de la lógica en el controlador
 
 En el contexto de nuestro ejemplo tenemos que el controlador `CompanyController` define una variable cuyo tipo es una interface de la lógica. Utilizamos la anotación `@Autowired` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que implementa esa interfaz.
 
@@ -52,13 +52,14 @@ public class CompanyController {
 
 ## ![](https://i.imgur.com/SGWYM1c.png) Inyección de la persistencia en la lógica
 
-La clase de la lógica de `company` define una variable para acceder a la persistencia de tipo `CompanyPersistence`. Utilizamos la anotación `@Inject` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que `CompanyPersistence`.
+La clase de la lógica de `company` define una variable para acceder a la persistencia de tipo `CompanyRepository`. Utilizamos la anotación `@Autowired` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que `CompanyRepository`.
 
 ```java
-@Stateless
-public class CompanyLogic implements ICompanyLogic {
+@Service
+public class CompanyService {
 
-    @Inject private CompanyPersistence persistence;
+    @Autowired
+    private CompanyRepository repository;
   ... 
 }
 ```
