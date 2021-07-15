@@ -164,8 +164,9 @@ En el caso del extremo `company`, la cardinalidad es `ManyToOne`.
 |  :--:  |
 |Figura 6|
 
+La relación entre `DepartmentEntity` y `EmployeeEntity` se modela de la misma forma que la anterior. 
 
-La relación entre `DepartmentEntity` y `EmployeeEntity` se modela de la misma forma que la anterior. Cuando este modelo de entidades lo llevamos a Java, los extremos se convierten en atributos de las clases. En el caso del extremo `employees`, este será un atributo de la clase `DepartmentEntity` que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad `OneToMany`, su tipo de dato debe ser una colección: `Collection<EmployeeEntity>`. El extremo `department` será de cardinalidad `ManyToOne`.
+Ahora veamos la implementación de este modelo en Java. los extremos se convierten en atributos de las clases. Tomemos la clase `CompanyEntity`: en el caso del extremo `departments`, este será un atributo de la clase `DepartmentEntity` que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad `OneToMany`, su tipo de dato debe ser una colección, por ejemplo, `List<DepartmentEntity>`. 
 
 
 Veamos el código: 
@@ -182,7 +183,7 @@ public class CompanyEntity{
         mappedBy = "company",
         fetch = FetchType.LAZY
     )
-    Collection<DepartmentEntity> departments;
+    List<DepartmentEntity> departments = new ArrayList<>();
 
     public void setName(String name) {
         this.name = name;
@@ -211,7 +212,7 @@ public class CompanyEntity{
 }
 ```
 
-En la clase `DepartmenEntity` debe obligatoriamente definirse el atributo `company` al que se hace referencia en la anotación `OneToMany`. Podemos ver a continuación el código de la clase `DepartmentEntity` para ver cómo se definió el atributo `company` y también para ver cómo se define el extremo que relaciona `Department` y `Employee`, en este caso llamado `employees`: 
+En la clase `DepartmenEntity` debe obligatoriamente definirse el atributo `company` al que se hace referencia en la anotación `OneToMany`. Podemos ver a continuación el código de la clase `DepartmentEntity` para ver cómo se definió el atributo `company` y también para ver cómo se define el extremo que relaciona `DepartmentEntity` y `EmployeeEntity`, en este caso llamado `employees`: 
 
 ```java
 @Entity
@@ -229,7 +230,7 @@ public class DepartmentEntity {
         mappedBy = "department", 
         fetch = FetchType.LAZY
     )
-    Collection<EmployeeEntity> employees;
+    List<EmployeeEntity> employees = new ArrayList<>();
 
     public void setId(Long id) {
         this.id = id;
@@ -266,7 +267,29 @@ public class DepartmentEntity {
 
 ```
 
-En el código se observa la definición del atributo `company` que tiene una anotacion `@ManyToOne`. También se tiene la definición del atributo `employees` que es una coleción de `EmployeeEntity` con una anotación `OneToMany`.
+Finalmente, este es el código de la clase `EmployeeEntity`:
+
+```java
+@Entity
+public class EmployeeEntity {
+
+    @Id
+    private Long id;
+
+    private String name;
+    private Double salary;
+
+    @ManyToOne
+    DepartmentEntity department;
+    
+    /*....
+      *agregar getters y setters
+    */
+    
+}
+
+```
+
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="21tomany"></a>Relaciones OneToMany y ManyToMany
 
