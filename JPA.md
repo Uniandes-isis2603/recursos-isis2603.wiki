@@ -150,22 +150,25 @@ Cada relación entre las clases debe anotarse de acuerdo con la semántica de la
     1. Una compañía puede tener muchos departamentos (_one to many_)
     2. Un departamento le pertenece a una única compañía (_many to one_)
 
-2.  La entidad `Departement` tiene una relación  con la entidad `Employee`:
+2.  La entidad `Department` tiene una relación con la entidad `Employee`:
     1. Un departamento tiene muchos empleados (_one to many_)
     2. Un empleado trabaja para un departamento (_many to one_)
 
-Podemos utilizar un diagrama de entidades (ver Figura 6) para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre _Company_ y _Department_. En términos de las entidades, esta relación es bidireccional, es decir, hay dos relaciones que se deben definir: una compañía puede tener muchos departamentos (_one to many_) y un departamento le pertenece a una única compañía (_many to one_). 
+Podemos utilizar un diagrama de clases con anotaciones (ver Figura 6) para reflejar nuestras decisiones de diseño. En el siguiente diagrama mostramos la relación entre _CompanyEntity_ y _DepartmentEntity_. En términos de las entidades, esta relación es bidireccional, es decir, una compañía puede tener muchos departamentos (_one to many_) y un departamento le pertenece a una única compañía (_many to one_). 
 
-Note que lo más importante es definir las propiedades del extremo de la relación. En el caso del extremo `departments`, la propiedad de cardinalidad dice `OneToMany` y que está `mappedBy`, es decir, el atributo correspondiente al otro lado se llama `company`.  El extremo `departments` también tiene seleccionada la opción `Fetch= Lazy` que significa que cuando cargue una compañía, no cargue al mismo tiempo los departamentos sino que lo haga "perezosamente" hasta cuando los necesite. Esto puede tener un impacto importante en el desempeño de la aplicación.  
+Note que lo más importante es definir las propiedades del extremo de la relación. En el caso del extremo `departments`, la propiedad de cardinalidad dice `OneToMany` y que está `mappedBy`, es decir, el atributo correspondiente al otro lado se llama `company`.  El extremo `departments` también tiene seleccionada la opción `fectch = FetchType.LAZY` que significa que cuando cargue una compañía, no cargue al mismo tiempo los departamentos sino que lo haga "perezosamente" hasta cuando los necesite. Esto puede tener un impacto importante en el desempeño de la aplicación.  
 
 En el caso del extremo `company`, la cardinalidad es `ManyToOne`.
 
-|![Figura 6](https://i.imgur.com/G8wtDWV.png)|
+|![Figura 6](https://uniandes-isis2603.github.io/recursos-isis2603/imagesWiki/Entities.png)|
 |  :--:  |
 |Figura 6|
 
 
-La relación entre `Department` y `Employee` se modela de la misma forma que la anterior. Cuando este modelo de entidades lo llevamos  a java, los extremos se convierten en atributos de las clases. En el caso del extremo `departments`, este será un atributo de la clase `CompanyEntity` que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad `OneToMany`, su tipo de dato debe ser una colección: `Collection<DepartmentEntity>`. Veamos el código: 
+La relación entre `DepartmentEntity` y `EmployeeEntity` se modela de la misma forma que la anterior. Cuando este modelo de entidades lo llevamos a Java, los extremos se convierten en atributos de las clases. En el caso del extremo `employees`, este será un atributo de la clase `DepartmentEntity` que tendrá las anotaciones correspondientes de la cardinalidad y de las demás propiedades. Como este atributo es de cardinalidad `OneToMany`, su tipo de dato debe ser una colección: `Collection<EmployeeEntity>`. El extremo `department` será de cardinalidad `ManyToOne`.
+
+
+Veamos el código: 
 
 ```java
 @Entity
