@@ -3,9 +3,9 @@ ISIS2603 Desarrollo de Sw en Equipos. Uniandes. 2019
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Conceptos"></a> Conceptos básicos REST
 
 
-REST es un estilo arquitectural para sistemas distribuidos hipermedia. Permite describir la arquitectura de la Web como un gran sistema distribuido hipermedia. Su característica principal es que define una interfaz uniforme entre los componentes del sistema. En la Figura 1, si imaginamos que cada círculo es un componente de la Web (pensemos en cualquier cosa que se puede acceder por internet) y que cada línea representa que dos componentes se pueden comunicar, lo que estamos diciendo con `interfaz uniforme` es que la forma como están hechas las líneas es la misma: el protocolo de comunicación es el mismo no importa cuáles sean los servicios que cada componente ofrece ni quién lo haya desarrollado.   
+REST es un estilo arquitectónico para sistemas distribuidos hipermedia. Permite describir la arquitectura de la Web como un gran sistema distribuido hipermedia. Su característica principal es que define una interfaz uniforme entre los componentes del sistema. En la Figura 1, si imaginamos que cada círculo es un componente de la Web (pensemos en cualquier elemento que se puede acceder por internet) y que cada línea representa que dos componentes se pueden comunicar, lo que estamos diciendo con `interfaz uniforme` es que la forma como están hechas las líneas es la misma. En otras palabras, el protocolo de comunicación es el mismo no importa cuáles sean los servicios que cada componente ofrece ni quién lo haya desarrollado.
 
-El protocolo más utilizado para implementar esta arquitectura es `HTTP (Hypertext Transfer Protocol)`.  
+El protocolo más utilizado para implementar esta arquitectura es el `Hypertext Transfer Protocol (HTTP)`.  
 
 |![Figura 1](https://i.imgur.com/ZMQ322a.png)|
 |  :---:  |
