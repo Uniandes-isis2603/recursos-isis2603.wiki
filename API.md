@@ -52,23 +52,20 @@ Una descripción más detallada sobre el formato de las URIs puede ser encontrad
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12Representacion-de-los-recursos">Representación de los Recursos
 
-Un recurso puede tener distintas formas de representarlo. Los recursos son más que páginas, imágenes o videos, también representan información que maneja la aplicación, por ejemplo: los empleados de una compañía, los estudiantes de una universidad. 
-Para representar estos recursos existen varios formatos como por ejemplo: XML o [JSON](https://www.w3schools.com/js/js_JSON_intro.asp), siendo JSON el más popular. 
-
-
+Un recurso puede tener distintas formas de representarlo. Los recursos son más que páginas, imágenes o videos, también representan información que maneja la aplicación, por ejemplo, los empleados de una compañía o los estudiantes de una universidad. Para representar estos recursos existen varios formatos como por ejemplo: XML o [JSON](https://www.w3schools.com/js/js_JSON_intro.asp), siendo este último el más popular. 
 
 ### ![](https://i.imgur.com/2yYAM78.png) Ejemplos
 
-Si quisiéramos representar un recurso empleado, en alguna aplicación por ejemplo de una nómina de una compañía, utilizando JSON podemos definir:
-
-Un recurso **_empleado_**:
+En una aplicación, por ejemplo de una nómina de una compañía, si quisiéramos representar un recurso empleado utilizando JSON podemos definir el recurso *empleado* de la siguiente forma:
 
 ``` javascript  
-{"empleados":[
-	{"nombre":"Juan", "apellido":"Perez"},
-	{"nombre":"Ana", "apellido":"Gutierrez"},
-	{"nombre":"Pedro", "apellido":"Ruiz"}
-]}
+{
+ "empleados":[
+   {"nombre":"Juan", "apellido":"Perez"},
+   {"nombre":"Ana", "apellido":"Gutierrez"},
+   {"nombre":"Pedro", "apellido":"Ruiz"}
+ ]
+}
 ```
 
 Este mismo ejemplo en formato XML:
