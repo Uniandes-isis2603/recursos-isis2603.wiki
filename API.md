@@ -446,7 +446,7 @@ La clase `CityController` tendrá entonces los siguientes métodos.
 
 | Método | Descripción |
 | :--- | :--- |
-|List <CityDTO> getCities()|Retorna la lista de ciudades|
+|List \<CityDTO\> findAll()|Retorna la lista de ciudades|
 |CityDTO createCity(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
 |CityDTO getCity( Long id)|Retorna la ciudad identificada con id.|
 |CityDTO updateCity(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id.|
