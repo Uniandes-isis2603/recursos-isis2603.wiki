@@ -226,16 +226,13 @@ Para facilitar la expresión de esta solución, vamos a transformar el modelo co
 La Figura 4 muestra un modelo conceptual y una transformación del modelo conceptual hacia un diagrama de DTOs siguiendo la decisión de diseño anterior.  El recurso `Ciudad` solo tiene una representación básica llamada `CiudadDTO` que contiene los atributos del recurso. No tiene una representación detallada porque, en este ejemplo, de la clase `Ciudad` no sale ninguna asociación hacia otras clases. Lo mismo sucede con el recurso `Viaje` que solo tiene la representación básica `ViajeDTO`. El recurso `Viajero` si tiene las dos representaciones:
 
 * La básica, `ViajeroDTO`, que contiene los atributos de la clase *Viajero* y la relación a la representación básica de *Ciudad* (`CiudadDTO`) porque esta asociación va de *Viajero* a *Ciudad* y es de cardinalidad 1.
-* La detallada, `ViajeroDetailDTO` que contiene la colección de representaciones básicas de la clase *ViajeDTO*.
+* La detallada, `ViajeroDetailDTO` que contiene la colección de representaciones básicas de la clase `ViajeDTO`.
 
 |![Figura 4](https://i.imgur.com/nhddW1I.png)|
 | :---:|
 | Figura 4: Representaciones de los recursos|
 
 Veamos más ejemplos utilizando el modelo conceptual del ejemplo Book.
-
-
-
 
 
 ### ![](https://i.imgur.com/09SjJ2T.png) Representaciones del recurso - book
@@ -247,10 +244,9 @@ Tomando como partida el diagrama de clases de UML presentado más arriba, tenemo
 | Figura 5: Representaciones del recurso book|
 
 
-Los recursos <span style="font-family:courier new,courier,monospace">editorials</span> y <span style="font-family:courier new,courier,monospace">reviews</span> solo tienen una representación básica porque no tienen relaciones con las demás clases: <span style="font-family:courier new,courier,monospace">EditorialDTO</span> y <span style="font-family:courier new,courier,monospace">ReviewDTO</span> respectivamente.
+Los recursos `editorials` y `reviews` solo tienen una representación básica porque no tienen relaciones con las demás clases.
 
-Los recursos <span style="font-family:courier new,courier,monospace">books</span> y <span style="font-family:courier new,courier,monospace">authors</span> tienen tanto representaciones básicas como detalladas <span style="font-family:courier new,courier,monospace">BookDetailDTO</span> y <span style="font-family:courier new,courier,monospace">AuthorDetailDTO</span> respectivamente.
-
+Los recursos `books` y `authors` tienen tanto representaciones básicas (`BookDTO` y `AuthorDTO`) como detalladas (`BookDetailDTO` y `AuthorDetailDTO`).
 
 #### ![](https://i.imgur.com/09SjJ2T.png) Representación básica recurso - book
 
@@ -261,7 +257,7 @@ Para el recurso `book`, la representación básica incluye los atributos de la c
 
 ##### ![](https://i.imgur.com/bX3M06T.png) Estructura JSON
 
-``` json
+```
 {
     id: '' /*Tipo Long*/,
     name: '' /*Tipo String*/,
