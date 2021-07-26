@@ -469,116 +469,33 @@ Para que Spring procese una clase como recurso, esta debe estar anotada. Las ano
 
 Cuando definimos en el API REST el servicio:
 
-> _<span style="font-family:courier new,courier,monospace">*GET /cities*</span>_
+> `*GET /cities`
 
-En este caso <span style="font-family:courier new,courier,monospace">`cities` </span>es el path. Cuando en una clase recurso todos los métodos tienen el mismo path inicial este path se puede anotar al comienzo de la clase:
+En este caso `cities` es el path. Cuando en una clase recurso todos los métodos tienen el mismo path inicial este path se puede anotar al comienzo de la clase:
 
 ``` javascript
-@Path("cities")
-public class CityResource {
+@RequestMapping("/cities")
+public class CityController {
 ....
 }
 ```
 
 Cuando el path tiene más información que el del comienzo de la clase, por ejemplo:
 
-
-> *GET /cities/id*
+> `GET /cities/id`
 >
 > *Donde id, en este ejemplo, es el identificador de la ciudad y es un valor numérico.*
 
 En este caso se debe definir:
 
 ```javascript
-@GET
-  @Path("{id: \\d+}")
-  public CityDTO getCity(@PathParam("id") Long id) throws CityLogicException {
+  @GetMapping(value="/{id}")
+  public CityDTO findOne(@PathVariable("id") Long id) throws EntityNotFoundException {
       ...
   }
 ```
 
-Note que la expresión<span style="font-family:courier new,courier,monospace"> `\\d+` </span>es una expresión regular que significa que el path es un número (decimal). Note que el método debe recibir ese id como parámetro. El tipo del parámetro ha sido definido como Long y está anotado con <span style="font-family:courier new,courier,monospace">@PathParam("id").</span>
-
-Si quisíeramos un servicio <span style="font-family:courier new,courier,monospace">`GET cities/bogota`</span> tendríamos que definir:
-
-``` javascript
-@GET
-  @Path("{name: [a-zA-Z][a-zA-Z]*}}")
-  public CityDTO getCitybyName(@PathParam("name") String name) throws CityLogicException {
-      ...
-  }
-```
-
-En este caso la expresión regular indica que son letras (mayúsculas y minúsculas) y el tipo del parámetro es `String`.
-
-
-
-### ![](https://i.imgur.com/SGWYM1c.png)  Anotaciones para indicar el tipo de representación que se transmite
-
-
-Para indicar la representación que produce o consume el servicio se utilizan las anotaciones `@Produces` y `@Consumes`. Por ejemplo, en el siguiente código se indica que la representación que se utiliza es JSON.
-
-``` javascript
-@Path("cities")
-  @Produces("application/JSON")
-          @Consumes("application/JSON")
-            public class CityResource {
-              ....
- }
-```
-
-# ![](https://i.imgur.com/SGWYM1c.png)  <a id="32exceptions">Manejo de Excepciones
-
-
-Cuando en las clases que implementan los servicios (o en los métodos de otras clases que que estos llaman) se lanza una Excepción la implementación de los servicios REST debe transformarla en un código de error HTTP para que sea enviado como respuesta al cliente que invocó el servicio.
-
-Por ejemplo, si al intentar crear una ciudad (`POST /cities`) la aplicación identifica que el código proporcionado ya existe, se debe disparar una excepción. El mensaje de la excepción debe indicar claramente la causa del error. En el código, que implementa el mock de la lógica, podemos ver que si tratamos de crear una ciudad que ya existe, el método dispara una excepción
-
-
-![](https://i.imgur.com/HVYC3OI.png) Importante
+Note que el método debe recibir ese id como parámetro. El tipo del parámetro ha sido definido como Long y está anotado con `@PathVariable("id")`.
 
 ---
-``` javascript
-throw new CityLogicException("Ya existe una ciudad con ese id");
-```
-
-JAX-RS ofrece servicios para que la excepción que ocurrió en java pueda ser `mapeada` a una respuesta HTTP que contenga un código de error válido. Una forma fácil de lograr esto es:
-
-Definir una clase anotada con `@Provider` y que implemente la interface: `ExceptionMapper<E>`Donde es el tipo de la excepción que se quiere procesar. La interface es la siguiente:
-
-## ![](https://i.imgur.com/bX3M06T.png) Código
-
-
-
-``` javascript
-public interface ExceptionMapper<E extends Throwable> {
-Response toResponse(E exception);
-}
-```
-
-La clase debe entonces implementar el método que devuelve la respuesta HTTP. Siguiendo con el ejemplo tenemos:
-
-```javascript
-@Provider
-public class CityLogicExceptionMapper implements ExceptionMapper<CityLogicException> {
-
-  /**
-   * Generador de una respuesta a partir de una excepción
-   * @param ex excepción a convertir a una respuesta REST
-   */
-  @Override
-  public Response toResponse(CityLogicException ex) {
-      // retorna una respuesta
-      return Response
-              .status(Response.Status.NOT_FOUND)    // estado HTTP 404
-              .entity(ex.getMessage())            // mensaje adicional
-              .type("text/plain")
-              .build();
-  }
-
-}
-```
-
----
-Este libro fue creado para el curso ISIS2603 Desarrollo de Sw en Equipos en la Universidad de los Andes. © Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés y Jaime Chavarriaga. Universidad de los Andes, Bogotá, Colombia. 2019
-
+Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. © Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
