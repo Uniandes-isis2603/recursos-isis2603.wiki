@@ -447,23 +447,22 @@ La clase `CityController` tendrá entonces los siguientes métodos.
 | Método | Descripción |
 | :--- | :--- |
 |List \<CityDTO\> findAll()|Retorna la lista de ciudades|
-|CityDTO createCity(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
-|CityDTO getCity( Long id)|Retorna la ciudad identificada con id.|
+|CityDTO create(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
+|CityDTO findOne(Long id)|Retorna la ciudad identificada con id.|
 |CityDTO updateCity(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id.|
-|void deleteCity(Long id)|Borra la ciudad identificada con id.|
+|void delete(Long id)|Borra la ciudad identificada con id.|
 
-Para que JAX-RS procese una clase como recurso, esta debe estar anotada con las anotaciones definidas en el API JAX-RS. Las anotaciones sirven para indicar: el path recurso, la correspondencia del método con el verbo de http, el tipo de representación que se transporta, la correspondencia entre la representación y la clase java que contiene los valores del recurso. Siguiendo con el ejemplo, los métodos anteriores deben tener las siguientes anotaciones para realizar la correspondencia con los verbos HTTP:
+Para que Spring procese una clase como recurso, esta debe estar anotada. Las anotaciones sirven para indicar que la clase es un controlador (@RestController) y para indicar el path del recurso (por ejemplo, @RequestMapping("/cities")).
 
 ### ![](https://i.imgur.com/SGWYM1c.png) Anotaciones para indicar el verbo HTTP
 
-
 |Anotación| Método | Descripción |
 | :--- | :--- |:---|
-|**@GET**|List<CityDTO> getCities()|Retorna la lista de ciudades.|
-|**@POST**|CityDTO createCity(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
-|**@GET**|CityDTO getCity( Long id)|Retorna la ciudad identificada con id.|
-|**@PUT**|CityDTO updateCity(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id con la información pasada por parámetro en `city.`|
-|**@DELETE**|void deleteCity(Long id)|Borra la ciudad identificada con id.|
+|**@GetMapping**|List\<CityDTO\> findAll()|Retorna la lista de ciudades.|
+|**@PutMapping**|CityDTO create(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
+|**@GetMapping**|CityDTO findOne( Long id)|Retorna la ciudad identificada con id.|
+|**@PutMapping**|CityDTO update(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id con la información pasada por parámetro en `city.`|
+|**@DeleteMapping**|void delete(Long id)|Borra la ciudad identificada con id.|
 
 
 ### ![](https://i.imgur.com/SGWYM1c.png) Anotación para indicar el PATH
