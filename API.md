@@ -221,12 +221,12 @@ Para las aplicaciones de nuestros ejemplos, hemos tomado la decisión de diseño
 *   **Básica**: contiene los atributos propios de la clase y los de la clase destino de las asociaciones de cardinalidad 1.
 *   **Detallada**; contiene los atributos de la representación básica y las representaciones básicas de las relaciones (distintas a las de carnidalidad 1).
 
-Para facilitar la expresión de esta solución, vamos a transformar el modelo conceptual en un diagrama de DTO (Data Transfer Objects) que son las clases cuyas instancias serán transformadas en objetos JSON.
+Para facilitar la expresión de esta solución, vamos a transformar el modelo conceptual en un diagrama de Data Transfer Objects (DTO) que son las clases cuyas instancias serán transformadas en objetos JSON.
 
-La Figura 4 muestra un modelo conceptual y una transformación del modelo conceptual hacia un diagrama de DTOs siguiendo la decisión de diseño anterior.  El recurso <span style="font-family:courier new,courier,monospace">Ciudad</span> solo tiene una representación básica llamada <span style="font-family:courier new,courier,monospace">CiudadDTO</span> que contiene los atributos del recurso. No tiene una representación detallada porque, en este ejemplo, de la clase <span style="font-family:courier new,courier,monospace">Ciudad</span> no sale ninguna asociación hacia otras clases. Lo mismo sucede con el recurso <span style="font-family:courier new,courier,monospace">Viaje</span> que solo tiene la representación básica <span style="font-family:courier new,courier,monospace">ViajeDTO</span>. El recurso <span style="font-family:courier new,courier,monospace">Viajero</span> si tiene las dos representaciones:
+La Figura 4 muestra un modelo conceptual y una transformación del modelo conceptual hacia un diagrama de DTOs siguiendo la decisión de diseño anterior.  El recurso `Ciudad` solo tiene una representación básica llamada `CiudadDTO` que contiene los atributos del recurso. No tiene una representación detallada porque, en este ejemplo, de la clase `Ciudad` no sale ninguna asociación hacia otras clases. Lo mismo sucede con el recurso `Viaje` que solo tiene la representación básica `ViajeDTO`. El recurso `Viajero` si tiene las dos representaciones:
 
-*   La básica, *ViajeroDTO*, que contiene los atributos de la clase *Viajero* y la relación a la representación básica de *Ciudad* (*CiudadDTO*) porque esta asociación va de *Viajero* a *Ciudad* y es de cardinalidad 1.
-*   La detallada, *ViajeroDetailDTO*,que contiene la colección de representaciones básicas de la clase *Viaje*, *ViajeDTO*.
+* La básica, `ViajeroDTO`, que contiene los atributos de la clase *Viajero* y la relación a la representación básica de *Ciudad* (`CiudadDTO`) porque esta asociación va de *Viajero* a *Ciudad* y es de cardinalidad 1.
+* La detallada, `ViajeroDetailDTO` que contiene la colección de representaciones básicas de la clase *ViajeDTO*.
 
 |![Figura 4](https://i.imgur.com/nhddW1I.png)|
 | :---:|
