@@ -1,5 +1,7 @@
 # Índice Angular
 
+* [Lectura Angular](LecturaAngular)
+
 ### Configurar VSCode con Angular
 * Tutorial inicial
   * [Instalar Angular](vscodeangular#instalar-angular)
