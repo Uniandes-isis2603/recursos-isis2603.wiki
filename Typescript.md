@@ -1,6 +1,6 @@
 # Typescript
 
-* [TypeScript](TypeScript)
+* [TypeScript](TS)
 
 # Videos
 
