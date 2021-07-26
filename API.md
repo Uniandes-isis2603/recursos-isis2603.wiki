@@ -13,26 +13,24 @@ El protocolo más utilizado para implementar esta arquitectura es el `Hypertext 
 
 <br>
 
-Sin embargo, la arquitectura REST no es solo el protocolo, también incluye la forma como entendemos los componentes de la Web. 
+Sin embargo, la arquitectura REST no es solo el protocolo, también incluye la forma cómo entendemos los componentes de la Web. 
 
 >  Cada componente se define en términos de los **recursos** que maneja y **no de los servicios** que ofrece.  
 
-Por ejemplo, si pensamos en algo como *Spotify*, como componente de la Web, identificamos que los recursos que manipula son canciones, discos, artistas. Si nuestro ejemplo fuera *banner*, los recursos serían estudiante, profesor, curso, etc.
+Por ejemplo, si pensamos en algo como *Spotify*, como componente de la Web, identificamos que los recursos que manipula son canciones, discos, artistas. Si nuestro ejemplo fuera *Banner*, los recursos serían estudiante, profesor, curso, etc.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="11Identificacion-de-los-recursos">Identificación de los Recursos
 
 
-Los componentes que conforman el sistema (la Web) manejan recursos. Cada recurso tiene una manera única de identificarlo (su URI), tiene una o más representaciones y le pertenece a alguien. Los recursos pueden ser una página Web, un video, un sonido, una animación, un objeto JSON, un xml, etc.
+Los componentes que conforman el sistema (la Web) manejan recursos. Cada recurso tiene una manera única de identificarlo (su URI), tiene una o más representaciones y le pertenece a alguien. Los recursos pueden ser una página Web, un video, un sonido, una animación, un objeto JSON, un XML, etc.
 
-URI:  "Uniform Resource Identifiers" (URIs) sirve para identificar de manera única un recurso de la red. Una URI contiene una URL (Uniform Resource Locator) para localizar el recurso y un nombre URN (Uniform Resource Name).
+Los URI o *Uniform Resource Identifiers* sirven para identificar de manera única un recurso de la red. Una URI contiene un *Uniform Resource Locator* (URL) para localizar el recurso y un *Uniform Resource Name* (URN).
 
 La sintaxis genérica de un URI sigue la siguiente forma:
 
 `scheme:[//[user:password@]host[:port]][/]path[?query][#fragment]`
 
-Ejemplos de esto son:
-
-### ![](https://i.imgur.com/2yYAM78.png) Ejemplos
+### ![](https://i.imgur.com/2yYAM78.png) Ejemplos de URIs
 
 **[http://www.yourserver.com/logo.gif](http://www.yourserver.com/logo.gif)**
 
@@ -50,10 +48,9 @@ En este caso:
 *   **search** es el `path`
 *   **q=low** es el `query`
 
-Una descripción más detallada sobre el formato de las URIs puede ser encontrada aquí: [Formato de las URIs](https://es.wikipedia.org/wiki/URI_scheme)
+Una descripción más detallada sobre el formato de las URIs puede ser encontrada [en este enlace](https://es.wikipedia.org/wiki/URI_scheme)
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12Representacion-de-los-recursos">Representación de los Recursos
-
 
 Un recurso puede tener distintas formas de representarlo. Los recursos son más que páginas, imágenes o videos, también representan información que maneja la aplicación, por ejemplo: los empleados de una compañía, los estudiantes de una universidad. 
 Para representar estos recursos existen varios formatos como por ejemplo: XML o [JSON](https://www.w3schools.com/js/js_JSON_intro.asp), siendo JSON el más popular. 
