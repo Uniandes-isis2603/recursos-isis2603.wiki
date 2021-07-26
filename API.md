@@ -286,7 +286,7 @@ Este es un ejemplo de una representación básica de Book.
 }
 ```
 
-Es importante notar en el ejemplo anterior, que la representación básica de book contiene la representación básica del recurso editorial.
+Es importante notar en el ejemplo anterior que la representación básica de book contiene la representación básica del recurso editorial.
 
 
 #### ![](https://i.imgur.com/09SjJ2T.png)  Representación Detallada recurso - book
@@ -329,7 +329,7 @@ Este es un ejemplo de una representación detallada de Book.
 "description": "El libro se compone de 20 capítulos no titulados, en los cuales se narra una historia con una estructura cíclica temporal, puesto que los acontecimientos del pueblo y de la familia Buendía, así como los nombres de los personajes, se repiten una y otra vez, fusionando la fantasía con la realidad.",
 "isbn" : "0307474720",
 "image" : "http://goo.gl/IWNdCX",
-"publishDate" : "01071967",
+"publishingDate" : "01071967",
 "editorial": {"id" : 1, "name" : "Plaza y Janes"},
 "authors":[
      {
@@ -360,32 +360,27 @@ Este es un ejemplo de una representación detallada de Book.
 ## ![](https://i.imgur.com/TxMjTBf.png) <a id="22los-asociaciones">Las asociaciones y los subrecursos
 
 
-Estamos llamando a un recurso **<span style="background-color:#FF8C00">Recurso raíz</span>** cuando queremos ofrecer los servicios de crear y acceder al recurso de manera directa. En nuestro ejemplo es el caso del recurso <span style="font-family:courier new,courier,monospace">books</span>, <span style="font-family:courier new,courier,monospace">authors</span> y <span style="font-family:courier new,courier,monospace">editorials</span>.
+Estamos llamando a un recurso **`Recurso raíz`** cuando queremos ofrecer los servicios de crear y acceder al recurso de manera directa. En nuestro ejemplo es el caso del recurso `books`, `authors` y `editorials`.
 
+### ![](https://i.imgur.com/09SjJ2T.png) Asociación Book-Review
 
-### ![](https://i.imgur.com/09SjJ2T.png)    Asociación Book-Review
+Los **`reviews`** no son recursos raíz porque son dependientes del libro al que pertenecen. Esto lo decidimos cuando definimos un rombo negro (composite) en la asociación entre `Book` y `Review` en el modelo de clases conceptual.
 
+Esto implica que para crear un `review`> tengo primero que identificar el libro al que le va a pertenecer. En términos del diseño del API significa que la url del recurso `reviews` es:
 
-Los **<span style="font-family:courier new,courier,monospace">reviews</span>** no son recursos raíz porque son dependientes del libro al que pertenecen; esto lo decidimos cuando definimos un rombo negro (composite) en la asociación entre <span style="font-family:courier new,courier,monospace">Book</span> y <span style="font-family:courier new,courier,monospace">Review</span> en el modelo de clases conceptual.
+> `/books/23/reviews`
 
-Esto implica que para crear un <span style="font-family:courier new,courier,monospace">review</span> tengo primero que identificar el libro al que le va a pertenecer. En términos del diseño del API significa que:
+Esta URL identifica el recurso `reviews` del libro cuyo identificador es `23`.
 
-- La url del recurso reviews es:
-
-<span style="font-family:courier new,courier,monospace">/books/23/reviews</span>
-
-Esta url identifica el recurso <span style="font-family:courier new,courier,monospace">reviews</span> del libro cuyo identificador es <span style="font-family:courier new,courier,monospace">23</span>.
-
-> _Decimos entonces, que <span style="font-family:courier new,courier,monospace">reviews</span> es un subrecurso de <span style="font-family:courier new,courier,monospace">books_</span>.
+> _Decimos entonces, que `reviews` es un subrecurso de `books`.
 
 Los servicios que vamos a ofrecer para este subrecurso son:
 
-| Servicio sobre el subrecurso <span style="font-family:courier new,courier,monospace">books/id/reviews</span> | Descripción |
+| Servicio sobre el subrecurso `books/id/reviews` | Descripción |
 | :---- | :----|
-|Get / books/id/reviews|Retorna los reviews del libro con identificador id.|
-|Post / books/id/reviews|Crea un nuevo review para el libro con identificador id.|
-|Put / books/id/reviews|No se implementa.|
-|Put / books/id/reviews/id2|Actualiza el review identificado con id2 del libro con identificador id.|
+|Get /books/id/reviews|Retorna los reviews del libro con identificador id.|
+|Post /books/id/reviews|Crea un nuevo review para el libro con identificador id.|
+|Put /books/id/reviews/id2|Actualiza el review identificado con id2 del libro con identificador id.|
 |Delete /books/id/reviews/id2|Borra del libro con identificador id el review con identificador id2.|
 
 ### ![](https://i.imgur.com/09SjJ2T.png) Asociación Book-Author
@@ -411,26 +406,20 @@ Los servicios que vamos a ofrecer para este subrecurso son:
 |Post / books/id/authors/id2|Crea una nueva asociación entre el libro con identificador id y el author con identificador id2.|
 |Delete / books/id/authors/id2|Elimina la asociación entre del libro con identificador id el author con identificador id2.|
  
-Note que en POST del caso de reviews crea el c¡review porque este no existe, mientras que, el caso de authors, crea la asociación entre el libro que ya existe y el autor que también existe.
+Note que en el POST del caso de reviews se crea el review porque este no existe, mientras que, el caso de authors, crea la asociación entre el libro que ya existe y el autor que también existe.
 
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="3Implementacion"></a> Implementación de los servicios REST
 
 
-<span style="font-family:courier new,courier,monospace">JAX-RS</span> es una API de Java que facilita la creación de servicios Web de acuerdo con la arquitectura REST. JAX-RS utiliza anotaciones, introducidas desde Java SE 5, para simplificar el desarrollo y el despliegue de clientes de servicios Web y de los servicios en sí mismos (endpoints). La Figura 1 ilustra de manera general los elementos que intervienen:
+Spring MVC es una tecnología que facilita la creación de servicios Web de acuerdo con la arquitectura REST. Las clases anotadas con `@RestController` contienen las implementaciones correspondientes a cada verbo http (GET|POST|PUT|DELETE) asociadas con cada URI (path). Por ejemplo, podemos suponer que tenemos una clase controlador para definir todos los servicios que se ofrecen para el recurso **Book**.
 
-|![Figura 5](https://i.imgur.com/yd1O8fQ.png)|
-| :--:|
-|Figura 5: JAX-RS|
+Si un cliente HTTP invoca un servicio, por ejemplo `POST /books`, tendremos lo siguiente:
 
-Las clases _Recurso_ contienen las implementaciones correspondientes a cada verbo http (GET|POST|PUT|DELETE) asociadas con cada URI (path). Por ejemplo, podemos suponer que tenemos una clase recurso para definir todos los servicios que se ofrecen para el recurso **Book**.
-
-Si un cliente HTTP invoca un servicio, por ejemplo <span style="font-family:courier new,courier,monospace">`POST /books`</span> , funciona de la siguiente manera:
-
-1.  La petición  <span style="font-family:courier new,courier,monospace">`POST /books`</span>  es procesada del lado del servidor por el core de JAX-RS.
-2.  El core de JAX-RS identifica el "endpoint": el método asociado con la ruta  <span style="font-family:courier new,courier,monospace">`/books`</span>  y el método correspondiente al `POST`
+1.  La petición `POST /books` es procesada del lado del servidor por Spring.
+2.  Spring identifica el `endpoint`, es decir, el método asociado con la ruta `/books` y el método correspondiente al `POST`
 3.  El método es ejecutado.
-4.  Cuando finaliza la ejecución, la respuesta es transformada por JAX-RS para que sea devuelta siguiendo el formato definido en el protocolo HTTP y enviada de regreso al cliente en la representación seleccionada por el desarrollador, por ejemplo JSON. La Figura 2 ilustra de una forma simplificada lo que sucede: en la petición viaja un objeto en formato JSON. Cuando la petición es procesada por JAX-RS, el método correspondiente con la petición recibe un objeto java, en la figura este objeto es una instancia de la clase  `BookDTO` .
+4.  Cuando finaliza la ejecución, la respuesta es transformada para que sea devuelta siguiendo el formato definido en el protocolo HTTP y enviada de regreso al cliente en la representación seleccionada por el desarrollador, por ejemplo JSON. La Figura 5 ilustra de una forma simplificada lo que sucede. En la petición viaja un objeto en formato JSON. Cuando la petición es procesada por Spring, el método correspondiente con la petición recibe un objeto Java; en la figura este objeto es una instancia de la clase `BookDTO` .
 
 |![](https://i.imgur.com/n7xI94q.png)|
 | :--:|
@@ -439,27 +428,25 @@ Si un cliente HTTP invoca un servicio, por ejemplo <span style="font-family:cour
 ## ![](https://i.imgur.com/SGWYM1c.png)  <a id="31Implementacion-representacion">Implementación de las representaciones de los recursos
 
 
-Mientras que el cliente de los servicios REST utiliza representaciones JSON de los recursos, la implementación de los recursos utiliza objetos de alguna clase serializable java. Debe ser serializable porque estos objetos se van a transferir por la red.  Las instancias de esta clase son objetos que solo tienen los valores de los atributos y se suelen llamar POJOs (Plain Old Java Object). Por convención cada clase java que representa un recurso se llama: _RecursoDTO_   donde _Recurso_ es el nombre de recurso y la sigla DTO significa (Data Transfer Object. Por ejemplo, para el recurso _Book_ tenemos la clase  _BookDTO_ .
-
+Mientras que el cliente de los servicios REST utiliza representaciones JSON de los recursos, la implementación de los recursos utiliza objetos de alguna clase Java. Las instancias de esta clase son objetos que solo tienen los valores de los atributos y se suelen llamar POJOs (Plain Old Java Object). Por convención cada clase Java que representa un recurso se llama: _RecursoDTO_  donde _Recurso_ es el nombre de recurso y la sigla DTO significa Data Transfer Object. Por ejemplo, para el recurso _Book_ tenemos la clase _BookDTO_ .
 
 ## ![](https://i.imgur.com/SGWYM1c.png)  <a id="32Implementacion-una-clase">Implementación de una clase recurso
-
 
 Supongamos que queremos diseñar servicios REST para una aplicación que maneja información básica de ciudades: crear una ciudad, obtener todas las ciudades, obtener una ciudad dado su identificador, cambiar la información de una ciudad dado su identificador y borrar una ciudad dado su identificador.
 
 | Método | Path | Acción | Parámetros | Cuerpo | Retorno |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **GET** | /cities |Lista los registros de City (READ)|||Colección de registros de City|
-| **GET** | /cities/:id |Obtiene los atributos de una instancia de City (READ) que tiene identificado id|**@PathParam id**: Identificador del registro||Atributos de la instancia de City|
+| **GET** | /cities/:id |Obtiene los atributos de una instancia de City (READ) que tiene como identificador el atributo id|**@PathParam id**: Identificador del registro||Atributos de la instancia de City|
 | **POST** | /cities |Crear una nueva instancia de la entidad City (CREATE)||Atributos de la instancia de City a crear|Instancia de City creada, incluyendo su nuevo ID|
 | **PUT** | /cities/:id |Actualiza una instancia de la entidad City (UPDATE)|**@PathParam id**: Identificador del registro|Objeto JSON de City|Instancia de City actualizada|
 | **DELETE** | /cities/:id |Borra instancia de City en el servidor (DELETE)|**@PathParam id**: Identificador del registro|||
 
-La clase <span style="font-family:courier new,courier,monospace">CityResource</span> tendrá entonces los siguientes métodos.
+La clase `CityController` tendrá entonces los siguientes métodos.
 
 | Método | Descripción |
 | :--- | :--- |
-|List<CityDTO> getCities()|Retorna la lista de ciudades|
+|List <CityDTO> getCities()|Retorna la lista de ciudades|
 |CityDTO createCity(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
 |CityDTO getCity( Long id)|Retorna la ciudad identificada con id.|
 |CityDTO updateCity(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id.|
