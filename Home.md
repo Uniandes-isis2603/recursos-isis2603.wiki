@@ -39,6 +39,9 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 # Riesgos
 * [Riesgos](Riesgos)
 
+# Integración contínua
+* [Integración contínua](IC)
+
 <!---
 
 # Tecnologías back
