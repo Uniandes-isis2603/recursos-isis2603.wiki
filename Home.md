@@ -34,7 +34,7 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Ingeniería de Requisitos](Requisitos)
 
 # Historias de usuario
-* [Historias de usuario](HistoriasUsuario)
+* [Historias de usuario](Historias-de-Usuario)
 
 
 <!---
