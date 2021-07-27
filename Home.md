@@ -30,6 +30,13 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Typescript](Typescript)
 * [Angular](angular)
 
+# Requisitos
+* [Ingeniería de Requisitos](Requisitos)
+
+# Historias de usuario
+* [Historias de usuario](HistoriasUsuario)
+
+
 <!---
 
 # Tecnologías back
@@ -68,8 +75,5 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Postman - parte 2](https://www.youtube.com/watch?v=X-3ft3ARk-Q&feature=youtu.be)
 * [Postman - parte 3](https://www.youtube.com/watch?v=g-XmOocx9VA&feature=youtu.be)
 
-# Historias de usuario
-* [Historias de usuario](HistoriasUsuario)
 -->
-
 
