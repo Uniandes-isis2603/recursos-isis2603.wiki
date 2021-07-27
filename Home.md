@@ -36,6 +36,8 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 # Historias de usuario
 * [Historias de usuario](Historias-de-Usuario)
 
+# Riesgos
+* [Riesgos](Riesgos)
 
 <!---
 
