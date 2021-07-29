@@ -14,9 +14,4 @@
 * [Funciones](https://youtu.be/F0GXfq2F75k)
 * [Clases e Interfaces](https://youtu.be/OqgzFtpW63Y)
 
-----
-## Talleres
-
-* [Tutorial/Taller No. 1](https://dseuniandes.gitlab.io/typescript/#3Taller)
-* [Taller No. 2](https://dseuniandes.gitlab.io/typescript/#3Taller2)
 
