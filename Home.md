@@ -42,6 +42,9 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 # Integración contínua
 * [Integración contínua](IC)
 
+# Reflexión final del ciclo
+* [Reflexión final del ciclo](ReflexionFinal)
+
 <!---
 
 # Tecnologías back
