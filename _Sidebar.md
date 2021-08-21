@@ -1,5 +1,3 @@
-Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarrollo del curso. 
-
 # Back
 
 ## UML
