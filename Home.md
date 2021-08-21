@@ -24,6 +24,12 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 ## API
 * [API REST](API)
 
+## Tutoriales
+* [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
+* [Instalación del ambiente en la máquina propia]https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html
+* [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+* [Ejmplo completo implementación persistencia - bookstore](http://misovirtual.virtual.uniandes.edu.co:8080/codelabs/persistencia-logica-spring-full/index.html#0)
+* [Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
