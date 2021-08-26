@@ -30,6 +30,8 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejmplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
+----
+* [Introducción API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/API)
 * [Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 
 # Front
