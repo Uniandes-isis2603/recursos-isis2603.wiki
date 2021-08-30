@@ -1,7 +1,7 @@
 ISIS2603 Desarrollo de Sw en Equipos. Uniandes. 2019
 
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
-
+* [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="3Implementacion"></a> Implementación de los servicios REST
