@@ -1,9 +1,9 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Conceptos"></a> Conceptos básicos REST
 
- 1.  [Identificación de los Recursos](README.md#11Identificacion-de-los-recursos)
- 2.  [Representación de los Recursos](README.md#12Representacion-de-los-recursos)
- 3.  [Operaciones sobre los recursos](README.md#13Operaciones-sobre-los-recursos)
- 4.  [Referencias y material complementario](README.md#14Refrencias)
+ 1.  [Identificación de los Recursos](#11Identificacion-de-los-recursos)
+ 2.  [Representación de los Recursos](#12Representacion-de-los-recursos)
+ 3.  [Operaciones sobre los recursos](#13Operaciones-sobre-los-recursos)
+ 4.  [Referencias y material complementario](#14Refrencias)
 
 REST es un estilo arquitectural para sistemas distribuidos hipermedia. Permite describir la arquitectura de la Web como un gran sistema distribuido hipermedia. Su característica principal es que define una interfaz uniforme entre los componentes del sistema. En la Figura 1, si imaginamos que cada círculo es un componente de la Web (pensemos en cualquier cosa que se puede acceder por internet) y que cada línea representa que dos componentes se pueden comunicar, lo que estamos diciendo con `interfaz uniforme` es que la forma como están hechas las líneas es la misma: el protocolo de comunicación es el mismo no importa cuáles sean los servicios que cada componente ofrece ni quién lo haya desarrollado.   
 
