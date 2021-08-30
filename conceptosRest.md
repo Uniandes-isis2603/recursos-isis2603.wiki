@@ -52,9 +52,8 @@ Una descripción más detallada sobre el formato de las URIs puede ser encontrad
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12Representacion-de-los-recursos">Representación de los Recursos
 
 
-Un recurso puede tener distintas formas de representarlo. Los recursos son más que páginas, imágenes o videos, también representan información que maneja la aplicación, por ejemplo: los empleados de una compañía, los estudiantes de una universidad. 
-Para representar estos recursos existen varios formatos como por ejemplo: XML o [JSON](https://www.w3schools.com/js/js_JSON_intro.asp), siendo JSON el más popular. 
-
+Podemos definir/diseñar distintas formas para representar un recurso. Los recursos son más que páginas, imágenes o videos, también representan información que maneja la aplicación, por ejemplo: los empleados de una compañía, los estudiantes de una universidad. 
+Para representar estos recursos existen varios formatos estándar como por ejemplo: XML o [JSON](https://www.w3schools.com/js/js_JSON_intro.asp), siendo JSON el más popular. 
 
 
 ### ![](https://i.imgur.com/2yYAM78.png) Ejemplos
@@ -86,6 +85,9 @@ Este mismo ejemplo en formato XML:
 	</empleado>
 </empleados>
 ```
+
+En los ejemplos anteriores, la decisión de diseño fue definir que un empleado se representa por el `nombre `y el `apellido`. Lo demás es el formato que podemos utilizar para representarlo. 
+
 
 ##  ![](https://i.imgur.com/SGWYM1c.png) <a id="13Operaciones-sobre-los-recursos">Operaciones sobre los recursos
 
