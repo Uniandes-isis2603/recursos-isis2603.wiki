@@ -21,8 +21,10 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 ## Lógica
 * [Capa de lógica](Logica)
 
-## API
-* [API REST](API)
+## API REST
+* [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
+* [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
+* [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 
 ## Tutoriales
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
