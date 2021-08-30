@@ -12,7 +12,7 @@ El protocolo más utilizado para implementar esta arquitectura es `HTTP (Hyperte
 
 Sin embargo, la arquitectura REST no es solo el protocolo, también incluye la forma como entendemos los componentes de la Web. 
 
->  Cada componente se define en términos de los **recursos** que maneja y **no de los servicios** que ofrece.  
+>  Cada componente se define en términos de los _recursos _que maneja y _no de los servicios_ que ofrece.  
 
 Por ejemplo, si pensamos en algo como *Spotify*, como componente de la Web, identificamos que los recursos que manipula son canciones, discos, artistas. Si nuestro ejemplo fuera *banner*, los recursos serían estudiante, profesor, curso, etc.
 
