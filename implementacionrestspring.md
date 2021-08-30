@@ -1,7 +1,10 @@
 
 
-# ![](https://i.imgur.com/TxMjTBf.png) <a id="3Implementacion"></a> Implementación de los servicios REST
+# ![](https://i.imgur.com/TxMjTBf.png) <a id="3Implementacion"></a> Implementación de los servicios REST con Spring 
 
+1.  [Implementación de las representaciones de los recursos](#31Implementacion-representacion)
+2.  [Implementación de una clase recurso](#32Implementacion-una-clase)
+3.  [Manejo de Excepciones](#32exceptions) 
 
 Spring MVC es una tecnología que facilita la creación de servicios Web de acuerdo con la arquitectura REST. Las clases anotadas con `@RestController` contienen las implementaciones correspondientes a cada verbo http (GET|POST|PUT|DELETE) asociadas con cada URI (path). Por ejemplo, podemos suponer que tenemos una clase controlador para definir todos los servicios que se ofrecen para el recurso **Book**.
 
