@@ -86,7 +86,7 @@ Este mismo ejemplo en formato XML:
 </empleados>
 ```
 
-En los ejemplos anteriores, la decisión de diseño fue definir que un empleado se representa por el `nombre `y el `apellido`. Lo demás es el formato que podemos utilizar para representarlo. 
+En los ejemplos anteriores, la decisión de diseño fue definir que un empleado se representa por el `nombre `y el `apellido`. Lo demás es el formato que podemos utilizar para representarlo, en el primer caso JSON y en el segundo XML. Note que en ambos casos, está el nombre del atributo del empleado y el valor.
 
 
 ##  ![](https://i.imgur.com/SGWYM1c.png) <a id="13Operaciones-sobre-los-recursos">Operaciones sobre los recursos
