@@ -1,6 +1,10 @@
 Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarrollo del curso. 
 
-# Back
+## Ambiente de desarrollo
+* [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
+* [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
+* [Generar la clave ssh para asociarla a GitHub](https://youtu.be/X8TIOxQSYMI)
+* [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
 
 ## UML
 * [Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)
@@ -12,12 +16,13 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 
 ## Persistencia
 * [JPA](JPA)
-
 #### Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
-
+### Tutoriales
+* [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+* [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
 ## Lógica
 * [Capa de lógica](Logica)
 * [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
@@ -26,15 +31,6 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
-
-## Tutoriales
-* [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
-* [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
-* [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
-* [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
-* [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
-
------------
 
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
