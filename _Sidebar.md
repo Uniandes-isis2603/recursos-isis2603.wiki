@@ -20,7 +20,7 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 
 ## Lógica
 * [Capa de lógica](Logica)
-
+* [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 ## API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
@@ -33,9 +33,8 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
-----
-* [Introducción API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/API)
 
+-----------
 
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
