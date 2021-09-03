@@ -25,16 +25,17 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
+* [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 
 ## Tutoriales
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
 * [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
-* [Ejmplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
+* [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
 ----
 * [Introducción API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/API)
-* [Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
+
 
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
