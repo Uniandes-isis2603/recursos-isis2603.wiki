@@ -1,5 +1,17 @@
 ﻿ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2021
 
+* [HTML](#1Html)
+  *  [Estructura básica](#11estructura)
+  *  [Ejemplo estructura](#12ejemplo)
+  *  [Valores de los elementos y atributos](#13valores)
+      *   [Tabla simple (sin formato)](#131table)
+      *   [Imagen](#132imagen)
+      *   [Enlaces](#133enlaces)
+      *   [Formularios](#134formularios)
+*  [Estilos CSS](#2Css)
+   * [Definir los estilos](#21DefCss)
+   * [Aplicar los estilos](#22usarCss)
+
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Html"></a>HTML
 
 > Existe variedad de material disponible sobre HTML y CSS en la web. En particular, recomendamos el contenido de los sitios [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web) y [w3schools](https://www.w3schools.com). 
@@ -16,7 +28,7 @@ El marcado es lo que va dentro de los símbolos menor, mayor `< >`. Estas marcas
 
 Cuando no se define un estilo particular el navegador utilizará los parámetros por defecto, que puede ser una fuente de tipo Arial, con un tamaño de 14 y en negrita.  
 
-### Ejemplo: Estructura básica HTML
+## <a id="12ejemplo"></a>Ejemplo: Estructura básica HTML
 
 Vamos a explicar los elementos de estructura de HTML con el siguiente ejemplo simple:
 
@@ -57,7 +69,7 @@ El documento estará bien construido si su estructura es arborescente. La repres
 |  :---:  |
 |Figura 1|
 
-### Valores de los elementos y atributos
+## <a id="13valores"></a>Valores de los elementos y atributos
 
 Una marca puede tener o no un valor y puede tener o no un conjunto de atributos. En el ejemplo, el valor del elemento `h1` es "Encabezado nivel 1". El elemento `meta` no tiene valor, pero si tiene un atributo llamado `charset` cuyo valor es "UTF-8". El valor de los atributos debe ir siempre entre comillas.  
 
@@ -69,7 +81,7 @@ Los atributos válidos para una marca particular están especificados como parte
 
 Veamos el elemento `<table>` que permite la construcción de tablas. Cada fila (_row_) está definida por la marca `<tr>` (_table row_) y dentro de ésta van las columnas definidas por `<td>` (_table data): 
 
-### Tabla simple (sin formato)
+### <a id="131table">Tabla simple (sin formato)
 
 
 ```html
@@ -103,7 +115,7 @@ El navegador muestra la siguiente tabla a la que aún no le hemos definido ning�
 |  :---:  |
 |Figura 2|
 
-### Imagen
+### <a id="132imagen">Imagen
 
 El siguiente ejemplo muestra cómo utilizar la marca para incrustar una imagen en la página web. 
 
@@ -118,14 +130,14 @@ La imagen que se mostrará en el navegador es la siguiente. De nuevo no hay ning
 |   :---:  |
 |Figura 3|
 
-### Enlaces
+### <a id="133enlaces>Enlaces
 
 El siguiente ejemplo muestra cómo definir un enlace a otra página web. En el ejemplo estamos además utilizando el atributo `target="_blank"` que indica que la página del enlace se abrirá en una nueva pestaña. 
 
 ```html
 <a href="https://sicuaplus.uniandes.edu.co/" target="_blank">Sicuaplus Uniandes</a> 
 ```
-### Formularios
+### <a id="134formularios>Formularios
 
 Veamos ahora un ejemplo del elemento `form` que permite crear un formulario. Si bien la intención es que un usuario ingrese datos, aquí solo estamos mostrando el HTML sin estilos ni comportamiento. 
 
