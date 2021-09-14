@@ -227,7 +227,7 @@ Los estilos se pueden definir dentro del html, preferiblemente dentro de los tag
 ```
 
 La mejor práctica es siempre definir los estilos en archivos separados y luego incluirlos dentro del html:
-
+```html
 <head>
 
 ...
