@@ -214,6 +214,18 @@ p.centrado {
 
 Aplica a los párrafos en los cuales el atributo "class" se denomina `centrado`. En la siguiente sección veremos ejemplos sobre cómo aplicar los estilos y sobre cómo definir otros selectores.  
 
+### Dónde se definen los estilos
+
+Los estilos se pueden definir dentro del html, preferiblemente dentro de los tags `head` utilizando los tags `style`.
+```html
+<head>
+
+<style>
+...
+</style>
+<\head>
+```
+
 
 |![](https://i.imgur.com/bX3M06T.png) Ejercicio:| Utilizando como selector `thead` agregue en el archivo de estilos un estilo para que el encabezado tenga letras color rojo, en negrilla y con fuente times 14|
 |--|--|
