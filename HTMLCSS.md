@@ -130,14 +130,14 @@ La imagen que se mostrará en el navegador es la siguiente. De nuevo no hay ning
 |   :---:  |
 |Figura 3|
 
-### <a id="133enlaces>Enlaces
+### <a id="133enlaces">Enlaces
 
 El siguiente ejemplo muestra cómo definir un enlace a otra página web. En el ejemplo estamos además utilizando el atributo `target="_blank"` que indica que la página del enlace se abrirá en una nueva pestaña. 
 
 ```html
 <a href="https://sicuaplus.uniandes.edu.co/" target="_blank">Sicuaplus Uniandes</a> 
 ```
-### <a id="134formularios>Formularios
+### <a id="134formularios">Formularios
 
 Veamos ahora un ejemplo del elemento `form` que permite crear un formulario. Si bien la intención es que un usuario ingrese datos, aquí solo estamos mostrando el HTML sin estilos ni comportamiento. 
 
