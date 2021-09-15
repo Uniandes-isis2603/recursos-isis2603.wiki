@@ -31,6 +31,7 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejmplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
 * [Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
+* [Ejemplo completo implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html#0)
 
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
