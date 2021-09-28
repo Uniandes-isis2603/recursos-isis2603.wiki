@@ -165,7 +165,7 @@ En este ejemplo tenemos dos módulos: `AppModule` que es el módulo principal y 
 
 El siguiente diagrama muestra los elementos de la solución:
 
-|![Imgur](https://i.imgur.com/wvuGuvv.png)|
+|![Imgur](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/editorialListUML.JPG)|
 |---|
 |Figura 2|
 
