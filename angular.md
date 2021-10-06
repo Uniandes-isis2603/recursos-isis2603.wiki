@@ -3,7 +3,6 @@
 * [Lectura Angular](LecturaAngular)
 
 ### Configurar VSCode con Angular
-* Tutorial inicial
   * [Instalar Angular](vscodeangular#instalar-angular)
   * [Crear la aplicación](vscodeangular#crear-la-aplicación)
   * [Instalar Bootstrap en la aplicación](vscodeangular#instalar-bootstrap)
