@@ -19,6 +19,11 @@
 * [Tutorial para crear un formulario](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-create-simple/index.html#0)
 * [Tutorial para manejo de roles](https://misovirtual.virtual.uniandes.edu.co/codelabs/ng-roles/index.html)
 * [Tutorial API en memoria](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-in-memory/index.html )
+
+#### Tutoriales pruebas
+* [Tutorial pruebas unitarias](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-pruebas-unitarias/index.html)
+* [Tutorial pruebas de integración](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-pruebas-integracion/index.html)
+
 ------
 * [Diseño global de la aplicación Front-end](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-app-disenio/index.html)
 * [Ambiente desarrollo para el front](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-front/index.html)
