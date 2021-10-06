@@ -11,7 +11,7 @@
   * [Entender la aplicación](vscodeangular#entender-la-aplicación)
 
 #### Tutoriales componentes de despliegue
-* [Tutorial crear lista de cursos en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-courses-basico/index.html)
+* [Tutorial crear lista de cursos](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-courses-basico/index.html)
 * [Tutorial desplegar la galería de libros](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-books-listar/index.html)
 * [Tutorial desplegar el detalle de un libro](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-books-listar-detalle/index.html)
 * [Tutorial manejo de error](https://misovirtual.virtual.uniandes.edu.co/codelabs/angular-interceptor/index.html)
