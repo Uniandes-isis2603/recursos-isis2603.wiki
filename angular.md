@@ -6,9 +6,9 @@
 * Tutorial inicial
   * [Instalar Angular](vscodeangular#instalar-angular)
   * [Crear la aplicación](vscodeangular#crear-la-aplicación)
-  * [Instalar bootstrap en la aplicación](vscodeangular#instalar-bootstrap)
-  * [Ejecutar la Aplicación](vscodeangular#ejecutar-la-aplicación)
-  * [Instalar Extensiones](vscodeangular#instalar-extensiones)
+  * [Instalar Bootstrap en la aplicación](vscodeangular#instalar-bootstrap)
+  * [Ejecutar la aplicación](vscodeangular#ejecutar-la-aplicación)
+  * [Instalar extensiones](vscodeangular#instalar-extensiones)
   * [Entender la aplicación](vscodeangular#entender-la-aplicación)
 
 #### Tutoriales componentes de despliegue
