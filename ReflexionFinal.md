@@ -33,7 +33,7 @@ Existen varias herramientas metodológicas que ayudan a que el equipo pueda real
 
 Una retrospectiva es un análisis que se hace sobre actividades pasadas. La retrospectiva de la estrella de mar es una herramienta utilizada en las metodologías ágiles, especialmente en [Scrum](https://proyectosagiles.org/que-es-scrum/). Se llama de la estrella de mar porque tiene cinco (5) ejes de análisis. La retrospectiva consiste en completar los ejes de la estrella a partir de las opiniones de los miembros del equipo y de la discusión que se realice entre todos. La figura muestra los ejes con los nombres propuestos para realizar la discusión y el análisis. 
 
-![Figura 3](https://i.imgur.com/NqwwDeh.png)
+![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/EstrelladeMar.PNG)
 Figura 3
 
 El análisis consiste primero en ser conscientes de las tareas, acciones, actividades que realizamos o que pensamos que realizamos durante el ciclo.
