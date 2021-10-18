@@ -120,7 +120,11 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 
 ![Ejemplo despliegue](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/albumes.PNG)		
 
-### Revisión
+</td>
+
+<tr>
+		<td>Revisión</td>
+<td>
 
 
 * `Independiente`: La HU es independiente se centra en el listado de álbumes, no se necesita tener implementada otra HU.
