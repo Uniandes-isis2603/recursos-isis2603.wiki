@@ -134,7 +134,7 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 * `Pequeña`: La HU es esta perfectamente acotada y pueden evaluarse su alcance y duración.
 * "`Testeable`": La HU se puede probar fácilmente a partir de datos de álbumes y comprobar el despliegue.
 
-* `Notas`:
+### `Notas`:
 * En el mockup no se muestra el total de álbumes como se describe en el detalle.
 * No se muestra cómo se va a navegar entre los álbumes en caso de que no quepan en la pantalla.
 * No se muestra cómo se vería en una pantalla de teléfono.
