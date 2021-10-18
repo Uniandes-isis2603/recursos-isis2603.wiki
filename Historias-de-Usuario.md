@@ -147,12 +147,12 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 		<td>
 
 
-* Independiente: La HU es independiente se centra en el listado de álbumes, no se necesita tener implementada otra HU.
-* Negociable: En la HU se puede negociar la forma del despliegue. Qué tanto detalle del álbum, fotos, video? Paginación? 
-* Valiosa: La HU es la más importante de la aplicación dado que el objetivo es vender los álbumes de los artistas y grupos. 
-* Estimable:  Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana
-* Pequeña: La HU es esta perfectamente acotada y pueden evaluarse su alcance y duración.
-* "Testeable": La HU se puede probar fácilmente a partir de datos de álbumes y comprobar el despliegue.
+* `Independiente`: La HU es independiente se centra en el listado de álbumes, no se necesita tener implementada otra HU.
+* `Negociable`: En la HU se puede negociar la forma del despliegue. Qué tanto detalle del álbum, fotos, video? Paginación? 
+* `Valiosa`: La HU es la más importante de la aplicación dado que el objetivo es vender los álbumes de los artistas y grupos. 
+* `Estimable`:  Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana
+* `Pequeña`: La HU es esta perfectamente acotada y pueden evaluarse su alcance y duración.
+* "`Testeable`": La HU se puede probar fácilmente a partir de datos de álbumes y comprobar el despliegue.
 
 * Notas:
 Sin Observaciones
