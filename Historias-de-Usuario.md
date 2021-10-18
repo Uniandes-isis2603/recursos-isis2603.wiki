@@ -1,8 +1,15 @@
 # Historias de Usuario
 1. [Definición](#1Definicion)
+2. [Criterios `INVEST `para revisar las HU](#2Criterios)
+   * [Independiente](#21independiente)
+   * [Negociable](#22Negociable)
+   * [Valiosa](#23Valiosa) 
+   * [Estimable](#24Estimable)
+   * [Pequeña (del tamaño adecuado)](#25Tamanio)
+   * [Que se pueda probar](#26Probar)
+3. [Ejemplo](#3Ejemplo)
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Definicion"></a> Definición
-
 Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles para todos los stakeholders (clientes, usuarios, desarrolladores).
 
 Las HU son simples y se pueden escribir en varios niveles de granularidad para refinarlas progresivamente.
@@ -75,4 +82,6 @@ Las historias deben tener el tamaño adecuado para cuando planeamos trabajar en 
 ## <a id="26Probar">Que se pueda probar
 
 Las historias deben ser comprobables de forma binaria: pasan o no sus correspondientes pruebas. Ser `testable `significa tener buenos criterios de aceptación (relacionados con las condiciones de satisfacción) asociados con la historia.
+
+# ![](https://i.imgur.com/TxMjTBf.png) <a id="3Ejemplo"></a>Ejemplo
 
