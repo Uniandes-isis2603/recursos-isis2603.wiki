@@ -93,9 +93,8 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 | HU02 | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |    José     |     Cesar   |
 
 
-## Detalle HU01 Consultar catálogo de álbumes
+### Detalle HU01 Consultar catálogo de álbumes
 
-# HU01: Consultar catálogo de álbumes
 
 <table>
 <tr>
