@@ -85,3 +85,78 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="3Ejemplo"></a>Ejemplo
 
+## Historias de usuario: iteración 1
+
+| Id   | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
+| ---- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
+| HU01 | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |  José       |   Cesar     |
+| HU02 | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |    José     |     Cesar   |
+
+
+## Detalle HU01 Consultar catálogo de álbumes
+
+# HU01: Consultar catálogo de álbumes
+
+<table>
+<tr>
+	<th>Nombre</th>
+	<th>Descripción</th>
+</tr>
+<tbody>
+	<tr>
+		<td>Consultar catálogo de álbumes</td>
+		<td>Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan</td>
+	</tr>
+	<tr>
+		<td>Criterios de aceptación</td>
+		<td>
+
+* Al entrar a la pagina, el usuario debe ver un listado con todos los álbumes registrados
+
+* Debe mostrarse un mensaje donde se indique el total de álbumes que se estan mostrando en la listado	
+
+* En caso de no haber ningun álbum, debe indicarse que hay 0 álbumes para mostrar	
+
+* Al entrar a la pagina desde un dispositivo con pantalla pequeña, debe mostrarse el contenido de tal forma que se ajuste al tamaño de la misma
+		</td>
+	</tr>
+	<tr>
+		<td>Mockups</td>
+		<td>
+<table>
+<tr>
+<th>Vista Web</th>
+<th>Vista Mobile</th>
+</tr>
+<tr>
+<td>
+<img width=300px src="https://github.com/MISW-4104-Web/202110_Equipo1/wiki/images/HU01-Web.png" />
+<br>
+<a href="https://github.com/MISW-4104-Web/202110_Equipo1/wiki/images/HU01-Web.png"  target="_blank" >Zoom</a>
+</td>
+<td>
+<img width=300px src="https://github.com/MISW-4104-Web/202110_Equipo1/wiki/images/HU01-Mobile.png" />
+<br>
+<a href="https://github.com/MISW-4104-Web/202110_Equipo1/wiki/images/HU01-Mobile.png" target="_blank" >Zoom</a>
+</td>
+</tr>
+</table>
+</td>
+	</tr>
+	<tr>
+		<td>Revisión</td>
+		<td>
+S – Specific, M – Measurable, A – Achievable, R – Relevant, T – Time-boxed
+
+* Especifico: La tarea es suficientemente especifica y se centra en el listado de álbumes
+* Medible: La tarea esta perfectamente acotada y pueden evaluarse su alcance y duración
+* Alcanzable: Su especifidad hace que sea perfecta para ser desarrollada en el marco de una semana
+* Relevante: Es importante para el objetivo del proyecto
+* Tiempo limite: Esta planteada de forma que pueda ser ejecutada en una semana
+
+* Notas:
+Sin Observaciones
+		</td>
+	</tr>
+</tbody>
+</table>
