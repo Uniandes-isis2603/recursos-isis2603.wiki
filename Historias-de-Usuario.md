@@ -1,4 +1,7 @@
-# Definición
+# Historias de Usuario
+1. [Definición](#1Definicion)
+
+# ![](https://i.imgur.com/TxMjTBf.png) <a id="1Definicion"></a> Definición
 
 Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles para todos los stakeholders (clientes, usuarios, desarrolladores).
 
@@ -38,7 +41,9 @@ A continuación se presenta una historia de usuario junto con sus criterios de a
 |- Verficar que los videos tengan extensión .mp4 y un tamaño menor a 1 GB|
 |- Verificar que el archivo no tenga restricciones de DRM|
  
-## INVEST
+# ![](https://i.imgur.com/TxMjTBf.png) <a id="2Criterios"></a> Criterios `INVEST `para revisar las HU
+
+
 
 ¿Cómo sabemos si las historias que hemos escrito son buenas historias? 
 
@@ -47,27 +52,27 @@ para evaluar si nuestras historias son aptas para el uso previsto o si requieren
 
 Esos criterios están representados por el acrónimo INVEST: Independiente, Negociable, Valiosa, Estimable, Pequeña (_small_: del tamaño adecuado) y comprobable (_testeable_). 
 
-### Independiente
+## <a id="21independiente"></a> Independiente
 
 Las historias de usuario deben ser independientes o muy poco acopladas entre sí. Las historias que muestran un alto grado de interdependencia complican la estimación, la priorización y la planificación.
 
-### Negociable
+## <a id="22Negociable"></a> Negociable
 
 Los detalles de las historias deberían ser negociables. Las historias no son un contrato escrito; por el contrario, las historias son marcadores de posición para las conversaciones donde se negociarán los detalles. Las buenas historias capturan claramente la esencia de la funcionalidad deseada pero dejan espacio para que el propietario del producto, las partes interesadas y el equipo negocien los detalles.
 
-### Valiosa
+##  <a id="23Valiosa"></a> Valiosa
 
 Las historias deben ser valiosas para un cliente, un usuario o ambos. Si una historia no es valiosa para ninguno de los dos, no pertenece al listado de productos a desarrollar (_product backlog_). 
 
-### Estimable
+## <a id="24Estimable"></a>Estimable
 
 Las historias deben ser estimables por el equipo que las diseñará, construirá y probará. Las estimaciones proporcionan una indicación del tamaño y, por lo tanto, del esfuerzo y costo de las historias. De este modo, las historias más grandes requieren más esfuerzo y, por lo tanto, cuesta más dinero desarrollarlas que las historias más pequeñas.
 
-### Pequeña (del tamaño adecuado)
+##  <a id="25Tamanio">Pequeña (del tamaño adecuado)
 
 Las historias deben tener el tamaño adecuado para cuando planeamos trabajar en ellas. Si estamos haciendo un sprint de varias semanas, queremos trabajar en varias historias que tengan unos pocos días de duración. Si tenemos un sprint de dos semanas, no queremos una historia de dos semanas, porque el riesgo de no terminar la historia es alto.
 
-### Testeable
+## <a id="26Probar">Que se pueda probar
 
-Las historias deben ser comprobables de forma binaria: pasan o no sus correspondientes pruebas. Ser testable significa tener buenos criterios de aceptación (relacionados con las condiciones de satisfacción) asociados con la historia.
+Las historias deben ser comprobables de forma binaria: pasan o no sus correspondientes pruebas. Ser `testable `significa tener buenos criterios de aceptación (relacionados con las condiciones de satisfacción) asociados con la historia.
 
