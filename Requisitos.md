@@ -88,7 +88,6 @@ Un proceso posible para identificar los requisitos es:
 
 | Acción | Descripción |
 | :--- | :--- |
-
 | Enunciar el problema | El problema puede ser definido como una diferencia entre cómo las cosas son percibidas y cómo son deseadas. |
 | Enunciar el propósito | Identificar lo que daría más valor al cliente. |
 | Modelar el mundo del problema y definir un vocabulario común. | Identificar los conceptos y las relaciones importantes en los elementos del mundo del problema. Por ejemplo utilizando un Diagrama de clases UML. |
