@@ -1,4 +1,4 @@
-Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarrollo del curso. 
+Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
 ## Ambiente de desarrollo
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
