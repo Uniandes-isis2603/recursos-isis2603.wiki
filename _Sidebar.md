@@ -32,6 +32,10 @@ Esta Wiki incluye los conceptos relevantes que se aboradarán durante el desarro
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 
+# Pruebas Postman
+
+* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
+
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Typescript](Typescript)
