@@ -20,23 +20,26 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
+
 #### Tutoriales
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
+
 ## Lógica
 * [Capa de lógica](Logica)
 * [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+
 ## API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 
-# Pruebas Postman
+## Pruebas Postman
 
 * [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
 
-# Front
+## Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Typescript](Typescript)
 * [Angular](angular)
