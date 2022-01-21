@@ -85,6 +85,7 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="3Ejemplo"></a>Ejemplo
 
+
 ## Historias de usuario: iteración 1
 
 | Id   | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
@@ -96,48 +97,24 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de álbumes
 
 
-<table>
-<tr>
-	<th>Nombre</th>
-	<th>Descripción</th>
-</tr>
-<tbody>
-	<tr>
-		<td>Consultar catálogo de álbumes</td>
-		<td>Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan</td>
-	</tr>
-	<tr>
-		<td>Criterios de aceptación</td>
-		<td>
+|Elemento|Descripción|
+|---|---|
+|Consultar catálogo de álbumes| Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|
+|Criterios de aceptación| |
+||Al entrar a la página, el usuario debe ver un listado con todos los álbumes registrados. Por cada álbum su carátula.|
+||Debe mostrarse un mensaje donde se indique el total de álbumes que se están mostrando en la listado.|	
+||En caso de no haber ningún álbum, debe indicarse que hay 0 álbumes para mostrar.|
+||Al entrar a la pagina desde un dispositivo con pantalla pequeña, debe mostrarse el contenido de tal forma que se ajuste al tamaño de la misma|
+|Mockup| ![](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/albumes.PNG) |
 
-* Al entrar a la página, el usuario debe ver un listado con todos los álbumes registrados. Por cada álbum su carátula.
-
-* Debe mostrarse un mensaje donde se indique el total de álbumes que se están mostrando en la listado	
-
-* En caso de no haber ningún álbum, debe indicarse que hay 0 álbumes para mostrar	
-
-* Al entrar a la pagina desde un dispositivo con pantalla pequeña, debe mostrarse el contenido de tal forma que se ajuste al tamaño de la misma
-
-</td>
-
-<tr>
-<td>Mockup</td>
-<td> 
-![](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/albumes.PNG) 
-</td>
-</tr>
-
-<tr>
-		<td>Revisión</td>
-<td>
-
-
-* `Independiente`: La HU es independiente se centra en el listado de álbumes, no se necesita tener implementada otra HU.
-* `Negociable`: En la HU se puede negociar la forma del despliegue. Qué tanto detalle del álbum, fotos, video? Paginación? 
-* `Valiosa`: La HU es la más importante de la aplicación dado que el objetivo es vender los álbumes de los artistas y grupos. 
-* `Estimable`:  Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana
-* `Pequeña`: La HU es esta perfectamente acotada y pueden evaluarse su alcance y duración.
-* "`Testeable`": La HU se puede probar fácilmente a partir de datos de álbumes y comprobar el despliegue.
+|Criterio| Revisión|
+|--|---|
+| `Independiente`| La HU es independiente se centra en el listado de álbumes, no se necesita tener implementada otra HU.| 
+|`Negociable`| En la HU se puede negociar la forma del despliegue. Qué tanto detalle del álbum, fotos, video? Paginación?  |
+| `Valiosa`| La HU es la más importante de la aplicación dado que el objetivo es vender los álbumes de los artistas y grupos. |
+| `Estimable`:|  Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana|
+| `Pequeña`| La HU es esta perfectamente acotada y pueden evaluarse su alcance y duración.|
+| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de álbumes y comprobar el despliegue.|
 
 ### `Notas`:
 * En el mockup no se muestra el total de álbumes como se describe en el detalle.
