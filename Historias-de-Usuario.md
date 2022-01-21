@@ -122,7 +122,9 @@ Las historias deben ser comprobables de forma binaria: pasan o no sus correspond
 
 <tr>
 <td>Mockup</td>
-<td> ![](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/albumes.PNG) </td>
+<td> 
+![](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/albumes.PNG) 
+</td>
 </tr>
 
 <tr>
