@@ -48,7 +48,6 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 # Requisitos
 * [Ingeniería de Requisitos](Requisitos)
 * [Casos de Uso](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) 
-# Historias de usuario
 * [Historias de usuario](Historias-de-Usuario)
 
 # Riesgos
