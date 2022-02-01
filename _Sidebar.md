@@ -1,5 +1,11 @@
 Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
+# Ingeniería de Requisitos
+* [Ingeniería de Requisitos](Requisitos)
+* [Casos de Uso](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) 
+* [Historias de usuario](Historias-de-Usuario)
+
+
 ## Ambiente de desarrollo
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
 * [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
@@ -45,10 +51,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Código](https://github.com/Uniandes-isis2603/frontstepbystep)
 * [Explicaciones paso a paso](https://github.com/Uniandes-isis2603/frontstepbystep/wiki)
 
-# Requisitos
-* [Ingeniería de Requisitos](Requisitos)
-* [Casos de Uso](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) 
-* [Historias de usuario](Historias-de-Usuario)
+
 
 # Riesgos
 * [Riesgos](Riesgos)
