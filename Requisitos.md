@@ -2,8 +2,18 @@ ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2019
 
 # ![](https://i.imgur.com/TxMjTBf.png)<a id="1IngReq"></a> Ingeniería de requisitos de software
 ---
+1. [Objetivos](#1Objetivos)
+1. [Introducción](#2Intro)
+   1. [Definición de Requisito](#3def)
+   1. [Tipos de Requisitos](#4Tipos)
+   1. [El proceso de Ingeniería de Requisitos](#proceso)
+1. [Recopilar, descubrir](#1Elicitar)
+1. [Análisis de Requisitos](#1Analizar)
+1. [Documentación de los Requisitos](#documentar)
+1. [Validación de los Requisitos](#validar)
 
-## ![](https://i.imgur.com/SGWYM1c.png) Objetivos
+
+## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Objetivos">Objetivos
 ---
 
 * Explicar la importancia del proceso de descubrimiento \(elicitation en inglés\) y análisis de requisitos
@@ -15,12 +25,15 @@ ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2019
 * Reconocer que la documentación de requisitos requiere diferentes niveles de detalle
 * Identificar las características del contenido de un documento de definición de requisitos
 
-| Herramienta | |
+| Herramientas | |
 | :--- | :--- |
 | [www.genmymodel.com](www.genmymodel.com) | Permite realizar de forma colaborativa diagramas de UML. |
 | acceder con el login uniandes. | |
 
-## ![](https://i.imgur.com/SGWYM1c.png) Introducción
+
+
+
+## ![](https://i.imgur.com/SGWYM1c.png)  <a id="1Intro">Introducción
 ---
 
 Uno de los riesgos más complejos de manejar en el desarrollo de software es el de construir la aplicación que no se necesita; es decir, que no satisfaga lo esperado por el cliente y los usuarios y que no sirva para lo que se esperaba. Si esto sucede, las consecuencias pueden ser económicamente catastróficas. Puede suceder que se descarte el proyecto y se pierda todo el trabajo realizado o que se tenga que rehacer gran parte del mismo.
@@ -29,7 +42,7 @@ Hay muchas acciones posibles para mitigar este riesgo y todas pueden ser complem
 
 Otra acción es realizar las actividades de descubrimiento y análisis de lo que se _requiere_ del sistema de una manera organizada que facilite la comunicación, documentación, análisis y validación de los requisitos.
 
-### ![](https://i.imgur.com/HVYC3OI.png) Definición de Requisito
+### ![](https://i.imgur.com/HVYC3OI.png) <a id="3def"> Definición de Requisito
 ---
 
 De acuerdo con la [definición de la IEEE,](https://standards.ieee.org/findstds/standard/830-1998.html) un requisito es:
@@ -40,7 +53,7 @@ De acuerdo con la [definición de la IEEE,](https://standards.ieee.org/findstds/
 
 Otros autores como Robertson, definen requisito de software como algo que el sistema debe hacer o una cualidad que el sistema debe poseer.
 
-### ![](https://i.imgur.com/HVYC3OI.png) Tipos de Requisitos
+### ![](https://i.imgur.com/HVYC3OI.png) <a id="4Tipos">Tipos de Requisitos
 ---
 
 Al revisar los requisitos de software, podemos identificar varios tipos:
@@ -53,7 +66,7 @@ Al revisar los requisitos de software, podemos identificar varios tipos:
 
 * **Otros requisitos:** Otros tipos de exigencias que no pertenecen a las otras categorías. Por ejemplo, tiempos, personal involucrado y presupuestos para el proyecto.
 
-### ![](https://i.imgur.com/HVYC3OI.png) El proceso de Ingeniería de Requisitos
+### ![](https://i.imgur.com/HVYC3OI.png) <a id="#proceso">El proceso de Ingeniería de Requisitos
 ---
 
 Es el proceso consiste en cuatro actividades \(no secuenciales\) así:
@@ -67,7 +80,7 @@ Los pasos anteriores **no definen un proceso secuencial**.  Se trata de un proce
 
 Gradualmente durante estos pasos se va construyendo un documento de definición de requisitos como el que se presenta en el ejemplo [Documento Especificación de Requisitos.](#1Documento).
 
-## ![](https://i.imgur.com/SGWYM1c.png)  1. Recopilar, descubrir \(Elicitation\)
+## ![](https://i.imgur.com/SGWYM1c.png)  <a id="1Elicitar"> 1. Recopilar, descubrir \(Elicitation\)
 ---
 
 Es la obtención y el descubrimiento de los requisitos del software según diversos Stakeholders \(constituyentes\) y otras fuentes \(leyes, restricciones\). Las técnicas para realizar esta actividad son las entrevistas, el análisis de documentos, los grupos de discusión, los cuestionarios.
@@ -92,10 +105,10 @@ Un proceso posible para identificar los requisitos es:
 | Enunciar el propósito | Identificar lo que daría más valor al cliente. |
 | Modelar el mundo del problema y definir un vocabulario común. | Identificar los conceptos y las relaciones importantes en los elementos del mundo del problema. Por ejemplo utilizando un Diagrama de clases UML. |
 | Documentar | Explicar los conceptos \(clases\) y las relaciones en un glosario. |
-| Entrevistar | VAlidar el entendimiento con el cliente. Obtener más información. |
+| Entrevistar | Validar el entendimiento con el cliente. Obtener más información. |
 
 
-## ![](https://i.imgur.com/SGWYM1c.png)  2. Análisis de Requisitos
+## ![](https://i.imgur.com/SGWYM1c.png)  <a id="1Analizar"> 2. Análisis de Requisitos
 ---
 
 ![Figura 1](https://i.imgur.com/sMUnpJ3.png)
@@ -113,12 +126,12 @@ Los casos de uso se utilizan para especificar los escenarios en los que un actor
 
 Es posible especificar los requisitos funcionales usando casos de uso de una manera gradual. La idea es construir una especificación inicial e irla completando a medida que se avanza en el análisis de los requisitos. Una especificación mínima puede incluir una pequeña descripción e información de las entradas y salidas.
 
-## ![](https://i.imgur.com/SGWYM1c.png)  3. Documentación de los Requisitos
+## ![](https://i.imgur.com/SGWYM1c.png)  <a id="documentar"> 3. Documentación de los Requisitos
 ---
 
-Ejemplo [Documento Especificación de Requisitos.](#1Documento)
+Ejemplo: documentar con [Historias de Usuario](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Historias-de-Usuario)
 
-## ![](https://i.imgur.com/SGWYM1c.png)   4. Validación de los Requisitos
+## ![](https://i.imgur.com/SGWYM1c.png)   <a id="validar"> 4. Validación de los Requisitos
 ---
 
 El propósito de validar los requisitos de software con el Cliente es corroborar que el entendimiento sobre lo que se espera que haga el sistema es correcto. De nuevo, buscamos evitar construir el sistema que no se necesita.
