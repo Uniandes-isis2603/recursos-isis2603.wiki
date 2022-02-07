@@ -8,7 +8,7 @@
    * [Pequeña (del tamaño adecuado)](#25Tamanio)
    * [Que se pueda probar](#26Probar)
 3. [Ejemplo](#3Ejemplo)
-4. [Ejemplo Bookstore](https://github.com/Uniandes-isis2603/bookstore-back/wiki)
+4. [Ejemplo Bookstore](https://github.com/Uniandes-isis2603/bookstore-back/wiki/Historias-de-usuario)
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Definicion"></a> Definición
 Las historias de usuario (HU) son un formato conveniente para expresar las características deseadas de un sistema que le aportan valor a un usuario. Las historias de usuario se crean de tal forma que sean comprensibles para todos los stakeholders (clientes, usuarios, desarrolladores).
