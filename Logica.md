@@ -25,7 +25,7 @@ La Figura 1 presenta los elementos de la arquitectura de las aplicaciones que es
 
 >  El Backend no conoce DTOs ni Json ni ninguna otra representación de los recursos. 
 
-|![Figura 1](https://i.imgur.com/VguEgMz.png)|
+|![Figura 1](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/LogicaArq.PNG)|
 |  :---:  |
 |Figura 1|
 
