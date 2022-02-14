@@ -1,5 +1,8 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1modelo"></a> Modelo de entidades en la Persistencia con JPA.
 
+* [Introducción](#1Intro)
+
+## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Intro"></a>Introducción
 Los desarrolladores de aplicaciones en lenguajes de programación orientados por objetos (OO), como Java, cuyos datos son persistidos en bases de datos relacionales, enfrentan un problema conocido como _impedance mismatch_. Este problema se crea por la no concordancia entre la forma de modelar los datos en OO y en relacional. El desarrollador debe hacer un esfuerzo para "traducir" de un lado para otro. La Figura 1 ilustra el problema. El elemento llamado "Mapping" tiene la responsabilidad de realizar la correspondencia entre los modelos.
 
 |![Figura 1](https://i.imgur.com/2RArRMp.png)|
