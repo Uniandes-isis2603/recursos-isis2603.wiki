@@ -151,7 +151,7 @@ A estos objetos en el contexto de persistencia les ocurre:
 
 Vamos a utilizar el diagrama conceptual de la Figura 5, para explicar cómo con JPA se define, desde las clases Java utilizando anotaciones, la correspondencia con las tablas.  
 
-|![Figura 5](https://i.imgur.com/BtYvEPB.png)|
+|![Figura 5](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/JPACompany.PNG)|
 |  :--:  |
 |Figura 5|
 
