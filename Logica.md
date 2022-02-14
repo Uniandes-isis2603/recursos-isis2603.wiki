@@ -1,5 +1,13 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1capa"></a>La capa de lógica
 
+* [Introducción](#1Intro)
+* [La capa de lógica en nuestros proyectos](#12logica)
+* [Inyección de Dependencias](#2inyeccion)
+   * [Inyección de la persistencia en la lógica](#21inyeccion)
+   * [Inyección de la lógica en el API ](#22inyeccion)
+* [Validación de las reglas de negocio ](#3reglas)
+
+## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Intro"></a>Introducción
 En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del API REST y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
 
 Una de sus responsabilidades es ocuparse de validar reglas de negocio o de invocar servicios de otras aplicaciones. Algunas reglas de negocío, podrían ser, por ejemplo:
@@ -29,7 +37,7 @@ El  diagrama de clases de la Figura 2 presenta para dos módulos su fachada `Aut
 
 Veamos ahora cómo la lógica se comunica con la persistencia a través de la inyección de dependencias. 
 
-# ![](https://i.imgur.com/SGWYM1c.png) <a id="2inyeccion"></a>Inyección de Dependencias
+## ![](https://i.imgur.com/SGWYM1c.png) <a id="2inyeccion"></a>Inyección de Dependencias
 
 La mayoría de las aplicaciones en Java utilizan recursos y servicios, tales como fuentes de datos o servicios web externos. El uso de estos recursos se convierte en algo simple en Spring mediante la inyección de dependencias.
 
@@ -37,22 +45,9 @@ La inyección de dependencias permite que un recurso `A` declare una dependencia
 
 Veamos dos ejemplos: i) el controlador inyectando la lógica y ii) la lógica inyectando la persistencia. 
 
-## ![](https://i.imgur.com/SGWYM1c.png) Inyección de la lógica en el controlador
 
-En el contexto de nuestro ejemplo tenemos que el controlador `CompanyController` define una variable cuyo tipo es una interface de la lógica. Utilizamos la anotación `@Autowired` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que implementa esa interfaz.
 
-```java
-@RestController
-@RequestMapping("/authors")
-public class CompanyController {
-
-    @Autowired
-    private CompanyService companyService;
-    ... 
-}
-```
-
-## ![](https://i.imgur.com/SGWYM1c.png) Inyección de la persistencia en la lógica
+### ![](https://i.imgur.com/SGWYM1c.png) <a id="21inyeccion">Inyección de la persistencia en la lógica
 
 La clase de la lógica de `company` define una variable para acceder a la persistencia de tipo `CompanyRepository`. Utilizamos la anotación `@Autowired` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que `CompanyRepository`.
 
@@ -66,6 +61,20 @@ public class CompanyService {
 }
 ```
 
+### ![](https://i.imgur.com/SGWYM1c.png) <a id="22inyeccion"> Inyección de la lógica en el API 
+
+En el contexto de nuestro ejemplo tenemos que el API Rest implementado en los controladores, para el ejemplo, `CompanyController`, define una variable cuyo tipo es una interface de la lógica. Utilizamos la anotación `@Autowired` para indicarle al contenedor que en ejecución "inyecte", es decir, haga que la variable apunte a un objeto de una clase que implementa esa interfaz.
+
+```java
+@RestController
+@RequestMapping("/authors")
+public class CompanyController {
+
+    @Autowired
+    private CompanyService companyService;
+    ... 
+}
+```
 # ![](https://i.imgur.com/SGWYM1c.png) <a id="3reglas"></a>Validación de las reglas de negocio
 
 La lógica de la aplicación es responsable de comunicar la capa de controladores (o recursos) con la persistencia. Esta capa no sabe de `DTOs` y solo manipula objetos `Entity`. Esta capa es responsable además de verificar reglas de negocio. 
