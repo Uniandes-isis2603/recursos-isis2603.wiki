@@ -29,7 +29,7 @@ En JPA se utilizan anotaciones sobre las clases, atributos y métodos para defin
 
 Como se observa en la Figura 3, cada instancia de la clase `EmployeeEntity` puede convertirse en una fila en la tabla `EMPLOYEEENTITY`. Luego, al cambiar los valores de los atributos de los objetos, estos valores se cambiarán también en la fila donde están guardados.
 
-|![Figura 3](https://i.imgur.com/QQLl7PN.png)|
+|![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/JPATabla-objeto.png)|
 |  :--:  |
 |Figura 3|
 
