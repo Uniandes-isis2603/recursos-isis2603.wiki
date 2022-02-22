@@ -37,7 +37,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Pruebas Postman
 
-* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
+* [Creación de pruebas postman](PruebasEnPostman)
 
 ## Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
