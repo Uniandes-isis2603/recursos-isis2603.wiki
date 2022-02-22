@@ -117,10 +117,23 @@ Cada día hay más y más herramientas para los distintos lenguajes y ambientes 
 5.  La configuración de el o los  servidores para el despliegue
 6.  La configuración de la base de datos 
 
-En el caso de nuestro proyecto en Java también utilizamos para definir las distintas tareas <span style="font-family:courier new,courier,monospace">Maven</span>.
+En el caso de nuestro proyecto en Java también utilizamos para definir las distintas tareas <span style="font-family:courier new,courier,monospace">Maven</span>. La siguiente figura muestra el proceso anterior en la máquina local de un desarrollador:
 
-Adicionalmente hay otra herramienta de Integración Continua, en nuestro caso es <span style="font-family:courier new,courier,monospace">Jenkis</span>, que se configura para que automáticamente, responda a un evento, como por ejemplo se hizo un push en el repositorio de las fuentes, y  ejecute las tareas de Maven. Es decir, sin intervención manual, se descargan las dependencias, se compila, se empaqueta, se prueba, se lanza el servidor, se despliega, etc. 
+
+|![Figura 2](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/IC2.PNG) |
+| :---:|
+|Figura 2|
+  
+Adicionalmente hay otra herramienta de Integración Continua, en nuestro caso es <span style="font-family:courier new,courier,monospace">Jenkins</span>, que se configura para que automáticamente, responda a un evento, como por ejemplo se hizo un _push_ en el repositorio de las fuentes, y  ejecute las tareas de Maven. Es decir, sin intervención manual, se descargan las dependencias, se compila, se empaqueta, se prueba, se lanza el servidor, se despliega, etc. 
 
 Entonces, una vez que se ha construido este ambiente, la Integración Continua consiste en que cada desarrollador, de manera ojalá diaria, integre en el repositorio común del equipo su trabajo probado. La herramienta de Integración Continua se encarga entonces de ejecutar las tareas anteriores y de producir un reporte indicando si se pudo hacer la construcción o si hubo algún error, si las pruebas pasaron, si se pudo desplegar, etc.  
 
 Esto significa que de manera muy temprana nos podremos dar cuenta si las partes del proyecto desarrolladas por las distintas personas, "pegan" y están correctas. Si eso no es así, rápidamente se podrá detectar el error antes de avanzar. Es decir, el proyecto se va construyendo correctamente de manera gradual.
+
+La figura 3 muestra el proceso que se dispara después de que un desarrollador realiza un _push_ al repositorio central: En este caso <span style="font-family:courier new,courier,monospace">Jenkins</span> ejecuta el _pipeline_ (los pasos del proceso, descargar, compilar, probar,... ), se contruye un tablero de control para que se pueda ver el resultado del proceso. Si se realiza el paso de _análisis estático_ en <span style="font-family:courier new,courier,monospace">SonarQube</span>, se genera otro tablero de control que contiene las métricas de calidad del producto.
+
+|![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/IC2.PNG) |
+| :---:|
+|Figura 3|
+  
+
