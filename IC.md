@@ -132,7 +132,7 @@ Esto significa que de manera muy temprana nos podremos dar cuenta si las partes 
 
 La figura 3 muestra el proceso que se dispara después de que un desarrollador realiza un _push_ al repositorio central: En este caso <span style="font-family:courier new,courier,monospace">Jenkins</span> ejecuta el _pipeline_ (los pasos del proceso, descargar, compilar, probar,... ), se contruye un tablero de control para que se pueda ver el resultado del proceso. Si se realiza el paso de _análisis estático_ en <span style="font-family:courier new,courier,monospace">SonarQube</span>, se genera otro tablero de control que contiene las métricas de calidad del producto.
 
-|![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/IC2.PNG) |
+|![Figura 3](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/IC3.PNG) |
 | :---:|
 |Figura 3|
   
