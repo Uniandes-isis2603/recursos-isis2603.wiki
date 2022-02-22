@@ -75,7 +75,7 @@ Para que este proceso sea posible, el grupo de desarrollo tiene que definir un a
 
 Además de la organización de los artefactos de software que ya mencionamos antes, es necesario utilizar una herramienta para administrar la evolución de todos estos archivos. Los artefactos evolucionan por varias razones: para corregir, mejorar, adaptar; también pueden evolucionar como variantes que existen de manera simultánea, por ejemplo para un cliente que necesita una alternativa específica de diseño.  Hay muchas herramientas que facilitan la administración de la evolución de estos artefactos facilitando mantener la integridad de los mismos. Estas herramientas controlan las versiones de los artefactos manteniendolas de manera organizada en un esquema de nombramiento. También controlan la modificación simultánea de los artefactos por desarrolladores distintos, impidiendo que alguien sobreescriba el trabajo de otro y facilitando la fusión de los cambios. Los comandos básicos de estas herramientas (como GIT y su capa web Github o bitbucket) se muestran en la siguiente figura: 
 
-|![Figura 1](https://i.imgur.com/i1wMf96.png) |
+|![Figura 1](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/IC1.PNG) |
 | :---:|
 |Figura 1|
 
