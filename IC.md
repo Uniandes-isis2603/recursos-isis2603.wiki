@@ -1,5 +1,11 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1basico"></a>Lo básico de  la Integración Continua
 
+* [Los artefactos de software](#12artefactos)
+* [Los problemas de integración](#13problemas)
+* [Las prácticas de la integración continua](#2practicas)
+   * [Utilizar un depósito para el código central para los artefactos del proyecto](#21repo)
+   * [El manejo de las dependencias](#22dependencias)
+   * [Automatizar la construcción del ejecutable](#23build)
 
 ## ![](https://i.imgur.com/SGWYM1c.png)  <a id="12artefactos"></a>Los artefactos de software
 
