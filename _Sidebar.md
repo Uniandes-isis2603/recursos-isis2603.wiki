@@ -37,6 +37,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
+* [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html#4)
 
 # Pruebas Postman
 
