@@ -21,11 +21,11 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
 
-#### Tutoriales
+#### Tutoriales persistencia
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
 
-## Lógica
+## Lógica 
 * [Capa de lógica](Logica)
 * [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 
