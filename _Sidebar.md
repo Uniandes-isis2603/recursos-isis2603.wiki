@@ -23,7 +23,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Persistencia
 * [JPA](JPA)
-#### Ejemplos adicionales sobre entidades y relaciones
+##### Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
@@ -35,7 +35,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 ## Lógica
 * [Capa de lógica](Logica)
 * [Tutorial básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
-
+* [Tutorial completo Lógica y pruebas de lógica](https://codelabs-preview.appspot.com/?file_id=1ZotMBgRiq3weUYMJfXaC8rXg2vpZQWTGT4pHQtXCAEc#22)
 ## API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
