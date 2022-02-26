@@ -58,9 +58,9 @@ Para representar estos recursos existen varios formatos estándar como por ejemp
 
 ### ![](https://i.imgur.com/2yYAM78.png) Ejemplos
 
-Si quisiéramos representar un recurso empleado, en alguna aplicación por ejemplo de una nómina de una compañía, utilizando JSON podemos definir:
+Si quisiéramos representar un recurso empleado, en alguna aplicación de una compañía, utilizando JSON podemos definir:
 
-Un recurso **_empleado_**:
+Un recurso **_empleados_**:
 
 ``` javascript  
 {"empleados":[
@@ -69,13 +69,14 @@ Un recurso **_empleado_**:
 	{"nombre":"Pedro", "apellido":"Ruiz"}
 ]}
 ```
+El recurso contiene un conjunto de empleados, donde cada empleado tiene un _nombre _y un _apellido _
 
 Este mismo ejemplo en formato XML:
 
 ``` xml
 <empleados>
 	<empleado>
-		<nombre>Juan</nombre> <apellido>Perez</apellido>		
+		<nombre>Juan</nombre> <apellido>Pérez</apellido>		
 	</empleado>
 	<empleado>
 		<nombre>Ana</nombre> <apellido>Gutierrez</apellido>
@@ -100,9 +101,9 @@ El protocolo HTTP es una forma de implementar la arquitectura REST; este protoco
 
 El navegador localiza el recurso en la dirección <span style="font-family:courier new,courier,monospace">www.mislibros.com</span> y su <span style="font-family:courier new,courier,monospace">petición</span> es un GET. El componente que se está ejecutando en la dirección <span style="font-family:courier new,courier,monospace">www.mislibros.com</span> entiende la petición GET y devuelve el recurso llamado <span style="font-family:courier new,courier,monospace">elmasvendido.pdf</span> (en representación pdf) o, si no lo encuentra, un error <span style="font-family:courier new,courier,monospace">HTTP 404 not found.</span>Cuando el navegador  recibe la respuesta, ya sea el recurso o el error, se lo muestra al cliente quien lo solicitó.
 
-La sigla REST significa:  *REST: Representational State Transfer*. Expliquemos con un ejemplo: cuando una aplicación, <span style="font-family:courier new,courier,monospace">app1</span>, hace una petición REST a otra aplicación, <span style="font-family:courier new,courier,monospace">app2</span>, con esa petición viaja toda la información que se requiere para que <span style="font-family:courier new,courier,monospace">app2</span> la responda. Decimos que viaja o que se transfiere el estado. Si por ejemplo, <span style="font-family:courier new,courier,monospace">app2</span> necesita las credenciales de autenticación de quien está haciendo la petición, estas deben viajar con la petición. La aplicación <span style="font-family:courier new,courier,monospace">app2</span> no guarda el estado de quien está interactuando con ella, en nuestro ejemplo, no guarda las credenciales de <span style="font-family:courier new,courier,monospace">app1</span>. Si la misma app1 hace otra petición, debe  enviar  de nuevo dichas credenciales.  Esta característica permite que las aplicaciones escalen fácilmente porque las aplicaciones no necesitan mantener conexiones por largo tiempo y se pueden reutilizar.
+La sigla REST significa:  *REST: Representational State Transfer*. Expliquemos con un ejemplo: cuando una aplicación, <span style="font-family:courier new,courier,monospace">app1</span>, hace una petición REST a otra aplicación, <span style="font-family:courier new,courier,monospace">app2</span>, con esa petición viaja toda la información que se requiere para que <span style="font-family:courier new,courier,monospace">app2</span> la responda. Decimos que viaja o que se transfiere el estado. Si por ejemplo, <span style="font-family:courier new,courier,monospace">app2</span> necesita las credenciales de autenticación de quien está haciendo la petición, estas deben viajar con la petición. La aplicación <span style="font-family:courier new,courier,monospace">app2</span> no guarda el estado de quien está interactuando con ella, en nuestro ejemplo, no guarda las credenciales de <span style="font-family:courier new,courier,monospace">app1</span>. Si la misma _app1 _ hace otra petición, debe  enviar  de nuevo dichas credenciales.  Esta característica permite que las aplicaciones escalen fácilmente porque las aplicaciones no necesitan mantener conexiones por largo tiempo y se pueden reutilizar.
 
-Aunque [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) acuñó el término REST en su tesis doctoral en el año 2000 es hasta ahora que esta arquitectura se ha popularizado. Una de las razones, a parte de su simplicidad, está en el significado de la sigla "Representational State Transfer". Decimos que una aplicación es <span style="font-family:courier new,courier,monospace">Restful</span> sí ofrece un API siguiendo las convenciones de la arquitectura REST: utiliza HTTP de acuerdo con la semántica definida de los verbos, tiene una definición clara de sus recursos , tanto de su identificación como de sus representaciones, y no mantiene un estado con los clientes.
+Aunque [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding) acuñó el término REST en su tesis doctoral en el año 2000 es solo desde hace unos pocos años que esta arquitectura se ha popularizado. Una de las razones, a parte de su simplicidad, está en el significado de la sigla "Representational State Transfer". Decimos que una aplicación es <span style="font-family:courier new,courier,monospace">Restful</span> si ofrece un API siguiendo las convenciones de la arquitectura REST: utiliza HTTP de acuerdo con la semántica definida de los verbos, tiene una definición clara de sus recursos , tanto de su identificación como de sus representaciones, y no mantiene un estado con los clientes.
 
 
 ## ![](https://i.imgur.com/TeVYj8m.png) <a id="14Refrencias">Referencias y material complementario
