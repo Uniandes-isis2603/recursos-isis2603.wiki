@@ -1,16 +1,16 @@
 Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
-# Ingeniería de Requisitos
-* [Ingeniería de Requisitos](Requisitos)
-* [Casos de Uso](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) 
-* [Historias de usuario](Historias-de-Usuario)
-
-
 ## Ambiente de desarrollo
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
 * [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
 * [Generar la clave ssh para asociarla a GitHub](https://youtu.be/X8TIOxQSYMI)
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
+
+# Ingeniería de Requisitos
+* [Ingeniería de Requisitos](Requisitos)
+* [Casos de Uso](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) 
+* [Historias de usuario](Historias-de-Usuario)
+
 
 ## UML
 * [Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)
@@ -20,29 +20,33 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Caso de estudio: la biblioteca](https://www.youtube.com/watch?v=FL2lKdSWub8&feature=youtu.be)
 * [Caso de estudio: la empresa](https://youtu.be/ItvruyhOEZs)
 
+
 ## Persistencia
 * [JPA](JPA)
 #### Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
 * [Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)
-#### Tutoriales
+#### Tutoriales persistencia
+
 * [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
 * [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
+
 ## Lógica
 * [Capa de lógica](Logica)
-* [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+* [Tutorial básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+
 ## API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
-* [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html#4)
+* [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html)
 
 # Pruebas Postman
 
 * [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
-
+--------------------------
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Typescript](Typescript)
