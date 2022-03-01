@@ -100,9 +100,8 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Conexión API y lógica](https://www.youtube.com/watch?v=Q2Iv4fyvi5Q&feature=emb_logo) 
 
 #### Pruebas en Postman
-* [Postman - parte 1](https://www.youtube.com/watch?v=ZHrWk92_WSc&feature=youtu.be)
-* [Postman - parte 2](https://www.youtube.com/watch?v=X-3ft3ARk-Q&feature=youtu.be)
-* [Postman - parte 3](https://www.youtube.com/watch?v=g-XmOocx9VA&feature=youtu.be)
+* [Videos Tutoriales Postman ](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
+
 
 -->
 
