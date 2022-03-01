@@ -44,7 +44,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html)
 
 #### Pruebas Postman
-* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
+* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
 --------------------------
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
