@@ -9,10 +9,7 @@
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Conceptos"></a> Conceptos básicos REST
 
- 1.  [Identificación de los Recursos](#11Identificacion-de-los-recursos)
- 2.  [Representación de los Recursos](#12Representacion-de-los-recursos)
- 3.  [Operaciones sobre los recursos](#13Operaciones-sobre-los-recursos)
- 4.  [Referencias y material complementario](#14Refrencias)
+
 
 
 
