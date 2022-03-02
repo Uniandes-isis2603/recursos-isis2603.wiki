@@ -4,7 +4,7 @@
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
 * [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
 * [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html)
-* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/colecciones)
+* [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
 
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Conceptos"></a> Conceptos básicos REST
