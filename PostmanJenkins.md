@@ -5,26 +5,33 @@
 3. Modificar el archivo pom.xml asì:
 
 ```
-<plugin>
-    <groupId>org.codehaus.mojo</groupId>
-    <artifactId>exec-maven-plugin</artifactId>
-    <version>1.6.0</version>
-    <executions>
-        <execution>
-            <id>integration-tests-composed-collection</id>
-            <phase>integration-test</phase>
-            <goals>
-                <goal>exec</goal>
-            </goals>
-            <configuration>
-                <executable>
-                    newman
-                </executable>
-                <commandlineArgs>
-                    run it/composed.collection.json -e collections/EntornoIT.postman_environment.json
-                </commandlineArgs>
-            </configuration>
-        </execution>
-    </executions>
-</plugin>
+...
+
+<build>
+> <plugins>
+> ...
+> <plugin>
+>     <groupId>org.codehaus.mojo</groupId>
+>     <artifactId>exec-maven-plugin</artifactId>
+>     <version>1.6.0</version>
+>     <executions>
+>         <execution>
+>             <id>integration-tests-composed-collection</id>
+>             <phase>integration-test</phase>
+>             <goals>
+>                 <goal>exec</goal>
+>             </goals>
+>             <configuration>
+>                 <executable>
+>                     newman
+>                 </executable>
+>                 <commandlineArgs>
+>                     run it/composed.collection.json -e collections/EntornoIT.postman_environment.json
+>                 </commandlineArgs>
+>             </configuration>
+>         </execution>
+>     </executions>
+> </plugin>
+</plugins>
+</build>
 ```
