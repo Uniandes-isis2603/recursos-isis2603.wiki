@@ -1,7 +1,7 @@
 # Ejecutar colecciones en Jenkins
 
 1. Instalar el paquete postman-combine-collections con el comando: `npm i -g postman-combine-collections`
-2. En el directorio del proyecto ejecutar el comando: `postman-combine-collections --name Composed -f 'collections/*.postman_collection.json'  -o it/composed.collection.json`
+2. En el directorio del proyecto ejecutar el comando: `postman-combine-collections --name Composed -f collections/*.postman_collection.json -o it/composed.collection.json`
 3. Modificar el archivo pom.xml asì:
 
 ```
