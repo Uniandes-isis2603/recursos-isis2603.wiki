@@ -45,6 +45,8 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 #### Pruebas Postman
 * [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
+* [Pruebas Postman en Jenkins](PostmanJenkins)
+
 --------------------------
 # Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
@@ -54,7 +56,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 ### Ejemplo completo paso a paso book
 * [Código](https://github.com/Uniandes-isis2603/frontstepbystep)
 * [Explicaciones paso a paso](https://github.com/Uniandes-isis2603/frontstepbystep/wiki)
-* [Pruebas Postman en Jenkins](PostmanJenkins)
+
 
 
 # Riesgos
