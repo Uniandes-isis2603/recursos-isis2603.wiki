@@ -8,12 +8,12 @@ Cada nuevo proyecto debe ser una oportunidad para mejorar aprendiendo de las exp
 Las retrospectivas de fin de ciclo son una oportunidad para evaluar y analizar, el proceso que el equipo siguió durante el ciclo:
 
 
-3.  El proceso seguido para hacerlo
+1.  El proceso seguido para hacerlo
 
 Independientemente de la herramienta que se utilice para hacer la retrospectiva, es muy importante que antes de comenzar, cada uno tenga claro:
 
-1.  El producto producido: qué se logró y qué no se logró con respecto al producto. Esto incluye, lo que se implementó y la calidad de lo que se implementó. 
-2.  El esfuerzo invertido para hacerlo: se cumplieron los hitos? el tiempo que se estimó fue adecuado? las actividade se cumplieron a tiempo o no?
+2.  El producto producido: qué se logró y qué no se logró con respecto al producto. Esto incluye, lo que se implementó y la calidad de lo que se implementó. 
+3.  El esfuerzo invertido para hacerlo: se cumplieron los hitos? el tiempo que se estimó fue adecuado? las actividade se cumplieron a tiempo o no?
 
 
 Estos elementos son todos resultado del trabajo de cada uno de los integrantes del equipo. Haberlo logrado o no es una consecuencia directa de la forma como el equipo trabajó, es decir, el proceso. 
