@@ -1,7 +1,7 @@
 
 ﻿ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2019
 ﻿
-# ![](https://i.imgur.com/TxMjTBf.png) <a id="1equipos"></a>Construcción de equipos de trabajo
+# ![](https://i.imgur.com/TxMjTBf.png) <a id="1equipos"></a>Construcción de equipos de trabajo: Reflexión fin de ciclo
 ---
 
 Cada nuevo proyecto debe ser una oportunidad para mejorar aprendiendo de las experiencias anteriores. Más aún, cada nuevo ciclo debe permitir un *Mejoramiento Continuo* del proceso que consiste en analizar las oportunidades de mejora y definir cómo cambiar las prácticas de los integrantes del equipo de desarrollo.  
