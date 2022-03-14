@@ -2,7 +2,11 @@
 
 
 
-1. En su máquina virtual (una sola vez) instalar el paquete postman-combine-collections con el comando: `npm i -g postman-combine-collections`
+1. En su máquina virtual (una sola vez) instalar el paquete postman-combine-collections con el comando:
+
+***
+
+ `npm i -g postman-combine-collections`
 2. Cada vez que cambie algo en alguna colección, debe ir al directorio raíz del proyecto y ejecutar el comando: 
 `postman-combine-collections --name Composed -f collections/*.postman_collection.json -o it/composed.collection.json`
 
