@@ -500,11 +500,11 @@ De esta manera cuando el `index.ts` imprime la información del estudiante, sus 
 
 Ver en [StackBlitz](https://stackblitz.com/edit/clases-e-interfaces)
 
-#  ![](https://i.imgur.com/TxMjTBf.png) <a id="3Taller"></a>Tutorial/Taller No. 1 TypeScript
+#  ![](https://i.imgur.com/TxMjTBf.png) <a id="3Taller"></a>Tutorial TypeScript
 
 ### Objetivos
 
-Al finalizar este taller el estudiante estará en capacidad de:
+Al finalizar este tutorial el estudiante estará en capacidad de:
 
 * Construir un sitio web responsive usando Html y CSS.
 * Utilizar el framework Bootstrap para la maquetación de sitios web.
@@ -521,9 +521,9 @@ Construcción de la hoja de vida del estudiante, es decir, ` su` hoja de vida. E
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="31Paso1"></a>Paso 1 
 
->  Vamos a utilizar VSCode para desarrollar este Tutorial/Taller. 
+>  Vamos a utilizar VSCode para desarrollar este Tutorial. 
 
-**Paso 1.1.** Cree en su máquina un folder llamado `tallerTypescript`. 
+**Paso 1.1.** Cree en su máquina un folder llamado `tutorialTypescript`. 
 
 **Paso 1.2.** Abra ese folder en VSCode 
 
@@ -558,7 +558,7 @@ Para este paso vamos a utilizar sólo HTML. Por lo tanto, todos los elementos ag
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taller 1</title>
+    <title>Tutorial 1</title>
 </head>
 <body>
     <h1>Ana María Suarez</h1>
@@ -648,7 +648,7 @@ En este paso vamos a utilizar Bootstrap en la página creada en Paso 1.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taller 1</title>
+    <title>Tutorial 1</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
 </head>
 ```
@@ -1008,7 +1008,7 @@ La figura muestra una solución para el paso 3 del taller.
 |Figura 5: Paso 3|
 
 
-#  ![](https://i.imgur.com/TxMjTBf.png) <a id="3Taller2"></a>Taller 2 TypeScript
+#  ![](https://i.imgur.com/TxMjTBf.png) <a id="3Taller2"></a>Ejercicio TypeScript
 
 
 * Completar la información personal del estudiante a partir de un objeto de TypeScript creado a partir de una clase `Student`.
