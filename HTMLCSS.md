@@ -24,7 +24,7 @@ Con `CSS` (siglas en inglés de Cascading Style Sheets) definimos el estilo, por
 
 ## ![](https://i.imgur.com/SGWYM1c.png)  <a id="11estructura"></a>Estructura Básica
 
-El marcado es lo que va dentro de los símbolos menor, mayor `< >`. Estas marcas tienen una semántica predefinida y debe ser entendida por todos los navegadores de la misma forma. Por ejemplo, tenemos la marca `h1` que se compone de la que abre (`\<h1\>`) y de la que cierra (`\</h1\>`). La semántica de h1 (_header 1_) es que se mostrará un título de primer nivel. 
+El marcado es lo que va dentro de los símbolos menor, mayor `< >`. Estas marcas tienen una semántica predefinida y debe ser entendida por todos los navegadores de la misma forma. Por ejemplo, tenemos la marca `h1` que se compone de la que abre (`<h1>`) y de la que cierra (`</h1>`). La semántica de h1 (_header 1_) es que se mostrará un título de primer nivel. 
 
 Cuando no se define un estilo particular el navegador utilizará los parámetros por defecto, que puede ser una fuente de tipo Arial, con un tamaño de 14 y en negrita.  
 
@@ -60,9 +60,9 @@ La anterior estructura tiene la etiqueta raíz **html** y está dividida en dos 
 * head: contenedor con todas las etiquetas de configuración de estilos (css), archivos javascript y metadata como el título de la página y la codificación de caracteres utilizada.
 * body: contenedor de todas las etiquetas visuales de la página: títulos, hipervínculos, imágenes, tablas, formularios, etc. 
 
-Por cada uno de los elementos del archivo existe una marca html para definirlo, como, por ejemplo: `\<title\>`, `\<header\>`, `\<article\>`, `\<section\>`, `\<p\>`,` \<div\>`, `\<span\>`, `\<img\>`, `\<table\>` y otros más. Cada marca abre y debe cerrar. Para indicar cierre se escribe la marca antecedida de /. 
+Por cada uno de los elementos del archivo existe una marca html para definirlo, como, por ejemplo: `<title>`, `<header>`, `<article>`, `<section>`, `\<p>`,` <div>`, `<span>`, `<img>`, `<table>` y otros más. Cada marca abre y debe cerrar. Para indicar cierre se escribe la marca antecedida de `/`. 
 
-En el listado anterior, las dos últimas líneas son la marca de cierre para `\</body\>` y luego, una marca de cierre para `\</html\>`. 
+En el listado anterior, las dos últimas líneas son la marca de cierre para `</body>` y luego, una marca de cierre para `</html>`. 
 El documento estará bien construido si su estructura es arborescente. La representación en árbol del listado anterior es:
 
 |![Figura 1](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/htmldom.JPG)|
@@ -73,7 +73,7 @@ El documento estará bien construido si su estructura es arborescente. La repres
 
 Una marca puede tener o no un valor y puede tener o no un conjunto de atributos. En el ejemplo, el valor del elemento `h1` es "Encabezado nivel 1". El elemento `meta` no tiene valor, pero si tiene un atributo llamado `charset` cuyo valor es "UTF-8". El valor de los atributos debe ir siempre entre comillas.  
 
-Los atributos válidos para una marca particular están especificados como parte del lenguaje y como tal deben ser interpretados por el browser para visualizarlos. Por ejemplo, la marca para definir enlaces es `\<a\>\</a\>`. El valor del elemento es el texto que queremos que aparezca en la página. El enlace propiamente dicho lo debemos definir como el valor de un atributo llamado `href`, así:
+Los atributos válidos para una marca particular están especificados como parte del lenguaje y como tal deben ser interpretados por el browser para visualizarlos. Por ejemplo, la marca para definir enlaces es `<a></a>`. El valor del elemento es el texto que queremos que aparezca en la página. El enlace propiamente dicho lo debemos definir como el valor de un atributo llamado `href`, así:
 
 ```<a href="https://www.w3schools.com">Esto es un enlace a https://www.w3schools.com </a>```
 
