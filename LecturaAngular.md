@@ -4,9 +4,9 @@
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="11conceptos"> </a> Conceptos Básicos de la Arquitectura de una aplicación Angular
 
-Angular es una plataforma para desarrollar SPAs (single-page applications). Angular está escrito en Typescript. 
+Angular es una plataforma para desarrollar SPA (_single-page applications_). Angular está escrito en Typescript. 
 
-El concepto fundamental de Angular (Building-Block) es el de **componente**. Un componente controla una zona de la pantalla llamada vista (view), esto es, muestra información y/o elementos de interacción para el usuario como botones, menús, etc. Las siguientes imágenes muestran algunos componentes básicos: una forma, una lista, unos botones, un menú.
+El concepto fundamental de Angular (Building-Block) es el de **componente**. Un componente controla una zona de la pantalla llamada vista (_view_), esto es, muestra información y/o elementos de interacción para el usuario como botones, menús, etc. Las siguientes imágenes muestran algunos componentes básicos: una forma, una lista, unos botones, un menú.
 
 | ![Imgur](https://i.imgur.com/6mxhafg.png)|
 |--|
@@ -33,13 +33,13 @@ Los componentes utilizan servicios que proporcionan una funcionalidad específic
 
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="12librerias"> </a> Librerías de Angular
-Cuando construimos una aplicación web utilizando Angular, debemos importar una serie de librerías predefinidas. Estas librerías comienzan por `@angular` y las básicas son: `'@angular/core', '@angular/platform-browser', '@angular/forms', '@angular/common/http'`.
+Cuando construimos una aplicación web utilizando Angular debemos importar una serie de librerías predefinidas. Estas librerías comienzan por `@angular` y las básicas son: `'@angular/core'`, `'@angular/platform-browser'` y `'@angular/common/http'`.
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="13estructura"> </a> Estructura de archivos de una aplicación Angular
 
 En una aplicación Angular podemos encontrar archivo de Typescript `.ts`, archivos Html `.html`, archivos de estilos `.css` y archivos de configuración para distintos propósitos que típicamente son `.json`. 
 
-Cuando se crea una aplicación Angular, en la carpeta `src` tendremos algunos de los siguientes archivos:
+Cuando se crea una aplicación Angular se crean varias carpetas. En la carpeta `src` tendremos algunos de los siguientes archivos:
 ```
 - src
   + app       // aquí van los módulos, componentes, servicios, pruebas
@@ -47,7 +47,7 @@ Cuando se crea una aplicación Angular, en la carpeta `src` tendremos algunos de
   main.ts     // declaración del módulo principal
   style.css   // estilos
 ```
-En la carpeta `app` tenemos los módulos. El principal y su componente van en la raíz y la recomendación es tener una carpeta aparte por cada módulo adicional y dentro de esta una carpeta por cada componente: 
+En la carpeta `app` tenemos los módulos. El principal y su componente van en la raíz y la recomendación es tener una carpeta aparte por cada módulo adicional y dentro de esta, una carpeta por cada componente: 
  
 ```
 - src
@@ -83,18 +83,16 @@ export class AppModule { }
 La clase `AppModule` está anotada con `@NgModule` y tiene por propiedades:
 
 ```typescript 
-imports:      [ BrowserModule, FormsModule ],          // Lista de módulos que importa. En este caso son módulos de framework Angular.`
+imports: [ BrowserModule, FormsModule ] // Lista de módulos que importa. En este caso son módulos de framework Angular.`
 ```
 
 ```typescript 
-declarations: [ AppComponent, ShoppingCartComponent ], // Lista de los componentes que define. En este ejemplo, el componente principal y otro llamado ShoppingCartComponent `
+declarations: [ AppComponent, ShoppingCartComponent ] // Lista de los componentes que define. En este ejemplo, el componente principal y otro llamado ShoppingCartComponent `
 ```
 
 ```typescript 
-bootstrap:    [ AppComponent ]                         // El componente principal.
+bootstrap: [ AppComponent ] // El componente principal.
 ```
-
-
 Todos los nombres de módulos y componentes anteriores son nombres lógicos. La asociación con los archivos físicos donde se encuentran se hace al comienzo del archivo:
 
 ```
@@ -108,17 +106,15 @@ import { ShoppingCartComponent } from './shopping-cart/shopping-cart.component';
 
 ### Decorador de un Componente
 
-El decorador o anotación de un componente es `@Component` y  en el siguiente ejemplo decora la clase `AppComponent`. Este decorador tiene por propiedades:
+El decorador o anotación de un componente es `@Component` y  en el siguiente ejemplo decora la clase `AppComponent`. Este decorador tiene las siguientes propiedades:
 
 ```
 @Component({
-  selector: 'my-app',                       // define la marca o tag que podrá utilizarse en una página para incrustar (invocar) el componente 
-  templateUrl: './app.component.html'       // define el nombre del archivo donde está el template o html del componente
+  selector: 'my-app', // define la marca o tag que podrá utilizarse en una página para incrustar (invocar) el componente 
+  templateUrl: './app.component.html' // define el nombre del archivo donde está el template o html del componente
 })
 export class AppComponent { }
 ```
-
-
 #  ![](https://i.imgur.com/TxMjTBf.png) <a id="2crear"></a> Crear una aplicación Angular
 
 En el siguiente vídeo creamos una aplicación Angular en VSCode y explicamos su estructura. Esta aplicación por defecto tiene un módulo, el principal llamado `AppModule`.
@@ -134,8 +130,7 @@ El componente `AppComponent` tiene definido un selector llamado `app-root`. Este
 
 #  ![](https://i.imgur.com/TxMjTBf.png) <a id="3ejemplolista"></a> Ejemplo crear un componente para  mostrar una Lista de Editoriales
 
-En este ejemplo vamos a crear una aplicación  Angular con un componente para  mostrar una Lista de Editoriales. Para esto vamos a definir, además del módulo principal, un  módulo funcional llamado `EditorialModule` que tendrá un componente que se ocupa de listar las editoriales.  
-Al ejecutar el ejemplo vamos a obtener el siguiente despliegue:
+En este ejemplo vamos a crear una aplicación  Angular con un componente para  mostrar una Lista de Editoriales. Para esto vamos a definir, además del módulo principal, un  módulo funcional llamado `EditorialModule` que tendrá un componente que se ocupa de listar las editoriales. Al ejecutar el ejemplo vamos a obtener el siguiente despliegue:
 
 |![Imgur](https://i.imgur.com/YNv1LGq.png)|
 |---|
@@ -144,7 +139,8 @@ Al ejecutar el ejemplo vamos a obtener el siguiente despliegue:
 El ejemplo muestra:
 
 
-* La definición del nuevo módulo y cómo se define y exporta el componente, la vista del componente.
+* La definición del nuevo módulo y cómo se define y exporta el componente
+* La vista del componente.
 * La definición de un servicio y el uso de `http` para obtener la lista de editoriales.
 * El concepto de `Observable` y `subscribe` 
 
