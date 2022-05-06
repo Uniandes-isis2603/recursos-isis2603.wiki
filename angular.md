@@ -7,6 +7,7 @@
 * [Introducción Angular](https://uniandes.sharepoint.com/:v:/s/isis_csw/Ec5m9NkkEYNLq6c-8L6yOj8B3p4FASiDr0JMn7Sm_jaTkA)
 * [Arquitectura básica de Angular](https://uniandes.sharepoint.com/:v:/s/isis_csw/EYzIqAWjQs1CuLeORTOJipMB6zBuWwGXxYH7lAWIO9FJxA)
 * [Interacción entre componentes](https://uniandes.sharepoint.com/:v:/s/isis_csw/EbubhnmR_4FOn7DpmsGtZ1EBB_bm6vMhNkRd6SjXQW0Rfw)
+* [Pruebas en Angular](https://uniandes.sharepoint.com/:v:/s/isis_csw/Eb3DfgKOI0xGqDB4n1UuWAABFxowGXzV0wfyQs7OsU34Lw)
 
 ## Tutoriales
 * [Crear una aplicación vacía en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT1_1_CrearAplicacionAngular/index.html#0)
