@@ -1,6 +1,7 @@
 # Índice Angular
 
 * [Lectura Angular](LecturaAngular)
+* [Pruebas en Angular](PruebasAngular)
 
 ## Videos
 
