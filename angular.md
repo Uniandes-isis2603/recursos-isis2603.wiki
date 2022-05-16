@@ -14,7 +14,7 @@
 * [Crear una aplicación vacía en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT1_1_CrearAplicacionAngular/index.html#0)
 * [Crear una aplicación básica en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT1_9_CrearAplicacionBasica/index.html#0) 
 * [Listar books](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_AngularListarBooks/index.html#0)
-* [Pruebas de integración en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT10_1_PruebasIntegracionAngular/index.html#0)
+* [Pruebas en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT10_1_PruebasIntegracionAngular/index.html#0)
 * [Maestro/Detalle en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT13_AngularMaestroDetalleBooks/index.html#0)
 * [Rutas en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT14_A_AngularRouting/index.html#0) 
 * [I18N en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4104_202212_VT17_I18NAngular/index.html#0) 
