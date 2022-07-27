@@ -53,7 +53,7 @@ Para que Spring procese una clase como recurso, esta debe estar anotada. Las ano
 |Anotación| Método | Descripción |
 | :--- | :--- |:---|
 |**@GetMapping**|List\<CityDTO\> findAll()|Retorna la lista de ciudades.|
-|**@PutMapping**|CityDTO create(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
+|**@PostMapping**|CityDTO create(CityDTO city)|Crea una ciudad con la información enviada como parámetro.|
 |**@GetMapping**|CityDTO findOne( Long id)|Retorna la ciudad identificada con id.|
 |**@PutMapping**|CityDTO update(Long id, CityDTO city)|Actualiza la información de la ciudad identificada con id con la información pasada por parámetro en `city.`|
 |**@DeleteMapping**|void delete(Long id)|Borra la ciudad identificada con id.|
