@@ -120,7 +120,7 @@ Analizar los requisitos significa:
 
 `Técnicas:` abstraer, modelar, identificar funcionalidad, identificar restricciones, características, prototipar, simular, discutir, …
 
-En la [siguiente sección] (#1casos) discutiremos los _Casos de Uso_ como técnica para analizar y documentar los requisitos.
+En la [siguiente sección](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Casos-de-Uso) discutiremos los _Casos de Uso_ como técnica para analizar y documentar los requisitos.
 
 Los casos de uso se utilizan para especificar los escenarios en los que un actor interactúa con la aplicación. Básicamente permite documentar, con mucho más detalle, requisitos funcionales de la aplicación considerando los diferentes escenarios y reglas de negocio que deben implementarse.
 
