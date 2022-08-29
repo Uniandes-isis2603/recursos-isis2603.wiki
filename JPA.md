@@ -171,7 +171,7 @@ Note que lo m√°s importante es definir las propiedades del extremo de la relaci√
 
 En el caso del extremo `company`, la cardinalidad es `ManyToOne`.
 
-|![Figura 6](https://uniandes-isis2603.github.io/recursos-isis2603/imagesWiki/Entities.png)|
+|![Figura 6](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/ModeloEntitadesCorregido.png)|
 |  :--:  |
 |Figura 6|
 
