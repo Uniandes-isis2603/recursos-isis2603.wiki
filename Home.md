@@ -1,10 +1,9 @@
 Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
 ## Ambiente de desarrollo
-* [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
-* [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
-* [Generar la clave ssh para asociarla a GitHub](https://youtu.be/X8TIOxQSYMI)
-* [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
+* [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_AmbienteDesarrolloMV/index.html)
+* [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_MaquinaPropia/index.html#8)
+* [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html)
 
 ## UML
 * [Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)
