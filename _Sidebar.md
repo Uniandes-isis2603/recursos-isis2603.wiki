@@ -4,6 +4,10 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ambiente-back-202120/index.html)
 * [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/entorno-trabajo-maquina-propia-202120/index.html)
 * [Generar la clave ssh para asociarla a GitHub](https://youtu.be/X8TIOxQSYMI)
+* [Configurar VSC para el back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html#2)
+* [Ver la base de datos](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html#4)
+* [Crear la llave SSH](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html#6)
+* [Probar el back con Postman](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html#5)
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ejecucion-back-spring/index.html)
 
 # Ingeniería de Requisitos
