@@ -58,38 +58,13 @@ Veamos el ejemplo en java de la entidad <span style="font-family:courier new,cou
 @Entity
 public class EmployeeEntity
 {
-
     @Id
     private Long id;
 
     private Double salary;
 
     private String name;
-
-    public void setId(Long id){
-        this.id = id;
-    }
-
-    public Long getId() {
-        return this.id;
-    }
-
-    public void setSalary(Double salary) {
-        this.salary = salary;
-    }
-
-    public Double getSalary() {
-        return this.salary;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public String getName() {
-        return this.name;
-    }
-
+...
 }
 ```
 
@@ -195,31 +170,7 @@ public class CompanyEntity{
         fetch = FetchType.LAZY
     )
     List<DepartmentEntity> departments = new ArrayList<>();
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public String getName() {
-        return this.name;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
-    }
-
-    public Long getId() {
-        return this.id;
-    }
-
-    public void setDepartments(Collection<DepartmentEntity> departments) {
-        this.departments = departments;
-    }
-
-    public Collection<DepartmentEntity> getDepartments() {
-        return this.departments;
-    }
-
+...
 }
 ```
 
@@ -246,34 +197,7 @@ public class DepartmentEntity {
     public void setId(Long id) {
         this.id = id;
     }
-
-    public Long getId() {
-        return this.id;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }  
-
-    public String getName() {
-        return this.name;
-    }
-
-    public void setCompany(Company company) {
-        this.company = company;
-    }
-
-    public Company getCompany() {
-        return this.company;
-    }
-
-    public void setEmployees(Collection<EmployeeEntity> employees) { 
-        this.employees = employees;
-    }
-
-    public Collection<EmployeeEntity> getEmployees() {
-        return this.employees;
-    }
+...
 }
 
 ```
@@ -292,11 +216,7 @@ public class EmployeeEntity {
 
     @ManyToOne
     DepartmentEntity department;
-    
-    /*....
-      *agregar getters y setters
-    */
-    
+    ...   
 }
 
 ```
