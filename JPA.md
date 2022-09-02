@@ -170,7 +170,7 @@ public class CompanyEntity{
         fetch = FetchType.LAZY
     )
     List<DepartmentEntity> departments = new ArrayList<>();
-...
+    ...
 }
 ```
 
@@ -193,11 +193,7 @@ public class DepartmentEntity {
         fetch = FetchType.LAZY
     )
     List<EmployeeEntity> employees = new ArrayList<>();
-
-    public void setId(Long id) {
-        this.id = id;
-    }
-...
+    ...
 }
 
 ```
