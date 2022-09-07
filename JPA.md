@@ -6,9 +6,7 @@
 * [Acceso a la base de datos utilizando JPA.](2acceso)
   * [Contexto de Persistencia y ciclo de vida de las entidades](23contexto)
 * [Referencias y material complementario ](24referencias) 
-* [Relaciones entre las clases](3relaciones)
-  * [Relaciones OneToMany y ManyToMany](21tomany)
-  * [Relaciones OneToOne y ManyToOne](22toone)
+
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Intro"></a>Introducción
 Los desarrolladores de aplicaciones en lenguajes de programación orientados por objetos (OO), como Java, cuyos datos son persistidos en bases de datos relacionales, enfrentan un problema conocido como _impedance mismatch_. Este problema se crea por la no concordancia entre la forma de modelar los datos en OO y en relacional. El desarrollador debe hacer un esfuerzo para "traducir" de un lado para otro. La Figura 1 ilustra el problema. El elemento llamado "Mapping" tiene la responsabilidad de realizar la correspondencia entre los modelos.
