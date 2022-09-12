@@ -25,7 +25,7 @@ El  diagrama de clases de la Figura 2 presenta un modelo conceptual parcial de u
 | :---: |
 |Figura 2: Modelo Conceptual|
 
-Del modelo conceptual anteriro podemos identificar cuatro recursos correspondientes a las clases: *Book*, *Author*, *Editorial* y *Review*.
+Del modelo conceptual anterior podemos identificar cuatro recursos correspondientes a las clases: *Book*, *Author*, *Editorial* y *Review*.
 
 Para identificar el conjunto de recursos de un mismo tipo, utilizamos el nombre de la clase en minúscula y en plural. Por ejemplo, para la clase *Book* vamos a utilizar para el recurso el nombre en plural `books`. El servicio que retorna todos los libros de la tienda será:
 
