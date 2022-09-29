@@ -18,7 +18,7 @@ Independientemente de la herramienta que se utilice para hacer la retrospectiva,
 
 Estos elementos son todos resultado del trabajo de cada uno de los integrantes del equipo. Haberlo logrado o no es una consecuencia directa de la forma como el equipo trabajó, es decir, el proceso. 
 
-La retrospectiva lo que busca es evidenciar cómo el equipo trabajo, lo que hizo y lo que no hizo, para identificar cómo mejorar. Esto incluye: la comunicación, la coordinación, el seguimiento a los riesgos, la distribución de las tareas, el seguimiento a las tareas, las calidad del trabajo hecho, etc.  
+La retrospectiva lo que busca es evidenciar cómo el equipo trabajó, lo que hizo y lo que no hizo, para identificar cómo mejorar. Esto incluye: la comunicación, la coordinación, el seguimiento a los riesgos, la distribución de las tareas, el seguimiento a las tareas, las calidad del trabajo hecho, etc.  
 
 La clave para el mejoramiento exitoso son los pequeños cambios pero como estos son fáciles de olvidar es necesario escribir el Plan de Mejoramiento ( PIP: Process Improvement Proposal) e incluir las acciones en el plan del ciclo.
 
