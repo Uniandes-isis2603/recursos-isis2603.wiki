@@ -45,10 +45,6 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Typescript](Typescript)
 * [Angular](angular)
 
-### Ejemplo completo paso a paso book
-* [Código](https://github.com/Uniandes-isis2603/frontstepbystep)
-* [Explicaciones paso a paso](https://github.com/Uniandes-isis2603/frontstepbystep/wiki)
-
 # Requisitos
 * [Ingeniería de Requisitos](Requisitos)
 
