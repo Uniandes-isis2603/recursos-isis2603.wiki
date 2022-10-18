@@ -64,6 +64,9 @@ Esto debe abrir una pestaña con su página.
 
 Por ejemplo `main.ts`. Para este ejemplo vamos a cambiar el valor del título en la etiqueta `h1` con la siguiente línea:
 
+|document.getElementsByTagName("h1")[0].innerHTML = "Hola desde Typescript";|
+|---|
+
 |![open live server](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/imagesWiki/maints.PNG)|
 |---|
 
