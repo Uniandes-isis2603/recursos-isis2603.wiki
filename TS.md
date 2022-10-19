@@ -529,6 +529,8 @@ Construcción de la hoja de vida del estudiante, es decir, ` su` hoja de vida. E
 
 **Paso 1.3.** Desde la terminal inicie un proyecto TypeScript con el comando `tsc --init`
 
+>En algunos casos es posible que en la terminal aparezca algún error indicando que la ejecución de scripts está deshabilitada. Para solucionar el problema debe abrir Windows PowerShell como administrador y ejecutar el comando _Set-ExecutionPolicy Unrestricted_ e indicar Si[S].
+
 **Paso 1.4.** Abra el archivo `tsconfig.json`y asegúrese de que las siguientes opciones estén descomentadas y con los valores correctos
 
 ```
