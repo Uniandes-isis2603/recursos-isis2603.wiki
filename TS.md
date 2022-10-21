@@ -981,9 +981,9 @@ btnfilterByName.onclick = () => applyFilterByName();
 
 ### Compilación de los archivos .ts
 
-Antes de incluir los scripts en el HTML necesitamos compilar los archivos con extensión `.ts`. Para esto vamos en VSCode al menú `Terminal > Run Tasks > tsc: build - tallerTypesript/tsconfig.json`. Esto creará una carpeta `scripts` dentro del proyecto la cual contiene los archivos `course.js`, `dataCourse.js` y `main.js`.
+Antes de incluir los scripts en el HTML necesitamos compilar los archivos con extensión `.ts`. Para esto desde una terminal ejecutamos el comando `tsc -w`. Esto compilará los archivos ts y creará una carpeta `scripts` dentro del proyecto la cual contiene los archivos `course.js`, `dataCourse.js` y `main.js`. La opción `-w` en el comando ejecuta el compilador en modo _watch_; esto implica que cada vez que se hace un cambio en los archivos del proyecto la compilación se ejecutade forma automática. 
 
-### Incluir los scripts en el Html
+### Incluir los scripts en el HTML
 
 Para que el navegador pueda cargar los archivos `JavaScript` compilados a partir de los archivos `TypeScript` debemos incluir las siguientes líneas en el archivo `index.html`, antes del cierre de la etiqueta `<body>`:
 
