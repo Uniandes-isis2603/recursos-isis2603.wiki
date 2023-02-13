@@ -6,6 +6,7 @@
    * [Inyección de la persistencia en la lógica](#21inyeccion)
    * [Inyección de la lógica en el API ](#22inyeccion)
 * [Validación de las reglas de negocio ](#3reglas)
+* [Pruebas en la lógica](#4pruebas)
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Intro"></a>Introducción
 En la arquitectura de capas que estamos utilizando en nuestros proyectos, la capa de lógica de la aplicación o negocio se encarga de coordinar los llamados del API REST y el acceso a la capa de persistencia. Es una capa intermedia entre la implementación de los recursos y la base de datos.
@@ -146,6 +147,8 @@ public class DepartmentService {
 ...
 }
 ```
+
+### ![](https://i.imgur.com/SGWYM1c.png) <a id="4pruebas"> Pruebas de la lógica
 
 
 ---
