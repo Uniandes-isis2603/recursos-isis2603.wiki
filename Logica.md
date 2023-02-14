@@ -78,7 +78,7 @@ public class CompanyController {
 ```
 # ![](https://i.imgur.com/SGWYM1c.png) <a id="3reglas"></a>Validación de las reglas de negocio
 
-La lógica de la aplicación es responsable de comunicar la capa de controladores (o recursos) con la persistencia. Esta capa no sabe de `DTOs` y solo manipula objetos `Entity`. Esta capa es responsable además de verificar reglas de negocio. 
+La lógica de la aplicación es responsable de comunicar la capa de controladores (o recursos) con la persistencia. Esta capa manipula objetos `Entity`. Esta capa es responsable de verificar las reglas de negocio y de comunicarse con la persistencia para recuperar o modificar los datos. 
 
 Para ilustrar verificaciones de reglas de negocio en nuestro ejemplo hemos definido las siguientes:
 
@@ -107,43 +107,6 @@ public class CompanyService {
         return repository.save(entity);
     }
   } 
-...
-}
-```
-
-La validación de la segunda regla de negocio "No puede haber dos departamentos de la misma compañía con el mismo nombre" se debe hacer al momento de crear un departamento en la lógica del departamento.
-
-En este ejemplo, se decidió en el API REST que para crear un departamento se debe hacer a través de la compañía al que pertenece:
-```java
-POST /companies/123/department
-```
-
-supongamos que el JSON es:
-```json
-{ 
-  "name" : "Relaciones Públicas"
-}
-```
-
-En la lógica `DepartmentService` tenemos el método de creación de un departamento dada una compañía (a partir de su id) donde se debe verificar la regla de negocio. El siguiente fragmento de código presenta el método en la lógica para crear un departamento.  Note que, debido a nuestro diseño del API, la signatura de método `createDepartment`recibe como parámetro el identificador de la compañía y el entity que viene del API como una conversión del DTO que traía el JSON. Luego se llama a un método de la persistencia que busca si para la compañía identificada con companyId ya existe un departamento con el nombre dado. Si ya existe, se dispara la excepción y si no, se invoca la creación del departamento. Antes de crear el departamento, se verifica que la compañía con el id exista. Si no, se lanza la excepción `EntityNotFoundException`.
-
-```java
-@Service
-public class DepartmentService {
-  ...
-  public DepartmentEntity createDepartment(Long companyId, DepartmentEntity entity) throws BusinessLogicException {
-    DepartmentEntity alreadyExist = getDepartmentByName(companyId, entity.getName());
-    if (alreadyExist != null) {
-     throw new IllegalOperationException("Ya existe un departamento con ese nombre en la compañía");
-    } else {
-      Optional<CompanyEntity> company = companyRepository.findById(companyId);
-      if(company.isEmpty()){
-        throw new EntityNotFoundException("No existe una compañía con ese id");
-      }
-      entity.setCompany(company.get());
-      return departementRepository.save(entity);
-    }
-  }
 ...
 }
 ```
