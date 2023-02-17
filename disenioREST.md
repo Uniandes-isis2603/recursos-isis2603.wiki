@@ -1,6 +1,6 @@
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="2Diseno"></a> Diseño de un API REST
- 1.  [Los Recursos del API](#21los-recursos)
- 2.  [Representaciones de los Recursos](#22representacion-de-los-recursos)
+ 1.  [Los recursos del API](#21los-recursos)
+ 2.  [Representaciones de los recursos](#22representacion-de-los-recursos)
  3.  [Las asociaciones y los subrecursos](#22los-asociaciones)
 
 Diseñar un API REST significa:
