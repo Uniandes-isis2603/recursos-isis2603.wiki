@@ -113,18 +113,18 @@ public class CompanyService {
 
 ### ![](https://i.imgur.com/SGWYM1c.png) <a id="4pruebas"> Pruebas de la lógica
 
-Una vez implementados los métodos de la lógica el siguiente paso es desarrollar las pruebas unitarias. Para esto se deberá definir una clase de pruebas por cada una de las clases de servicios. 
+Una vez implementados los métodos de la lógica el siguiente paso es desarrollar las pruebas unitarias de esos métodos. Para esto se deberá definir una clase de pruebas por cada una de las clases de servicios. La convención de nombramiento que usará para esas clases sera XServiceTest, donde X hace referencia al nombre de la entidad.  
 
 En el contexto del curso usaremos [JUnit](https://junit.org/junit5/) como el framework para la construcción de las pruebas. JUnit es un conjunto de clases que permite realizar la ejecución de clases Java de manera controlada, para poder evaluar si el funcionamiento de cada uno de los métodos de la clase se comporta como se espera. 
 
-Las clases en donde se implementan las pruebas deben como mínimo 4 anotaciones así:
+Las clases en donde se implementan las pruebas deben estar anotadas así:
 
 * @ExtendWith(SpringExtension.class). Indica que la clase de pruebas extiende las características de pruebas que ofrece Spring Framework.
 * @DataJpaTest. Indica que en la prueba se involucra el acceso a datos con JPA. Esto se hace porque queremos persistir y recuperar datos que son almacendados en una o varias tablas de una base de datos. 
 * @Transactional. Indica que los métodos en la prueba serán transaccionales para garantizar la consistencia de los datos.
 * @Import(BookService.class). Indica la clase del servicio que se usará en el test.
 
-En cada clase inyectamos el servicio que se va a probar y un Entity Manager.
+En cada clase inyectamos el servicio que se va a probar y un Entity Manager. En este caso, por ejemplo, probaremos los métodos de la clase BookService. La inyección de dependencia se hace mediante la anotación `@Autowired`.
 
 ```java
 @Autowired
@@ -134,17 +134,17 @@ private BookService bookService;
 private TestEntityManager entityManager;
 ```
 
-La primera inyección se usa para tener acceso a los métodos del servicio mientras que la segunda define un EntityManager para las pruebas (acceso a métodos para persistir y recuperar datos de la persistencia sin pasar por el servicio). De este se aisla la prueba al no depender de otro servicio.
+La primera inyección se usa para tener acceso a los métodos del servicio mientras que la segunda define un EntityManager para las pruebas (acceso a métodos para persistir y recuperar datos de la persistencia sin pasar por el servicio). De este modo se aisla la prueba al no depender de otros servicios.
 
-También se agrega una referencia a [Podam](https://mtedone.github.io/podam/). Esta es una librería que facilita la creación de instancias de objetos con datos ficticios. Esto para evitar el _cablear_ los datos en la prueba. 
+También se agrega una referencia a [Podam](https://mtedone.github.io/podam/). Esta es una librería que facilita la creación de instancias de objetos con datos ficticios. Así se evita el _cablear_ los datos directamente en la prueba. 
 
 ```java
 private PodamFactory factory = new PodamFactoryImpl();
 ```
 
-Como las pruebas no se ejecutan en un órden específico, se debe establacer una configuración (o setup) de las pruebas para garantizar que todos los tests se ejecutan bajo las mismas condiciones.  
+Como las pruebas no se ejecutan en un orden específico, se debe establacer una configuración (o _setup_) para garantizar que todos los tests se ejecutan bajo las mismas condiciones.  
 
-Esto se hace en el método _setUp_ anotado por @BeforeEach, lo que indica que este método se ejecuta antes de cada test. En este método se hace el llamado a los métodos _clearData_ e _insertData_. El primero borra los datos de las tablas implicadas en las pruebas y el segundo se encarga de crear datos y persistirlos con ayuda del EntityManager. Estos datos se usarán, por ejemplo en las pruebas donde se quiere consultar el listado de recursos. 
+Esto se hace en un método anotado con @BeforeEach; que para nuestro caso es el método _setUp_. La anotación implica que ese método se ejecuta antes de cada uno de los tests. En este método se hace el llamado a los métodos _clearData_ e _insertData_. El primero borra los datos de las tablas implicadas en las pruebas y el segundo se encarga de crear datos y persistirlos con ayuda del EntityManager. Estos datos se usarán, por ejemplo en las pruebas donde se quiere consultar el listado de recursos. Usualmente, almacenamos esos datos en una lista.  
 
 ```java
 @BeforeEach
@@ -171,12 +171,12 @@ void testCreateCompany()  {
 }
 ```
 
-En esta prueba se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Con ayuda del método createCompany del servicio se persiste la compañía. Se espera que el retorno del método no sea nulo.
+En esta prueba se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Con ayuda del método _createCompany_ del servicio se persiste la compañía. Se espera que el retorno del método no sea nulo.
 
 Con ayuda del entity manager se busca en la base de datos la compañía con el nuevo id y se validan que todos los atributos de la compañía  almacenada correspondan con los datos del objeto newEntity.
 
-
 Esta es la prueba para el segundo escenario:
+
 ```java
 @Test
 void testCreateInvalidCompany() {
@@ -187,12 +187,9 @@ void testCreateInvalidCompany() {
         });
 }
 ```
+
 En esta prueba también se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Ahora vamos a setear un nombre que ya está previamente almacenado en el primer item de la lista de prueba. Al guardar los datos haciendo uso del servicio esperamos que se lance una excepción de negocio: `assertThrows(IllegalOperationException.class, () -> {});`. Note que en este caso la sintaxis de esta esta instrucción usa una [expresión Lambda](https://www.w3schools.com/java/java_lambda.asp). 
  
-
-
-
-
 ---
 Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
 
