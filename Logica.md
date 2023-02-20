@@ -187,7 +187,7 @@ void testCreateInvalidCompany() {
         });
 }
 ```
-En esta prueba también se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Ahora vamos a setear un nombre que ya está previamente almacenado en el primer item de la lista de prueba. Al guardar los datos haciendo uso del servicio esperamos que se lance una excepción de negocio: `assertThrows(IllegalOperationException.class`.
+En esta prueba también se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Ahora vamos a setear un nombre que ya está previamente almacenado en el primer item de la lista de prueba. Al guardar los datos haciendo uso del servicio esperamos que se lance una excepción de negocio: `assertThrows(IllegalOperationException.class, () -> {});`. Note que en este caso la sintaxis de esta esta instrucción usa una [expresión Lambda](https://www.w3schools.com/java/java_lambda.asp). 
  
 
 
