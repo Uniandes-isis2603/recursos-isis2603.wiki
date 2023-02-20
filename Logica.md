@@ -124,7 +124,55 @@ Las clases en donde se implementan las pruebas deben como mínimo 4 anotaciones 
 * @Transactional. Indica que los métodos en la prueba serán transaccionales para garantizar la consistencia de los datos.
 * @Import(BookService.class). Indica la clase del servicio que se usará en el test.
 
-Lo siguiente que debemos definir es la configuración (o setup) de la prueba para garantizar que todos los tests se ejecutan bajo las mismas condiciones.  
+En cada clase inyectamos el servicio que se va a probar y un Entity Manager.
+
+```java
+@Autowired
+private BookService bookService;
+
+@Autowired
+private TestEntityManager entityManager;
+```
+
+La primera inyección se usa para tener acceso a los métodos del servicio mientras que la segunda define un EntityManager para las pruebas (acceso a métodos para persistir y recuperar datos de la persistencia sin pasar por el servicio). De este se aisla la prueba al no depender de otro servicio.
+
+También se agrega una referencia a [Podam](https://mtedone.github.io/podam/). Esta es una librería que facilita la creación de instancias de objetos con datos ficticios. Esto para evitar el _cablear_ los datos en la prueba. 
+
+```java
+private PodamFactory factory = new PodamFactoryImpl();
+```
+
+Como las pruebas no se ejecutan en un órden específico, se debe establacer una configuración (o setup) de las pruebas para garantizar que todos los tests se ejecutan bajo las mismas condiciones.  
+
+Esto se hace en el método _setUp_ anotado por @BeforeEach, lo que indica que este método se ejecuta antes de cada test. En este método se hace el llamado a los métodos _clearData_ e _insertData_. El primero borra los datos de las tablas implicadas en las pruebas y el segundo se encarga de crear datos y persistirlos con ayuda del EntityManager. Estos datos se usarán, por ejemplo en las pruebas donde se quiere consultar el listado de recursos. 
+
+```java
+@BeforeEach
+void setUp() {
+        clearData();
+        insertData();
+}
+```
+
+Luego definiremos un método de prueba por cada uno de los métodos de la lógica. También se debe agregar un método de prueba cuando queremos probar una regla de negocio. Por ejemplo, si definimos una regla que indica que no puede haber dos compañías con el mismo nombre, iniciaremos con un test en el que se cree una compañía correctamente, y otro, en el que se cree una compañía con un nombre que ya exista. 
+
+@Test
+void testCreateCompany()  {
+        CompanyEntity newEntity = factory.manufacturePojo(CompanyEntity.class);
+        CompanyEntity result = companyService.createCompany(newEntity);
+        assertNotNull(result);
+        BookEntity entity = entityManager.find(BookEntity.class, result.getId());
+        assertEquals(newEntity.getId(), entity.getId());
+        assertEquals(newEntity.getName(), entity.getName());
+        assertEquals(newEntity.getDescription(), entity.getDescription());
+        assertEquals(newEntity.getImage(), entity.getImage());
+        assertEquals(newEntity.getPublishingDate(), entity.getPublishingDate());
+        assertEquals(newEntity.getIsbn(), entity.getIsbn());
+}
+ 
+
+
+
 
 ---
 Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
