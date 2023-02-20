@@ -27,15 +27,16 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Lógica 
 * [Capa de lógica](Logica)
-* [Ejemplo básico implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
+* [Tutorial implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Logica/index.html#10)
 
 ## API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
+* [Tutorial documentación diseño API](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4403_202212_DocumentacionDiseno/index.html)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
-* [Tutorial Ejemplo básico implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring/index.html)
+* [Tutorial implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_API/index.html)
 
-## Pruebas Postman
+## Pruebas del API con Postman
 
 * [Pruebas Postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
 * [Pruebas Postman en Jenkins](PostmanJenkins)
