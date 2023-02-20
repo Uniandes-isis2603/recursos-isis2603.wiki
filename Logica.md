@@ -117,6 +117,14 @@ Una vez implementados los métodos de la lógica el siguiente paso es desarrolla
 
 En el contexto del curso usaremos [JUnit](https://junit.org/junit5/) como el framework para la construcción de las pruebas. JUnit es un conjunto de clases que permite realizar la ejecución de clases Java de manera controlada, para poder evaluar si el funcionamiento de cada uno de los métodos de la clase se comporta como se espera. 
 
+Las clases en donde se implementan las pruebas deben como mínimo 4 anotaciones así:
+
+* @ExtendWith(SpringExtension.class). Indica que la clase de pruebas extiende las características de pruebas que ofrece Spring Framework.
+* @DataJpaTest. Indica que en la prueba se involucra el acceso a datos con JPA. Esto se hace porque queremos persistir y recuperar datos que son almacendados en una o varias tablas de una base de datos. 
+* @Transactional. Indica que los métodos en la prueba serán transaccionales para garantizar la consistencia de los datos.
+* @Import(BookService.class). Indica la clase del servicio que se usará en el test.
+
+Lo siguiente que debemos definir es la configuración (o setup) de la prueba para garantizar que todos los tests se ejecutan bajo las mismas condiciones.  
 
 ---
 Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
