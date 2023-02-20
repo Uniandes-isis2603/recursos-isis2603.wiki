@@ -29,7 +29,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Tutorial implementación lógica](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Logica/index.html#10)
 
 ## API REST
-* [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
+* [Conceptos básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
 * [Tutorial documentación diseño API](https://misovirtual.virtual.uniandes.edu.co/codelabs/MISW4403_202212_DocumentacionDiseno/index.html)
 * [Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)
