@@ -113,6 +113,10 @@ public class CompanyService {
 
 ### ![](https://i.imgur.com/SGWYM1c.png) <a id="4pruebas"> Pruebas de la lógica
 
+Una vez implementados los métodos de la lógica el siguiente paso es desarrollar las pruebas unitarias. Para esto se deberá definir una clase de pruebas por cada una de las clases de servicios. 
+
+En el contexto del curso usaremos [JUnit](https://junit.org/junit5/) como el framework para la construcción de las pruebas. JUnit es un conjunto de clases que permite realizar la ejecución de clases Java de manera controlada, para poder evaluar si el funcionamiento de cada uno de los métodos de la clase se comporta como se espera. 
+
 
 ---
 Este libro fue creado para el curso ISIS2603 Desarrollo de Software en Equipos en la Universidad de los Andes. Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés, Jaime Chavarriaga y José Bocanegra. Universidad de los Andes, Bogotá, Colombia. 2021.
