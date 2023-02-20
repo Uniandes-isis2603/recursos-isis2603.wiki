@@ -156,19 +156,38 @@ void setUp() {
 
 Luego definiremos un método de prueba por cada uno de los métodos de la lógica. También se debe agregar un método de prueba cuando queremos probar una regla de negocio. Por ejemplo, si definimos una regla que indica que no puede haber dos compañías con el mismo nombre, iniciaremos con un test en el que se cree una compañía correctamente, y otro, en el que se cree una compañía con un nombre que ya exista. 
 
+Esta es la prueba para el primer escenario:
+
+```java
 @Test
 void testCreateCompany()  {
         CompanyEntity newEntity = factory.manufacturePojo(CompanyEntity.class);
         CompanyEntity result = companyService.createCompany(newEntity);
         assertNotNull(result);
-        BookEntity entity = entityManager.find(BookEntity.class, result.getId());
+        CompanyEntity entity = entityManager.find(CompanyEntity.class, result.getId());
         assertEquals(newEntity.getId(), entity.getId());
         assertEquals(newEntity.getName(), entity.getName());
         assertEquals(newEntity.getDescription(), entity.getDescription());
-        assertEquals(newEntity.getImage(), entity.getImage());
-        assertEquals(newEntity.getPublishingDate(), entity.getPublishingDate());
-        assertEquals(newEntity.getIsbn(), entity.getIsbn());
 }
+```
+
+En esta prueba se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Con ayuda del método createCompany del servicio se persiste la compañía. Se espera que el retorno del método no sea nulo.
+
+Con ayuda del entity manager se busca en la base de datos la compañía con el nuevo id y se validan que todos los atributos de la compañía  almacenada correspondan con los datos del objeto newEntity.
+
+
+Esta es la prueba para el segundo escenario:
+```java
+@Test
+void testCreateInvalidCompany() {
+        assertThrows(IllegalOperationException.class, () -> {
+                CompanyEntity newEntity = factory.manufacturePojo(CompanyEntity.class);
+                newEntity.setName(companyList.get(0).getName());
+                companyService.createCompany(newEntity);
+        });
+}
+```
+En esta prueba también se inicia creando un nueva instancia de CompanyEntity con datos aleatorios generados por Podam. Ahora vamos a setear un nombre que ya está previamente almacenado en el primer item de la lista de prueba. Al guardar los datos haciendo uso del servicio esperamos que se lance una excepción de negocio: `assertThrows(IllegalOperationException.class`.
  
 
 
