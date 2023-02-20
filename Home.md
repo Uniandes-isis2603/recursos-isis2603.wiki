@@ -1,8 +1,8 @@
 Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
 ## Ambiente de desarrollo
+* [Instalación del ambiente en máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_MaquinaPropia/index.html#8)
 * [Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_AmbienteDesarrolloMV/index.html)
-* [Instalación del ambiente en la máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_MaquinaPropia/index.html#8)
 * [Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html)
 
 ## UML
