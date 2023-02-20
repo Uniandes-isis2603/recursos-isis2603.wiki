@@ -15,9 +15,8 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Persistencia
 * [JPA](JPA)
-#### Tutoriales persistencia
-* [Ejemplo básico implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring/index.html)
-* [Ejemplo completo implementación persistencia - bookstore](https://misovirtual.virtual.uniandes.edu.co/codelabs/persistencia-logica-spring-full/index.html#0)
+* [Ejemplo implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)
+
 #### Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
 * [Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)
