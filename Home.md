@@ -37,8 +37,8 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Pruebas del API con Postman
 
-* [Pruebas Postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
-* [Pruebas Postman en Jenkins](PostmanJenkins)
+* [Tutorial pruebas en Postman](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_PruebasPostman/index.html#0)
+* [Ejecutar las pruebas de Postman desde Jenkins](PostmanJenkins)
 
 ## Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
@@ -60,42 +60,6 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 # Reflexión final del ciclo
 * [Reflexión final del ciclo](ReflexionFinal)
 
-<!---
-
-# Tecnologías back
-#### Entidades y relaciones
-* [Relaciones compartidas (Shared) OneToOne](Relación-compartida-(shared)---OneToOne)
-* [Relaciones compartidas (Shared) OneToMany/ManyToOne](Relación-compartida-(shared)---OneToMany-ManyToOne)
-* [Relaciones compuestas (Composite) OneToMany/ManyToOne](Relación-compuesta-(composite)---OneToMany-ManyToOne)
-
-#### Persistencia
-* [Persistir una entidad](Persistir-una-entidad)
-* [Probar la persistencia](Probar-la-persistencia)
-
-#### Lógica
-* [Lógica entidad individual](Lógica-Entidad-Individual)
-* [Prueba de la lógica](Prueba-de-la-lógica)
-* [Asociaciones _shared_ en la lógica ](Asociaciones-shared-en-la-lógica)
-* [Prueba de asociaciones _shared_ en la lógica](Prueba-de-asociaciones-shared-en-la-lógica)
-* [Asociaciones _composite_ en la lógica ](Asociaciones-composite-en-la-lógica)
-* [Prueba de asociaciones _composite_ en la lógica](Prueba-de-asociaciones-composite-en-la-lógica)
-
-#### API REST
-* [Conceptos básicos](https://dseuniandes.gitlab.io/arquitectura-rest/#1Conceptos)
-* [Diseño](https://dseuniandes.gitlab.io/arquitectura-rest/#2Diseno)
-* [Implementación](https://dseuniandes.gitlab.io/arquitectura-rest/#3Implementacion)
-* [Lista de chequeo](https://github.com/Uniandes-isis2603/backstepbystep/wiki/lqapi) 
-* [Ejemplo de implementación](https://www.youtube.com/watch?v=25k-iBHQ6us&feature=emb_logo)
-* [Ejemplo Backstepbystep - Paso 1](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso1)
-* [Ejemplo Backstepbystep - Paso 2](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso2)
-* [Ejemplo Backstepbystep - Paso 3](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso3)
-* [Ejemplo Backstepbystep - Paso 4](https://github.com/Uniandes-isis2603/backstepbystep/wiki/paso4)
-* [Ejemplos de APIS](https://uniandes.sharepoint.com/sites/isis_csw/Documentos%20compartidos/Forms/AllItems.aspx?id=%2Fsites%2Fisis%5Fcsw%2FDocumentos%20compartidos%2FIsis2603%2F202010%2FCiclo1%2FSemana5%2FEjemplosAPIREST%2Epdf&parent=%2Fsites%2Fisis%5Fcsw%2FDocumentos%20compartidos%2FIsis2603%2F202010%2FCiclo1%2FSemana5&p=true&originalPath=aHR0cHM6Ly91bmlhbmRlcy5zaGFyZXBvaW50LmNvbS86Yjovcy9pc2lzX2Nzdy9FUldYTFVLM3MxWkh1d0xyYkMyNFdwY0IwUndhZW1DNG1UazA0Uk16UWVmRHpRP3J0aW1lPVEyZVp0ZEpSMkVn)
-* [Conexión API y lógica](https://www.youtube.com/watch?v=Q2Iv4fyvi5Q&feature=emb_logo) 
-
-#### Pruebas en Postman
-* [Postman - parte 1](https://www.youtube.com/watch?v=ZHrWk92_WSc&feature=youtu.be)
-* [Postman - parte 2](https://www.youtube.com/watch?v=X-3ft3ARk-Q&feature=youtu.be)
-* [Postman - parte 3](https://www.youtube.com/watch?v=g-XmOocx9VA&feature=youtu.be)
-
+<!-- 
+* [Videos sobre pruebas en Postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
 -->
