@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 # Pruebas en Angular
 
 En el contexto de Angular podemos probar diferentes elementos en la aplicación: los métodos de los servicios, los métodos de los componentes, la vista del componente. 
