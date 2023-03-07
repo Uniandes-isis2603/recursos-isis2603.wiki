@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 En este ejemplo se tienen dos clases Ciudadano (Citizen) y Licencia de conducción (DriverLicense). En el modelo conceptual se indica que un ciudadano tiene varias licencias de conducción (una por categoría, por ejemplo), pero que una licencia de conducción solo le pertenece a un ciudadano.
 
 Nótese que la relación de tipo _composite_ implica que no es posible crear una licencia de conducción de forma aislada, sino que que debe estar asociada a un ciudadano. 
