@@ -17,7 +17,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 
 ## Persistencia
 * [JPA](JPA)
-* [Ejemplo implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)
+* [Tutorial implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)
 
 #### Ejemplos adicionales sobre entidades y relaciones
 * [Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)
