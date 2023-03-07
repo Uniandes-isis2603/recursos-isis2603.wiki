@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="2Diseno"></a> Diseño de un API REST
  1.  [Los recursos del API](#21los-recursos)
  2.  [Representaciones de los recursos](#22representacion-de-los-recursos)
