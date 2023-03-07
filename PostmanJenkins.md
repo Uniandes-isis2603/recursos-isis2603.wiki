@@ -1,6 +1,8 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 # Ejecutar las pruebas del API desde Jenkins
 
-Para esto solo necesita descomentar las líneas 135-149 del archivo pom.xml
+Para ejecutar las pruebas del API desde Jenkins solo necesita descomentar estas líneas del archivo pom.xml de su proyecto:
 
 ```xml
 <!-- Remover esta línea
@@ -19,3 +21,9 @@ Para esto solo necesita descomentar las líneas 135-149 del archivo pom.xml
 </execution> 
 remover esta linea-->
 ```
+
+El código anterior ejecuta, en la fase de testing de Maven, el comando `newman run` sobre una colección denominada it/composed.collection. Esta colección agrupa todas las colecciones de la carpeta _collections_ del proyecto. 
+
+[Newman](https://learning.postman.com/docs/collections/using-newman-cli/command-line-integration-with-newman/) es un programa que permite ejecutar colecciones de Postman desde la línea de comandos. 
+
+
