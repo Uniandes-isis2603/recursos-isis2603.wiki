@@ -31,7 +31,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 |Front|[HTML, CSS y Bootstrap](TecnologiasWeb)|
 ||[Typescript](Typescript)|
 ||[Angular](angular)|
-|Otros temas|[Ingeniería de Requisitos](Requisitos)|
+|Otros temas|[Ingeniería de requisitos](Requisitos)|
 ||[Historias de usuario](Historias-de-Usuario)|
 ||[Riesgos](Riesgos)|
 ||[Integración contínua](IC)|
