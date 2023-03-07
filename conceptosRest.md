@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 # Contenido API REST
 * [Conceptos Básicos de REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/conceptosRest)
 * [Diseño API REST](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/disenioREST)
@@ -6,12 +8,7 @@
 * [Tutorial Completo Book implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/api-spring-full/index.html)
 * [Creación de pruebas postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
 
-
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1Conceptos"></a> Conceptos básicos REST
-
-
-
-
 
 REST es un estilo arquitectural para sistemas distribuidos hipermedia. Permite describir la arquitectura de la Web como un gran sistema distribuido hipermedia. Su característica principal es que define una _interfaz uniforme_ entre los componentes del sistema: cada componente de la Web (pensemos en cualquier cosa que se puede acceder por internet) se pueden comunicar de la misma forma con cualquier otro componente, no importa cuáles sean los servicios que cada componente ofrece ni quién lo haya desarrollado. El protocolo y la forma en que se definen los servicios es la misma.  
 
