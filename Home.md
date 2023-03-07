@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrollo del curso. 
 
 ## Ambiente de desarrollo
