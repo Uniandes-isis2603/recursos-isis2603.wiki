@@ -31,11 +31,11 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 |Front|[HTML, CSS y Bootstrap](TecnologiasWeb)|
 ||[Typescript](Typescript)|
 ||[Angular](angular)|
-|[Ingeniería de Requisitos](Requisitos)||
-|[Historias de usuario](Historias-de-Usuario)||
-|[Riesgos](Riesgos)||
-|[Integración contínua](IC)||
-|[Reflexión final del ciclo](ReflexionFinal)||
+|Otros temas|[Ingeniería de Requisitos](Requisitos)|
+||[Historias de usuario](Historias-de-Usuario)|
+||[Riesgos](Riesgos)|
+||[Integración contínua](IC)|
+||[Reflexión final del ciclo](ReflexionFinal)|
 
 <!-- 
 * [Videos sobre pruebas en Postman](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/PruebasEnPostman)
