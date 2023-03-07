@@ -1,5 +1,4 @@
-
-﻿ISIS2603 Desarrollo de Software en Equipos. Uniandes. 2019
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
 ﻿
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1equipos"></a>Construcción de equipos de trabajo: Reflexión fin de ciclo
 ---
