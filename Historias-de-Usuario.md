@@ -1,3 +1,5 @@
+![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
+
 # Historias de Usuario
 1. [Definición](#1Definicion)
 2. [Criterios `INVEST `para revisar las HU](#2Criterios)
