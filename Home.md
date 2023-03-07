@@ -16,7 +16,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 * [Caso de estudio: la empresa](https://youtu.be/ItvruyhOEZs)
 
 ## Persistencia
-* [JPA](JPA)
+* [Java Persistence API (JPA)](JPA)
 * [Tutorial implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)
 
 #### Ejemplos adicionales sobre entidades y relaciones
