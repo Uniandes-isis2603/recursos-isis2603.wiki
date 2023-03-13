@@ -11,7 +11,7 @@ Para este caso se ejecutará la colección denominada _AuthorTests.postman_colle
 
 Para el caso de su proyecto debe asegurarse de que el nombre y ubicación tanto de las colecciones como del entorno sean los correctos. 
 
-Si todo está bien, las pruebas deberán ejecutarse correctamente y aparecer en la consola un salida semejante a esta: 
+Si todo está bien, las pruebas deberán ejecutarse correctamente y aparecer en la consola un salida semejante a esta en la cual podemos observar que ningun _request_ ni ninguna prueba falló: 
 
 ![Salida newman](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/newman.png)
 
