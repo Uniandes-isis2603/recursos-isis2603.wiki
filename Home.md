@@ -27,6 +27,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 ||[Implementación API REST con Spring](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/implementacionrestspring)|
 ||[Tutorial implementación API](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_API/index.html)|
 |Pruebas del API con Postman|[Tutorial pruebas en Postman](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_PruebasPostman/index.html#0)|
+||[Ejecutar las pruebas de Postman desde VSCode](PostmanVScode)|
 ||[Ejecutar las pruebas de Postman desde Jenkins](PostmanJenkins)|
 |Front|[HTML, CSS y Bootstrap](TecnologiasWeb)|
 ||[Typescript](Typescript)|
