@@ -36,7 +36,9 @@
 ## Pruebas del API con Postman
 
 * [Tutorial pruebas en Postman](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_PruebasPostman/index.html#0)
+* [Ejecutar las pruebas de Postman desde VSCode](PostmanVScode)
 * [Ejecutar las pruebas de Postman desde Jenkins](PostmanJenkins)
+
 
 ## Front
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
