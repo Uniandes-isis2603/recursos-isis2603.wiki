@@ -1,8 +1,8 @@
 ![Banner Curso](https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/imagesWiki/banner.png)
 
-Newman es un programa de línea de comandos que nos permite ejecutar colecciones de Postman desde la consola (o desde la terminal de VSCode). 
+[Newman](https://learning.postman.com/docs/collections/using-newman-cli/command-line-integration-with-newman/) es un programa que permite ejecutar colecciones de Postman desde la línea de comandos (o desde la terminal de VSCode). 
 
-Verifique que tenga instalado newman ejecutando desde una consola el comando `newman -v`. Esto debería mostrar la versión actual del programa. En caso de no tenerlo instalado ejecute el comando `npm install -g newman`.
+Verifique que tenga instalado _newman_ ejecutando desde una consola el comando `newman -v`. Esto debería mostrar la versión actual del programa. En caso de no tenerlo instalado ejecute el comando `npm install -g newman`.
 
 Ahora deberá ejecutar el back y luego abrir una consola en la raiz del proyecto y ejecutar este comando:
 
