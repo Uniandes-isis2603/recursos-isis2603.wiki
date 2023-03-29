@@ -120,7 +120,7 @@ El navegador muestra la siguiente tabla a la que aún no le hemos definido ning�
 El siguiente ejemplo muestra cómo utilizar la marca para incrustar una imagen en la página web. 
 
 ```html
-<img src="https://pixnio.com/free-images/2017/12/08/2017-12-08-09-47-26-1200x800.jpg" alt="Trulli" width="500" height="333"/>
+<img src="https://media.istockphoto.com/id/1182337590/photo/bogota-cityscape-of-big-buildings-and-mountains-and-blue-sky.jpg?s=612x612&w=0&k=20&c=4iGqcn_Ibf7lNI1YrIXnfXrzE3SVx0JyFFel8g6y1qQ=" alt="Trulli" width="500" height="333"/>
 
 ```
 
