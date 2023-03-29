@@ -135,7 +135,7 @@ La imagen que se mostrará en el navegador es la siguiente. De nuevo no hay ning
 El siguiente ejemplo muestra cómo definir un enlace a otra página web. En el ejemplo estamos además utilizando el atributo `target="_blank"` que indica que la página del enlace se abrirá en una nueva pestaña. 
 
 ```html
-<a href="https://sicuaplus.uniandes.edu.co/" target="_blank">Sicuaplus Uniandes</a> 
+<a href="https://bloqueneon.uniandes.edu.co/" target="_blank">BloqueneonUniandes</a> 
 ```
 ### <a id="134formularios">Formularios
 
