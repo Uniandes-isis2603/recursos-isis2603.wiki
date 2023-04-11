@@ -12,7 +12,9 @@ En la máquina virtual ya está instalado `VSCode`. Sin embargo, Ud. puede insta
 En el caso de `Typescript`, se necesita tener instalado el compilador de typescript (`tsc`). En su máquina virtual ya está instalado pero si ud. debe instalarlo en otra máquina necesita:
 
 * Instalar [Node.js](https://nodejs.org/en/)
-* Instalar Typescript. Utilizando `npm` (Node package Management) que se instaló cuando instaló `Node.js`, puede instalar otras herramientas y librerías como Typescript. Para esto, desde una consola de comandos escriba `npm install -g typescript`
+* Instalar Typescript. Utilizando `npm` (Node package Management) que se instaló cuando instaló `Node.js`, puede instalar otras herramientas y librerías como Typescript. Para esto, desde una consola de comandos escriba:
+
+ `npm install -g typescript`
 
 Más detalles sobre instrucciones para instalar Typescript [aquí](https://code.visualstudio.com/docs/typescript/typescript-tutorial). 
 
