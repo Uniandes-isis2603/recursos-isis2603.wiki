@@ -182,8 +182,3 @@ Figura 4
 ![Figura 5](https://i.imgur.com/YwbhyAI.png)
 Figura 5
 
-
----
-Este libro fue creado para el curso ISIS2603 Desarrollo de Sw en Equipos en la Universidad de los Andes. © Desarrollado por Rubby Casallas con la colaboración de César Forero, Kelly Garcés y Jaime Chavarriaga. Universidad de los Andes, Bogotá, Colombia. 2019
-
-
