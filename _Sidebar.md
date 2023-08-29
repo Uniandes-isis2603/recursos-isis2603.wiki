@@ -14,6 +14,7 @@
 
 ## Persistencia
 * [Java Persistence API (JPA)](JPA)
+* [Implementación paso a paso persistencia](https://docs.google.com/presentation/d/1eWTKUkV_9qt9TKtpo_5oU1NP5H-vL47qIOJIh4mPLEw/edit?usp=sharing)
 * [Ejemplo implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)
 * [Carga de datos en el Backend](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_SetupData/index.html#0)
 
