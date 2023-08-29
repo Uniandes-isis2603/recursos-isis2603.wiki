@@ -18,6 +18,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 |Persistencia| [Java Persistence API (JPA)](JPA)|
 ||[Tutorial implementación persistencia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Persistencia/index.html)|
 ||[Tutorial carga de datos en el Backend](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_SetupData/index.html#0)|
+||[Implementación paso a paso persistencia](https://docs.google.com/presentation/d/1eWTKUkV_9qt9TKtpo_5oU1NP5H-vL47qIOJIh4mPLEw/edit?usp=sharing)|
 |Ejemplos adicionales sobre entidades y relaciones|[Relaciones compartidas (Shared) OneToOne](Shared-OneToOne)|
 ||[Relaciones compartidas (Shared) OneToMany/ManyToOne](Shared-OneToMany)|
 ||[Relaciones compuestas (Composite) OneToMany/ManyToOne](Composite-OneToMany)|
