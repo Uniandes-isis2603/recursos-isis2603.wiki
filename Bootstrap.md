@@ -122,7 +122,7 @@ En el siguiente ejemplo tenemos una página html sin ninguna definición de esti
 
 
 <head>
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+
 </head>
 
 <body>
@@ -178,13 +178,11 @@ En el código anterior podemos notar que hacemos uso de los estilos `class="tabl
 
 ![Sin estilos](https://i.imgur.com/zeUc29P.png)
 
-Ahora, reemplazamos el tag `head` para agregar los estilos definidos en `bootstrap`, por:
+Ahora, modificamos el tag `head` para agregar los estilos definidos en `bootstrap`, por:
 
 ```
 <head>
-<head>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
-</head>
 </head>
 ```
 La página cambia porque los estilos "table", input-mini", y demás, están en la librería de Bootstrap que agregamos y ahora luce de la siguiente forma:
