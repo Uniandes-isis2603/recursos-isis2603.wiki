@@ -45,6 +45,7 @@
 * [HTML, CSS y Bootstrap](TecnologiasWeb)
 * [Typescript](Typescript)
 * [Angular](angular)
+* [Presentación HTML, CSS, Bootstrap + ejemplo)](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/images/202310/CAPA%20UI%20(1).pdf)
 
 # Otros temas
 * [Ingeniería de requisitos](Requisitos)
