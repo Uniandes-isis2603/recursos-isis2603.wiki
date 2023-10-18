@@ -852,15 +852,15 @@ El código anterior lo cambiamos por:
 
 ...
 <table class="table">
-<thead class="thead-dark">
-   <tr>
+  <thead class="thead-dark">
+    <tr>
       <th>Curso</th>
       <th>Profesor</th>
       <th>Créditos</th>
-   </tr>
-</thead>
-<tbody id="courses">
-</tbody>
+    </tr>
+  </thead>
+  <tbody id="courses"></tbody>
+</table>
 ...
 
 ```
