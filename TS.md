@@ -539,10 +539,10 @@ Construcción de la hoja de vida del estudiante, es decir, ` su` hoja de vida. E
 "module": "es6",
 "outDir": "./scripts",                        
 "rootDir": "./",
- "strict": true, 
- "alwaysStrict": true,
- "esModuleInterop": true, 
-  "forceConsistentCasingInFileNames": true
+"strict": true, 
+"alwaysStrict": true,
+"esModuleInterop": true, 
+"forceConsistentCasingInFileNames": true
   
 ```
 
