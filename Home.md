@@ -8,7 +8,7 @@ Esta Wiki incluye los conceptos relevantes que se abordarán durante el desarrol
 |Ambiente de desarrollo | [Instalación del ambiente en máquina propia](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_MaquinaPropia/index.html#8) |
 ||[Configuración de la máquina virtual](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_AmbienteDesarrolloMV/index.html)|
 ||[Ejecución del back](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_EjecucionBack/index.html)|
-||[Uso de Codespaces](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Codespaces/index.html#0)|
+<!--||[Uso de Codespaces](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Codespaces/index.html#0)|-->
 |UML|[Clases](https://www.youtube.com/watch?v=utkKr5VPscg&feature=youtu.be)|
 ||[Herencia](https://www.youtube.com/watch?v=IlyJqtJ1hq8&feature=youtu.be)|
 ||[Asociaciones](https://youtu.be/Tafbzd-PmSA)|
