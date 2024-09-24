@@ -23,3 +23,6 @@ remover esta linea-->
 ```
 
 El código anterior ejecuta, en la fase de testing de Maven, el comando `newman run` sobre una colección denominada _it/composed.collection_. Esta colección combina de forma automática todas las colecciones de la carpeta _collections_ del proyecto. 
+
+
+`newman run it/composed.collection`
