@@ -1,4 +1,4 @@
-# Tutorial de Pruebas de UI con Cypress en una Aplicación Angular
+# Tutorial de Pruebas de UI con Cypress en una Aplicación Angular: Componente de Listar Libros
 
 En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al componente de Listar Libros del proyecto de referencia del curso "Booksotre". 
 
