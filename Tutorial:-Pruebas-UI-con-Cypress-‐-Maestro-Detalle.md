@@ -65,7 +65,6 @@ describe('Detalle de Libro', () => {
 
 ### Resultado esperado
 
-![image](https://github.com/user-attachments/assets/28bc6fa6-3135-4aa6-8273-85769c318767)
 <div align="center">
   <img src="https://github.com/user-attachments/assets/28bc6fa6-3135-4aa6-8273-85769c318767" alt="Detalle del Libro" width="700"/>
   <p><em>Imagen 2. Resultado esperado después de la ejecución de la primera prueba en Cypress</em></p>
@@ -75,6 +74,7 @@ describe('Detalle de Libro', () => {
 
 - `cy.get('.book-card img').first().click();`: Selecciona la imagen de la primera tarjeta de libro y simula un clic (según el HTML del componente Detalle, el evento `click` está en la imagen de la tarjeta).
 - `cy.get('.book-detail').should('be.visible');`: Verifica que el componente de detalle tenga la clase `book-detail` y sea visible.
+
 
 ### Test 2: Verificar que el componente de detalle muestra la información correcta
 
