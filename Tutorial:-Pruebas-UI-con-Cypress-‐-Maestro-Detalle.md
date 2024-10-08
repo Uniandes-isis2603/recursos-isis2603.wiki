@@ -3,7 +3,7 @@
 En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al **componente de Detalle de Libro** del proyecto de referencia del curso "Bookstore".
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/detail_component_screenshot.png" alt="Detalle del Libro" width="700"/>
+  <img src="https://github.com/user-attachments/assets/4e4f4da5-8200-4752-b7ec-ed7795e03617" alt="Detalle del Libro" width="700"/>
   <p><em>Imagen 1. Componente de detalle de libro que aparece al hacer clic en una tarjeta de libro</em></p>
 </div>
 
