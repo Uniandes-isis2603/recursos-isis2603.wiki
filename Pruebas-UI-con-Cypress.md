@@ -35,7 +35,7 @@ Cubriremos tres requisitos específicos:
    - `plugins`: Plugins para extender funcionalidades.
    - `support`: Comandos y configuraciones globales.
 
-## Escribiendo las Pruebas
+## Codificación de las Pruebas
 
 Crearemos un archivo de prueba llamado `book_list_spec.js` en la carpeta `cypress/integration` o `cypress/e2e` (dependiendo de tu versión de Cypress).
 
