@@ -94,7 +94,7 @@ describe('Lista de Libros', () => {
 
 **Nota**: En este caso, se considera que hay un total de 10 libros con sus imágenes respectivas e información básica en la vista principal de la aplicación.
 
-## Resultado de ejecución
+### Resultado de ejecución
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b2710b62-695e-4c72-ab43-e3a64fa9e293" alt="Creation of test file" width="800"/>
@@ -105,7 +105,9 @@ Se espera que la prueba en la interfaz de cypress aparezca marcada con color ver
 
 ### Test 2. Comprobar que Todas las Tarjetas Tienen su Imagen Renderizada
 
-```javascript
+Importante: Las pruebas deben ir dentro del método 'describe' creado en la primera prueba y en el mismo nivel del método beforeEach() y el test 1.
+
+```typescript
 it('All cards must have a rendered image', () => {
   cy.get('.book-card img').each(($img) => {
     cy.wrap($img).should('be.visible');
@@ -114,9 +116,18 @@ it('All cards must have a rendered image', () => {
 });
 ```
 
+### Resultado esperado
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e547a64e-1f3b-4c1a-96f3-be606e8c9fb7" alt="Creation of test file" width="800"/>
+  <p><em>Imagen 7. Resultado esperado luego de ejecutar la segunda prueba</em></p>
+</div
+
+Ahora, deben aparecer 2 pruebas exitosas y 0 con fallas en la interfaz de Cypress.
+
 ### Test 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
 
-```javascript
+```typescript
 it('Each card must show the name of the book and the editorial', () => {
   cy.get('.book-card').each(($card) => {
     cy.wrap($card).within(() => {
@@ -124,6 +135,51 @@ it('Each card must show the name of the book and the editorial', () => {
       cy.get('.card-text').should('be.visible').and('not.be.empty');
     });
   });
+});
+```
+
+### Resultado esperado
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d604570e-ae7a-4933-941e-c47bd3401aee" alt="Creation of test file" width="800"/>
+  <p><em>Imagen 8. Resultado esperado luego de ejecutar la tercera prueba</em></p>
+</div
+
+Ahora, las 3 pruebas deben aparecer ejecutadas de manera exitosa por la herramienta Cypress!
+
+## Versión final de la prueba e2e creada
+
+El archivo de prueba 'book-list.cy.ts' debería verse de la siguiente forma al final:
+
+```typescript
+describe('Lista de Libros', () => {
+  beforeEach(() => {
+    cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación, donde aparece el component book-list
+  });
+
+  // Test 1
+  it('Must display the correct number of book cards', () => {
+    cy.get('.book-card').should('have.length', 10);
+  });
+
+  // Test 2
+  it('All cards must have a rendered image', () => {
+    cy.get('.book-card img').each(($img) => {
+      cy.wrap($img).should('be.visible');
+      cy.wrap($img).should('have.attr', 'src').should('not.be.empty');
+    });
+  });
+
+  // Test 3
+  it('Each card must show the name of the book and the editorial', () => {
+    cy.get('.book-card').each(($card) => {
+      cy.wrap($card).within(() => {
+        cy.get('.card-title').should('be.visible').and('not.be.empty');
+        cy.get('.card-text').should('be.visible').and('not.be.empty');
+      });
+    });
+  });
+
 });
 ```
 
