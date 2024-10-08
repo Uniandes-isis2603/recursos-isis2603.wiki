@@ -6,7 +6,7 @@ Cubriremos tres requisitos específicos:
 
 1. Verificar que el número de tarjetas renderizadas es el correcto.
 2. Comprobar que todas las tarjetas tienen su imagen renderizada.
-3. Asegurarse de que detrás de cada imagen de tarjeta, se muestra el `book.name` y el `book.editorial.name`.
+3. Asegurarse de que debajo de cada imagen de tarjeta, se muestra el nombre del libro `book.name` y su editorial `book.editorial.name`.
 
 ## Prerrequisitos
 
