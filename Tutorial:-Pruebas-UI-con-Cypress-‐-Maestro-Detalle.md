@@ -48,7 +48,7 @@ Asigna al archivo el nombre `book-detail.cy.ts`.
 
 Para editar el test de manera cómoda, puedes hacerlo desde un IDE como Visual Studio Code.
 
-### Test 1: Verificar que al hacer clic en cualquier tarjeta, aparece el componente de detalle
+## Test 1: Verificar que al hacer clic en cualquier tarjeta, aparece el componente de detalle
 
 ```typescript
 describe('Detalle de Libro', () => {
@@ -76,11 +76,11 @@ describe('Detalle de Libro', () => {
 - `cy.get('.book-detail').should('be.visible');`: Verifica que el componente de detalle tenga la clase `book-detail` y sea visible.
 
 
-### Test 2: Verificar que el componente de detalle muestra la información correcta
+## Test 2: Verificar que el componente de detalle muestra la información correcta
 
 Para la correcta ejecución de esta segunda prueba, es necesario asignarle selectores a los diferentes tags o elementos HTML que componen el archivo 'book-detail.component.html'. Estos selectores son de utilidad para que Cypress pueda saber qué elemento debe buscar y analizar dentro de los snapshot que toma durante las pruebas.
 
-## Explicación de los Selectores Utilizados
+### Explicación de los Selectores Utilizados
 
 Basándonos en el archivo HTML del componente detalle de libro: `book-detail.component.html`, los selectores CSS que se han planteado y añadido son:
 
@@ -116,7 +116,9 @@ En el caso de este tutorial, se añadieron las siguientes clases en el archivo H
 <!-- ... -->
 <dt class="bold">Description</dt>
 <dd class="book-description">{{ bookDetail?.description }}</dd>
+```
 
+### Definición de la segunda prueba
 
 ```typescript
 it('El componente de detalle debe mostrar la información del libro', () => {
@@ -145,14 +147,12 @@ it('El componente de detalle debe mostrar la información del libro', () => {
 });
 ```
 
-**Nota**: Asegúrate de que las clases CSS utilizadas (`.book-title`, `.book-authors`, etc.) coincidan con las de tu componente real. Si no existen, puedes añadir `class` o `data-testid` a los elementos para identificarlos fácilmente en las pruebas.
-
 ### Resultado esperado
 
 Después de ejecutar las pruebas, deberían aparecer como exitosas en la interfaz de Cypress.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/detail_test_results.png" alt="Resultados de las pruebas" width="800"/>
+  <img src="https://github.com/user-attachments/assets/41b15059-bc9f-4e08-a791-7b72c9a8c7d4" alt="Resultados de las pruebas" width="800"/>
   <p><em>Imagen 2. Resultado esperado luego de ejecutar las pruebas del componente de detalle</em></p>
 </div>
 
@@ -199,19 +199,6 @@ describe('Detalle de Libro', () => {
   });
 });
 ```
-
-## Explicación de los Selectores Utilizados
-
-Basándonos en el archivo HTML del componente detalle de libro: `book-detail.component.html`, los selectores CSS que se han utilizado son:
-
-- `.book-detail`: Clase asignada al contenedor principal del componente de detalle.
-- `.book-title`: Elemento que contiene `{{ bookDetail?.name }}`.
-- `.book-authors`: Elementos que contienen los autores del libro.
-- `.book-isbn`: Elemento que contiene `{{ bookDetail?.isbn }}`.
-- `.book-publishing-date`: Elemento que contiene `{{ bookDetail?.publishingDate }}`.
-- `.book-editorial`: Elemento que contiene `{{ bookDetail?.editorial?.name }}`.
-- `.book-description`: Elemento que contiene `{{ bookDetail?.description }}`.
-- `.book-detail img`: La imagen del libro.
 
 ## Ejecución de las Pruebas
 
