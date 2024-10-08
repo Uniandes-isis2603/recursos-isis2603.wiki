@@ -55,7 +55,7 @@ touch cypress/integration/book_list_spec.js
 También se puede crear el archivo de forma manual desde el navegador de carpetas de tu sistema operativo o desde VSCode.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/95bd4f5b-d675-44c2-ae92-b820648225c5" alt="Creation of test file" width="700"/>
+  <img src="https://github.com/user-attachments/assets/95bd4f5b-d675-44c2-ae92-b820648225c5" alt="Creation of test file" width="400"/>
   <p><em>Image 2. Creación del archivo book_list_spec.js y visualización de la organización de carpetas de Cypress</em></p>
 </div>
 
