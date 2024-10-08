@@ -72,11 +72,10 @@ Para editar el test de manera cómoda, es posible hacerlo desde un IDE como Visu
 </div
 
 Al haber completado la prueba y guardado el archivo typescript, al volver a la interfaz gráfica de Cypress, nos daremos cuenta que habrá reconocido, ejecudado la prueba y se podrán ver los resultados. En caso de querer volver a ver la ejecución secuencial de las pruebas, se puede oprimir la tecla R o hacer click sobre el botón de "Run All Tests" en la parte superior de la pantalla.
-
 <br>
 
-Ahora, se presenta la definición y resultado de ejecución de los 3 test propuestos para este tutorial.
 
+Ahora, se presenta la definición y resultado de ejecución de los 3 test propuestos para este tutorial.
 <br>
 
 ### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
