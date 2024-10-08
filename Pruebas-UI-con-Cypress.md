@@ -7,7 +7,7 @@ En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de inter
   <p><em>Image 1. Landing page of the Bookstore App where the book-list component can be seen</em></p>
 </div>
 
-<hr>
+<br>
 
 Cubriremos tres requisitos específicos:
 
