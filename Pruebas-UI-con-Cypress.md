@@ -42,8 +42,9 @@ Cubriremos tres requisitos específicos:
    - `plugins`: Plugins para extender funcionalidades.
    - `support`: Comandos y configuraciones globales.
 
+
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/95bd4f5b-d675-44c2-ae92-b820648225c5" alt="Creation of test file" width="400"/>
+  <img src="https://github.com/user-attachments/assets/5bee5767-ab55-4eb2-8ace-c0eb830a64c1" alt="Creation of test file" width="400"/>
   <p><em>Imagen 2. Visualización de la organización de carpetas de Cypress</em></p>
 </div>
 
