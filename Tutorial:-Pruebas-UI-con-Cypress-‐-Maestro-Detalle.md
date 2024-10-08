@@ -82,7 +82,7 @@ Para la correcta ejecución de esta segunda prueba, es necesario asignarle selec
 
 ### Explicación de los Selectores Utilizados
 
-Basándonos en el archivo HTML del componente detalle de libro: `book-detail.component.html`, los selectores CSS que se han planteado y añadido son:
+Basándonos en el archivo HTML del componente detalle de libro: `book-detail.component.html`, los selectores CSS que se han elegido y añadido son los siguientes:
 
 - `app-book-detail`: Selector general del componente de Detalle de los libros, está definido en 'book-detail.component.ts'.
 - `.book-title`: Elemento que contiene `{{ bookDetail?.name }}`.
