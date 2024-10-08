@@ -201,4 +201,4 @@ Y verifica que los resultados sean todos exitosos.
 ---
 ## Autores
 ### Versión 1: Octubre de 2024
-- Alonso Hernández Tavera (202012367)
+- Alonso Hernández Tavera (f.hernandezt@uniandes.edu.co)
