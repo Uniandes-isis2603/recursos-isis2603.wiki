@@ -1,6 +1,6 @@
 # Tutorial de Pruebas de UI con Cypress en una Aplicación Angular
 
-En este tutorial, aprenderás a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al componente de Listar Libros del proyecto de referencia del curso "Booksotre". 
+En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al componente de Listar Libros del proyecto de referencia del curso "Booksotre". 
 
 Cubriremos tres requisitos específicos:
 
@@ -31,7 +31,7 @@ Cubriremos tres requisitos específicos:
    La carpeta `cypress` contiene:
 
    - `fixtures`: Datos estáticos para utilizar en las pruebas.
-   - `integration` o `e2e`: Lugar donde escribirás tus pruebas.
+   - `integration` o `e2e`: Lugar donde escribiremos las pruebas.
    - `plugins`: Plugins para extender funcionalidades.
    - `support`: Comandos y configuraciones globales.
 
