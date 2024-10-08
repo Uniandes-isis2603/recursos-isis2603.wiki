@@ -78,6 +78,46 @@ describe('Detalle de Libro', () => {
 
 ### Test 2: Verificar que el componente de detalle muestra la información correcta
 
+Para la correcta ejecución de esta segunda prueba, es necesario asignarle selectores a los diferentes tags o elementos HTML que componen el archivo 'book-detail.component.html'. Estos selectores son de utilidad para que Cypress pueda saber qué elemento debe buscar y analizar dentro de los snapshot que toma durante las pruebas.
+
+## Explicación de los Selectores Utilizados
+
+Basándonos en el archivo HTML del componente detalle de libro: `book-detail.component.html`, los selectores CSS que se han planteado y añadido son:
+
+- `app-book-detail`: Selector general del componente de Detalle de los libros, está definido en 'book-detail.component.ts'.
+- `.book-title`: Elemento que contiene `{{ bookDetail?.name }}`.
+- `.book-authors`: Elementos que contienen los autores del libro.
+- `.book-isbn`: Elemento que contiene `{{ bookDetail?.isbn }}`.
+- `.book-publishing-date`: Elemento que contiene `{{ bookDetail?.publishingDate }}`.
+- `.book-editorial`: Elemento que contiene `{{ bookDetail?.editorial?.name }}`.
+- `.book-description`: Elemento que contiene `{{ bookDetail?.description }}`.
+- `.book-detail img`: La imagen del libro.
+
+Si estas clases no existen en tu HTML, puedes agregarlas para identificar los componentes HTML en las pruebas.
+
+En el caso de este tutorial, se añadieron las siguientes clases en el archivo HTML del componente para que actúen como selectores:
+
+```html
+<p class="h3 p-3 book-title">{{ bookDetail?.name }}</p>
+<!-- ... -->
+<dt>Authors</dt>
+<dd class="caption book-authors" *ngFor="let author of bookDetail?.authors">
+  <a routerLink="/authors/{{ author.id }}">{{ author.name }}</a>
+</dd>
+<!-- ... -->
+<dt>ISBN</dt>
+<dd class="book-isbn">{{ bookDetail?.isbn }}</dd>
+<!-- ... -->
+<dt>Publishing Date</dt>
+<dd class="book-publishing-date">{{ bookDetail?.publishingDate }}</dd>
+<!-- ... -->
+<dt class="bold">Editorial</dt>
+<dd class="book-editorial">{{ bookDetail?.editorial?.name }}</dd>
+<!-- ... -->
+<dt class="bold">Description</dt>
+<dd class="book-description">{{ bookDetail?.description }}</dd>
+
+
 ```typescript
 it('El componente de detalle debe mostrar la información del libro', () => {
   cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
