@@ -111,7 +111,7 @@ En el caso de este tutorial, se añadieron las siguientes clases en el archivo H
 <dd class="book-publishing-date">{{ bookDetail?.publishingDate }}</dd>
 <!-- ... -->
 <dt class="bold">Editorial</dt>
-<dd class="book-editorial">{{ bookDetail?.editorial?.name }}</dd>
+<dd class="caption book-editorial">{{ bookDetail?.editorial?.name }}</dd>
 <!-- ... -->
 <dt class="bold">Description</dt>
 <dd class="book-description">{{ bookDetail?.description }}</dd>
@@ -120,30 +120,30 @@ En el caso de este tutorial, se añadieron las siguientes clases en el archivo H
 ### Definición de la segunda prueba
 
 ```typescript
-it('El componente de detalle debe mostrar la información del libro', () => {
-  cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
-
-  // Verificar que el título del libro se muestra
-  cy.get('.book-detail .book-title').should('be.visible').and('not.be.empty');
-
-  // Verificar que los autores se muestran
-  cy.get('.book-detail .book-authors').should('be.visible').and('not.be.empty');
-
-  // Verificar que el ISBN se muestra
-  cy.get('.book-detail .book-isbn').should('be.visible').and('not.be.empty');
-
-  // Verificar que la fecha de publicación se muestra
-  cy.get('.book-detail .book-publishing-date').should('be.visible').and('not.be.empty');
-
-  // Verificar que la editorial se muestra
-  cy.get('.book-detail .book-editorial').should('be.visible').and('not.be.empty');
-
-  // Verificar que la descripción se muestra
-  cy.get('.book-detail .book-description').should('be.visible').and('not.be.empty');
-
-  // Verificar que la imagen del libro se muestra
-  cy.get('.book-detail img').should('be.visible').and('have.attr', 'src').and('not.be.empty');
-});
+  it('El componente de detalle debe mostrar la información del libro', () => {
+    cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
+  
+    // Verificar que el título del libro se muestra
+    cy.get('app-book-detail .book-title').should('be.visible').and('not.be.empty');
+  
+    // Verificar que los autores se muestran
+    cy.get('app-book-detail .book-authors').should('be.visible').and('not.be.empty');
+  
+    // Verificar que el ISBN se muestra
+    cy.get('app-book-detail .book-isbn').should('be.visible').and('not.be.empty');
+  
+    // Verificar que la fecha de publicación se muestra
+    cy.get('app-book-detail .book-publishing-date').should('be.visible').and('not.be.empty');
+  
+    // Verificar que la editorial se muestra
+    cy.get('app-book-detail .book-editorial').should('be.visible').and('not.be.empty');
+  
+    // Verificar que la descripción se muestra
+    cy.get('app-book-detail .book-description').should('be.visible').and('not.be.empty');
+  
+    // Verificar que la imagen del libro se muestra
+    cy.get('app-book-detail img').should('be.visible').and('have.attr', 'src').and('not.be.empty');
+  });
 ```
 
 ### Resultado esperado
@@ -165,36 +165,34 @@ describe('Detalle de Libro', () => {
     cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación
   });
 
-  // Test 1
-  it('Debe mostrar el componente de detalle al hacer clic en una tarjeta de libro', () => {
+  it('Should show detail component when clicking on a book card', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
-    cy.get('.book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
+    cy.get('app-book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
   });
 
-  // Test 2
   it('El componente de detalle debe mostrar la información del libro', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
-
+  
     // Verificar que el título del libro se muestra
-    cy.get('.book-detail .book-title').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-title').should('be.visible').and('not.be.empty');
+  
     // Verificar que los autores se muestran
-    cy.get('.book-detail .book-authors').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-authors').should('be.visible').and('not.be.empty');
+  
     // Verificar que el ISBN se muestra
-    cy.get('.book-detail .book-isbn').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-isbn').should('be.visible').and('not.be.empty');
+  
     // Verificar que la fecha de publicación se muestra
-    cy.get('.book-detail .book-publishing-date').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-publishing-date').should('be.visible').and('not.be.empty');
+  
     // Verificar que la editorial se muestra
-    cy.get('.book-detail .book-editorial').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-editorial').should('be.visible').and('not.be.empty');
+  
     // Verificar que la descripción se muestra
-    cy.get('.book-detail .book-description').should('be.visible').and('not.be.empty');
-
+    cy.get('app-book-detail .book-description').should('be.visible').and('not.be.empty');
+  
     // Verificar que la imagen del libro se muestra
-    cy.get('.book-detail img').should('be.visible').and('have.attr', 'src').and('not.be.empty');
+    cy.get('app-book-detail img').should('be.visible').and('have.attr', 'src').and('not.be.empty');
   });
 });
 ```
