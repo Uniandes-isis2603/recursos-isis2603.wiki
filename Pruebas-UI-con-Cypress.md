@@ -4,7 +4,7 @@ En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de inter
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6792c166-1f45-43f9-8820-34235be3af54" alt="Bookstore app main section" width="700"/>
-  <p><em>Image 1. Landing page of the Bookstore App where the book-list component can be seen</em></p>
+  <p><em>Imagen 1. Página de inicio de la aplicación Bookstore donde se puede ver el componente de listar libros</em></p>
 </div>
 
 <br>
@@ -53,6 +53,11 @@ touch cypress/integration/book_list_spec.js
 ```
 
 También se puede crear el archivo de forma manual desde el navegador de carpetas de tu sistema operativo o desde VSCode.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/95bd4f5b-d675-44c2-ae92-b820648225c5" alt="Creation of test file" width="700"/>
+  <p><em>Image 2. Creación del archivo book_list_spec.js y visualización de la organización de carpetas de Cypress</em></p>
+</div>
 
 
 ### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
