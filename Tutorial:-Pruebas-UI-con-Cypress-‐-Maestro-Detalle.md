@@ -120,7 +120,7 @@ En el caso de este tutorial, se añadieron las siguientes clases en el archivo H
 ### Definición de la segunda prueba
 
 ```typescript
-  it('The detail component should display the book information', () => {
+  it('Should check that the detail component displays the book information', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
   
     // Verificar que el título del libro se muestra
@@ -170,7 +170,7 @@ describe('Book Detail', () => {
     cy.get('app-book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
   });
 
-  it('The detail component should display the book information', () => {
+  it('Should check that the detail component displays the book information', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
   
     // Verificar que el título del libro se muestra
