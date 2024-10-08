@@ -64,6 +64,13 @@ Aparecerá un campo para darle un nombre al archivo de pruebas, en este caso, lo
   <p><em>Imagen 4. Selección del nombre para el nuevo test e2e</em></p>
 </div>
 
+Para editar el test de manera cómoda, es posible hacerlo desde un IDE como Visual Studio Code. La prueba e2e se codifica en lenguaje typescript para luego ser traducida a lenguaje javascript y ejecutada por Cypress en el navegador seleccionado.
+
+![image](https://github.com/user-attachments/assets/0630707a-6ea8-430f-bafb-a9a3510dc454)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0630707a-6ea8-430f-bafb-a9a3510dc454" alt="Creation of test file" width="400"/>
+  <p><em>Imagen 5. Edición del código typescript de la prueba e2e creada en el IDE VSCode</em></p>
+</div
 
 
 ### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
