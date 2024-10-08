@@ -93,9 +93,8 @@ Basándonos en el archivo HTML del componente detalle de libro: `book-detail.com
 - `.book-description`: Elemento que contiene `{{ bookDetail?.description }}`.
 - `.book-detail img`: La imagen del libro.
 
-Si estas clases no existen en tu HTML, puedes agregarlas para identificar los componentes HTML en las pruebas.
 
-En el caso de este tutorial, se añadieron las siguientes clases en el archivo HTML del componente para que actúen como selectores:
+En el caso de este tutorial, se añadieron las siguientes clases en el archivo HTML del componente para asignar los selectores anteriores:
 
 ```html
 <p class="h3 p-3 book-title">{{ bookDetail?.name }}</p>
