@@ -81,7 +81,7 @@ Ahora, se presenta la definición y resultado de ejecución de los 3 test propue
 ## Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
 
 ```javascript
-describe('Lista de Libros', () => {
+describe('Book List', () => {
   beforeEach(() => {
     cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación, donde aparece el component book-list
   });
@@ -108,7 +108,7 @@ Se espera que la prueba en la interfaz de cypress aparezca marcada con color ver
 Importante: Las pruebas deben ir dentro del método 'describe' creado en la primera prueba y en el mismo nivel del método beforeEach() y el test 1.
 
 ```typescript
-it('All cards must have a rendered image', () => {
+it('Should check that all cards have a rendered image', () => {
   cy.get('.book-card img').each(($img) => {
     cy.wrap($img).should('be.visible');
     cy.wrap($img).should('have.attr', 'src').should('not.be.empty');
@@ -128,7 +128,7 @@ Ahora, deben aparecer 2 pruebas exitosas y 0 con fallas en la interfaz de Cypres
 ## Test 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
 
 ```typescript
-it('Each card must show the name of the book and the editorial', () => {
+it('Should check that each card shows the name of the book and the editorial', () => {
   cy.get('.book-card').each(($card) => {
     cy.wrap($card).within(() => {
       cy.get('.card-title').should('be.visible').and('not.be.empty');
