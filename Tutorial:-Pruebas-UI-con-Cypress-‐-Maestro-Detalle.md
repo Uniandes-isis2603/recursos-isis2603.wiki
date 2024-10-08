@@ -51,7 +51,7 @@ Para editar el test de manera cómoda, puedes hacerlo desde un IDE como Visual S
 ## Test 1: Verificar que al hacer clic en cualquier tarjeta, aparece el componente de detalle
 
 ```typescript
-describe('Detalle de Libro', () => {
+describe('Book Detail', () => {
   beforeEach(() => {
     cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación
   });
@@ -120,7 +120,7 @@ En el caso de este tutorial, se añadieron las siguientes clases en el archivo H
 ### Definición de la segunda prueba
 
 ```typescript
-  it('El componente de detalle debe mostrar la información del libro', () => {
+  it('The detail component should display the book information', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
   
     // Verificar que el título del libro se muestra
@@ -160,7 +160,7 @@ Después de ejecutar las pruebas, deberían aparecer como exitosas en la interfa
 El archivo de prueba `book-detail.cy.ts` debería verse de la siguiente forma al final:
 
 ```typescript
-describe('Detalle de Libro', () => {
+describe('Book Detail', () => {
   beforeEach(() => {
     cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación
   });
@@ -170,7 +170,7 @@ describe('Detalle de Libro', () => {
     cy.get('app-book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
   });
 
-  it('El componente de detalle debe mostrar la información del libro', () => {
+  it('The detail component should display the book information', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
   
     // Verificar que el título del libro se muestra
