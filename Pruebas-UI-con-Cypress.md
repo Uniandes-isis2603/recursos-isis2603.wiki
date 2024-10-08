@@ -1,7 +1,3 @@
-Claro, aquí está el mismo tutorial en formato Markdown para que puedas copiar y pegarlo en tu wiki de GitHub:
-
----
-
 # Tutorial de Pruebas de UI con Cypress en una Aplicación Angular
 
 En este tutorial, aprenderás a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en una aplicación de librería donde los usuarios pueden ver una lista de libros con paginación. Cubriremos tres requisitos específicos:
