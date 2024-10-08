@@ -56,6 +56,15 @@ Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando 'npx cy
   <p><em>Imagen 3. Opción para crear un nuevo test e2e</em></p>
 </div>
 
+Aparecerá un campo para darle un nombre al archivo de pruebas, en este caso, lo nombraremos book-list.cy.ts:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ab71ee5e-b05a-4670-9485-a6ee942963cb" alt="Creation of test file" width="400"/>
+  <p><em>Imagen 4. Selección del nombre para el nuevo test e2e</em></p>
+</div>
+
+
+
 ### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
 
 ```javascript
