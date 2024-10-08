@@ -4,7 +4,7 @@ En este tutorial, aprenderemos a utilizar Cypress para realizar pruebas de inter
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/6792c166-1f45-43f9-8820-34235be3af54" alt="Bookstore app main section" width="700"/>
-  <p><em>Landing page of the App</em></p>
+  <p><em>Image 1. Landing page of the App where the book-list component can be seen</em></p>
 </div>
 
 
