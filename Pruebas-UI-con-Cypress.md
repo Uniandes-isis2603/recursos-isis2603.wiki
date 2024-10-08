@@ -1,6 +1,8 @@
 # Tutorial de Pruebas de UI con Cypress en una Aplicación Angular
 
-En este tutorial, aprenderás a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al componente de Listar Libros del proyecto de referencia del curso "Booksotre". Cubriremos tres requisitos específicos:
+En este tutorial, aprenderás a utilizar Cypress para realizar pruebas de interfaz de usuario en una aplicación Angular. Nos enfocaremos en realizar pruebas al componente de Listar Libros del proyecto de referencia del curso "Booksotre". 
+
+Cubriremos tres requisitos específicos:
 
 1. Verificar que el número de tarjetas renderizadas es el correcto.
 2. Comprobar que todas las tarjetas tienen su imagen renderizada.
