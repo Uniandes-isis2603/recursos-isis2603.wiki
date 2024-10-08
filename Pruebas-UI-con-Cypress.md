@@ -39,9 +39,14 @@ Cubriremos tres requisitos específicos:
 
 Crearemos un archivo de prueba llamado `book_list_spec.js` en la carpeta `cypress/integration` o `cypress/e2e` (dependiendo de la versión de Cypress que se tenga instalada).
 
+Con el siguiente comando, se puede crear ese archivo desde una terminal de comandos.
+
 ```bash
 touch cypress/integration/book_list_spec.js
 ```
+
+También se puede crear el archivo de forma manual desde el navegador de carpetas de tu sistema operativo o desde VSCode.
+
 
 ### 1. Verificar el Número Correcto de Tarjetas Renderizadas
 
