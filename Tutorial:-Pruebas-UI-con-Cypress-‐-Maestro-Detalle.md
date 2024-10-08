@@ -17,7 +17,7 @@ Cubriremos dos requisitos específicos:
 - Tener instalados **Node.js** y **npm**.
 - Haber clonado localmente los repositorios de **backend** y **frontend** de la aplicación Bookstore.
 - Haber ejecutado `npm install cypress` en una terminal de comandos dentro del proyecto frontend.
-- Haber configurado Cypress en el proyecto (si no lo has hecho, sigue el tutorial anterior).
+- Haber configurado Cypress en el proyecto (si no lo has hecho, sigue el [Tutorial de Pruebas con Cypress para el Componente Listar Books](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Tutorial:-Pruebas-UI-con-Cypress-%E2%80%90-Listar)).
 
 ## Configuración Inicial de Cypress
 
