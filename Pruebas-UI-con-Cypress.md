@@ -122,12 +122,7 @@ npx cypress run
 ## Recursos Adicionales
 
 - [Documentación Oficial de Cypress](https://docs.cypress.io/)
-- [Cypress para Aplicaciones Angular](https://docs.cypress.io/guides/end-to-end-testing/framework-configuration#Angular-CLI)
+- [Cypress para Aplicaciones Angular](https://docs.cypress.io/guides/component-testing/angular/overview)
 
-## Conclusión
-
-Has aprendido cómo implementar pruebas básicas de interfaz de usuario con Cypress en una aplicación Angular. Estas pruebas aseguran que la lista de libros se renderiza correctamente, que las imágenes se muestran y que la información esencial de cada libro está presente.
-
-¡Feliz codificación!
 
 ---
