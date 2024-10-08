@@ -65,7 +65,7 @@ describe('Detalle de Libro', () => {
 
 **Explicación**:
 
-- `cy.get('.book-card img').first().click();`: Selecciona la imagen de la primera tarjeta de libro y simula un clic (según tu HTML, el evento `click` está en la imagen).
+- `cy.get('.book-card img').first().click();`: Selecciona la imagen de la primera tarjeta de libro y simula un clic (según el HTML del componente Detalle, el evento `click` está en la imagen de la tarjeta).
 - `cy.get('.book-detail').should('be.visible');`: Verifica que el componente de detalle tenga la clase `book-detail` y sea visible.
 
 ### Test 2: Verificar que el componente de detalle muestra la información correcta
