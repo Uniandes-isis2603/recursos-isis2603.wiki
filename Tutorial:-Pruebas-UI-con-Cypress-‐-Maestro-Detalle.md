@@ -56,12 +56,20 @@ describe('Detalle de Libro', () => {
     cy.visit('http://localhost:4200/'); // Ruta principal de la aplicación
   });
 
-  it('Debe mostrar el componente de detalle al hacer clic en una tarjeta de libro', () => {
+  it('Should show detail component when clicking on a book card', () => {
     cy.get('.book-card img').first().click(); // Hacer clic en la primera tarjeta de libro
-    cy.get('.book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
+    cy.get('app-book-detail').should('be.visible'); // Verificar que el componente de detalle es visible
   });
 });
 ```
+
+### Resultado esperado
+
+![image](https://github.com/user-attachments/assets/28bc6fa6-3135-4aa6-8273-85769c318767)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/28bc6fa6-3135-4aa6-8273-85769c318767" alt="Detalle del Libro" width="700"/>
+  <p><em>Imagen 2. Resultado esperado después de la ejecución de la primera prueba en Cypress</em></p>
+</div>
 
 **Explicación**:
 
