@@ -42,7 +42,7 @@ Cubriremos dos requisitos específicos:
 
 ## Codificación de las Pruebas
 
-Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando `npx cypress open`, selecciona la opción de "E2E Testing" y luego la opción de "Crear nuevo spec".
+Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando `npx cypress open`, selecciona la opción de "E2E Testing" y luego la opción de "Crear nuevo spec" (si necesitas mayor claridad en este paso, revisa el [Tutorial de Pruebas con Cypress para el Componente Listar Books](https://github.com/Uniandes-isis2603/recursos-isis2603/wiki/Tutorial:-Pruebas-UI-con-Cypress-%E2%80%90-Listar)).
 
 Asigna al archivo el nombre `book-detail.cy.ts`.
 
