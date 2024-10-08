@@ -97,7 +97,7 @@ describe('Lista de Libros', () => {
 ## Resultado de ejecución
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/b2710b62-695e-4c72-ab43-e3a64fa9e293" alt="Creation of test file" width="600"/>
+  <img src="https://github.com/user-attachments/assets/b2710b62-695e-4c72-ab43-e3a64fa9e293" alt="Creation of test file" width="800"/>
   <p><em>Imagen 6. Resultado esperado luego de ejecutar la primera prueba</em></p>
 </div
 
