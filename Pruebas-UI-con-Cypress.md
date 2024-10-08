@@ -113,13 +113,13 @@ Para ejecutar las pruebas en modo headless (sin interfaz gráfica), ejecuta en u
 npx cypress run
 ```
 
-## Capacidades Adicionales
+## Opciones por Explorar
 
 - **Uso de Fixtures**: Si se desea simular datos o respuestas de API, es posible utilizar fixtures para proporcionar datos estáticos a tus pruebas.
 - **Comandos Personalizados**: Se pueden crear comandos personalizados en `cypress/support/commands.js` para reutilizar código común.
 - **Esperas y Sincronización**: Cypress maneja automáticamente las esperas, pero si es necesario esperar por solicitudes o elementos específicos, utiliza `cy.wait()` y `cy.intercept()`.
 
-## Recursos
+## Recursos Adicionales
 
 - [Documentación Oficial de Cypress](https://docs.cypress.io/)
 - [Cypress para Aplicaciones Angular](https://docs.cypress.io/guides/end-to-end-testing/framework-configuration#Angular-CLI)
