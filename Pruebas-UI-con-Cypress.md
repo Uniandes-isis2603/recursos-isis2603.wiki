@@ -44,7 +44,7 @@ Cubriremos tres requisitos específicos:
 
 ## Codificación de las Pruebas
 
-Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando 'npx cypress open', dirijámonos a la opción de 'create new spec'
+Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando 'npx cypress open', hay que seleccionar la opción de "Pruebas e2e" y luego, la opción de 'create new spec', como en la siguiente imagen.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/8a43bec4-5715-464d-8996-9a06d93d0f58" alt="Creation of test file" width="400"/>
