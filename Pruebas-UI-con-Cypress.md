@@ -44,19 +44,18 @@ Cubriremos tres requisitos específicos:
 
 ## Codificación de las Pruebas
 
-Crearemos un archivo de prueba llamado `book_list_spec.js` en la carpeta `cypress/integration` o `cypress/e2e` (dependiendo de la versión de Cypress que se tenga instalada).
+Para crear un nuevo archivo de pruebas e2e, luego de ejecutar el comando 'npx cypress open', dirijámonos a la opción de 'create new spec'
 
-Con el siguiente comando, se puede crear ese archivo desde una terminal de comandos.
-
-```bash
-touch cypress/integration/book_list_spec.js
-```
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/8a43bec4-5715-464d-8996-9a06d93d0f58" alt="Creation of test file" width="400"/>
+  <p><em>Image 2. Opción para crear un nuevo test e2e</em></p>
+</div>
 
 También se puede crear el archivo de forma manual desde el navegador de carpetas de tu sistema operativo o desde VSCode.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/95bd4f5b-d675-44c2-ae92-b820648225c5" alt="Creation of test file" width="400"/>
-  <p><em>Image 2. Creación del archivo book_list_spec.js y visualización de la organización de carpetas de Cypress</em></p>
+  <p><em>Image 2. Visualización de la organización de carpetas de Cypress</em></p>
 </div>
 
 
