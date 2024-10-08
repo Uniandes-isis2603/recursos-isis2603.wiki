@@ -11,8 +11,8 @@ Cubriremos tres requisitos específicos:
 ## Prerrequisitos
 
 - Tener instalados **Node.js** y **npm**.
-- Haber clonado los repositorios de **backend** y **frontend** de la aplicación.
-- Haber ejecutado `npm install cypress` en el proyecto frontend.
+- Haber clonado localmente los repositorios de **backend** y **frontend** de la aplicación Bookstore.
+- Haber ejecutado `npm install cypress` en una terminal de comandos dentro del proyecto frontend.
 
 ## Configuración Inicial de Cypress
 
