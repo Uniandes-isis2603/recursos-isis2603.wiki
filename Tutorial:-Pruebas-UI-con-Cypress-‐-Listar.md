@@ -78,7 +78,7 @@ Al haber completado la prueba y guardado el archivo typescript, al volver a la i
 Ahora, se presenta la definición y resultado de ejecución de los 3 test propuestos para este tutorial.
 <br>
 
-### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
+## Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
 
 ```javascript
 describe('Lista de Libros', () => {
@@ -103,7 +103,7 @@ describe('Lista de Libros', () => {
 
 Se espera que la prueba en la interfaz de cypress aparezca marcada con color verde, lo cual significa que se ejecutó correctamente y el resultado fue el esperado. Además, es necesario comprobar que en la parte superior de la pantalla, arriba del nombre del archivo de prueba, aparezcan 0 tests con fallas (al lado del ícono rojo en forma de X).
 
-### Test 2. Comprobar que Todas las Tarjetas Tienen su Imagen Renderizada
+## Test 2. Comprobar que Todas las Tarjetas Tienen su Imagen Renderizada
 
 Importante: Las pruebas deben ir dentro del método 'describe' creado en la primera prueba y en el mismo nivel del método beforeEach() y el test 1.
 
@@ -125,7 +125,7 @@ it('All cards must have a rendered image', () => {
 
 Ahora, deben aparecer 2 pruebas exitosas y 0 con fallas en la interfaz de Cypress.
 
-### Test 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
+## Test 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
 
 ```typescript
 it('Each card must show the name of the book and the editorial', () => {
