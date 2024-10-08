@@ -119,7 +119,7 @@ it('All cards must have a rendered image', () => {
 ### Resultado esperado
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/e547a64e-1f3b-4c1a-96f3-be606e8c9fb7" alt="Creation of test file" width="800"/>
+  <img src="https://github.com/user-attachments/assets/e547a64e-1f3b-4c1a-96f3-be606e8c9fb7" alt="Creation of test file" width="700"/>
   <p><em>Imagen 7. Resultado esperado luego de ejecutar la segunda prueba</em></p>
 </div
 
@@ -141,7 +141,7 @@ it('Each card must show the name of the book and the editorial', () => {
 ### Resultado esperado
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/d604570e-ae7a-4933-941e-c47bd3401aee" alt="Creation of test file" width="800"/>
+  <img src="https://github.com/user-attachments/assets/d604570e-ae7a-4933-941e-c47bd3401aee" alt="Creation of test file" width="400"/>
   <p><em>Imagen 8. Resultado esperado luego de ejecutar la tercera prueba</em></p>
 </div
 
@@ -196,17 +196,21 @@ Es importante asegurarse de que estos selectores coinciden con el HTML real del 
 
 ## Ejecución de las Pruebas
 
-Para ejecutar las pruebas en modo interactivo (con la interfaz gráfica de Cypress), ejecuta en una terminal:
+Para ejecutar las pruebas en modo interactivo, como se mostró a lo largo del tutorial (con la interfaz gráfica de Cypress), ejecuta en una terminal:
 
 ```bash
 npx cypress open
 ```
+
+y sigue los pasos dados anteriormente.
 
 Para ejecutar las pruebas en modo headless (sin interfaz gráfica), ejecuta en una terminal:
 
 ```bash
 npx cypress run
 ```
+
+Y verifica que los resultados sean todos exitosos.
 
 ## Opciones por Explorar
 
