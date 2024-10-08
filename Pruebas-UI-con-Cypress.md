@@ -48,26 +48,26 @@ touch cypress/integration/book_list_spec.js
 También se puede crear el archivo de forma manual desde el navegador de carpetas de tu sistema operativo o desde VSCode.
 
 
-### 1. Verificar el Número Correcto de Tarjetas Renderizadas
+### Test 1. Verificar el Número Correcto de Tarjetas Renderizadas
 
 ```javascript
 describe('Lista de Libros', () => {
   beforeEach(() => {
-    cy.visit('/books/list'); // Asegúrate de que esta ruta es correcta
+    cy.visit('/'); // Ruta principal de la aplicación, donde aparece el component book-list
   });
 
-  it('Debe mostrar el número correcto de tarjetas de libros', () => {
-    cy.get('.book-card').should('have.length', NUMERO_ESPERADO_DE_LIBROS);
+  it('Must display the correct number of book cards', () => {
+    cy.get('.book-card').should('have.length', 10);
   });
 });
 ```
 
-**Nota**: Reemplaza `NUMERO_ESPERADO_DE_LIBROS` con el número que esperas ver. Si el número puede variar, considera obtenerlo dinámicamente de una API o fixture.
+**Nota**: En este caso, se considera que hay un total de 10 libros con sus imágenes respectivas e información básica en la vista principal de la aplicación.
 
-### 2. Comprobar que Todas las Tarjetas Tienen su Imagen Renderizada
+### Test 2. Comprobar que Todas las Tarjetas Tienen su Imagen Renderizada
 
 ```javascript
-it('Todas las tarjetas deben tener una imagen', () => {
+it('All cards must have a rendered image', () => {
   cy.get('.book-card img').each(($img) => {
     cy.wrap($img).should('be.visible');
     cy.wrap($img).should('have.attr', 'src').should('not.be.empty');
@@ -75,10 +75,10 @@ it('Todas las tarjetas deben tener una imagen', () => {
 });
 ```
 
-### 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
+### Test 3. Verificar que se Muestran el Nombre del Libro y el Nombre de la Editorial
 
 ```javascript
-it('Cada tarjeta debe mostrar el nombre del libro y la editorial', () => {
+it('Each card must show the name of the book and the editorial', () => {
   cy.get('.book-card').each(($card) => {
     cy.wrap($card).within(() => {
       cy.get('.card-title').should('be.visible').and('not.be.empty');
@@ -90,34 +90,34 @@ it('Cada tarjeta debe mostrar el nombre del libro y la editorial', () => {
 
 ## Explicación de los Selectores Utilizados
 
-Basándonos en tu `book-list.component.html`, los selectores CSS que hemos utilizado son:
+Basándonos en el archivo HTML del componente book-list: `book-list.component.html`, los selectores CSS que se han utilizado son:
 
 - `.book-card`: Clase asignada a cada tarjeta de libro.
 - `.book-card img`: La imagen dentro de cada tarjeta.
-- `.card-title`: El elemento que contiene `{{ book.name }}`.
-- `.card-text`: El elemento que contiene `{{ book.editorial.name }}`.
+- `.card-title`: El elemento que contiene el atributo `{{ book.name }}`.
+- `.card-text`: El elemento que contiene el atributo `{{ book.editorial.name }}`.
 
-Asegúrate de que estos selectores coincidan con tu HTML real. Si las clases o estructuras son diferentes, ajusta los selectores en consecuencia.
+Es importante asegurarse de que estos selectores coinciden con el HTML real del componente. Si las clases o estructuras son diferentes, ajusta los selectores en consecuencia (en otros proyectos donde vayas a aplicar las pruebas).
 
-## Ejecutando las Pruebas
+## Ejecución de las Pruebas
 
-Para ejecutar las pruebas en modo interactivo:
+Para ejecutar las pruebas en modo interactivo (con la interfaz gráfica de Cypress), ejecuta en una terminal:
 
 ```bash
 npx cypress open
 ```
 
-Para ejecutar las pruebas en modo headless (sin interfaz gráfica):
+Para ejecutar las pruebas en modo headless (sin interfaz gráfica), ejecuta en una terminal:
 
 ```bash
 npx cypress run
 ```
 
-## Consejos Adicionales
+## Capacidades Adicionales
 
-- **Uso de Fixtures**: Si deseas simular datos o respuestas de API, puedes utilizar fixtures para proporcionar datos estáticos a tus pruebas.
-- **Comandos Personalizados**: Puedes crear comandos personalizados en `cypress/support/commands.js` para reutilizar código común.
-- **Esperas y Sincronización**: Cypress maneja automáticamente las esperas, pero si necesitas esperar por solicitudes o elementos específicos, utiliza `cy.wait()` y `cy.intercept()`.
+- **Uso de Fixtures**: Si se desea simular datos o respuestas de API, es posible utilizar fixtures para proporcionar datos estáticos a tus pruebas.
+- **Comandos Personalizados**: Se pueden crear comandos personalizados en `cypress/support/commands.js` para reutilizar código común.
+- **Esperas y Sincronización**: Cypress maneja automáticamente las esperas, pero si es necesario esperar por solicitudes o elementos específicos, utiliza `cy.wait()` y `cy.intercept()`.
 
 ## Recursos
 
