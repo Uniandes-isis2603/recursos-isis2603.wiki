@@ -197,3 +197,8 @@ Y verifica que los resultados sean todos exitosos.
 ---
 
 ¡Con esto, has aprendido cómo implementar pruebas básicas para el componente de detalle de libro en tu aplicación Angular utilizando Cypress! Estas pruebas aseguran que el componente de detalle se muestra correctamente y que toda la información esencial del libro está presente. Recuerda revisar también el tutorial de pruebas con Cypress para el componente de Listar Libros, el cual se encuentra en la wiki del curso.
+
+---
+## Autores
+### Versión 1: Octubre de 2024
+- Alonso Hernández Tavera (202012367)
