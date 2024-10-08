@@ -223,5 +223,7 @@ Y verifica que los resultados sean todos exitosos.
 - [Documentación Oficial de Cypress](https://docs.cypress.io/)
 - [Cypress para Aplicaciones Angular](https://docs.cypress.io/guides/component-testing/angular/overview)
 
-
 ---
+## Autores
+### Versión 1: Octubre de 2024
+- Alonso Hernández Tavera (f.hernandezt@uniandes.edu.co)
