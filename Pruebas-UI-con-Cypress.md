@@ -37,7 +37,7 @@ Cubriremos tres requisitos específicos:
 
 ## Codificación de las Pruebas
 
-Crearemos un archivo de prueba llamado `book_list_spec.js` en la carpeta `cypress/integration` o `cypress/e2e` (dependiendo de tu versión de Cypress).
+Crearemos un archivo de prueba llamado `book_list_spec.js` en la carpeta `cypress/integration` o `cypress/e2e` (dependiendo de la versión de Cypress que se tenga instalada).
 
 ```bash
 touch cypress/integration/book_list_spec.js
