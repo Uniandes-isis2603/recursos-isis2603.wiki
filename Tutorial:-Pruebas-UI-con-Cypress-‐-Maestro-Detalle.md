@@ -165,26 +165,6 @@ Basándonos en el archivo HTML del componente detalle de libro: `book-detail.com
 - `.book-description`: Elemento que contiene `{{ bookDetail?.description }}`.
 - `.book-detail img`: La imagen del libro.
 
-Si estas clases no existen en tu HTML, puedes agregarlas o utilizar atributos como `data-testid` para identificarlos en las pruebas.
-
-Por ejemplo, en tu `book-detail.component.html`, podrías agregar:
-
-```html
-<p class="h3 p-3 book-title">{{ bookDetail?.name }}</p>
-<!-- ... -->
-<dt>ISBN</dt>
-<dd class="book-isbn">{{ bookDetail?.isbn }}</dd>
-<!-- ... -->
-<dt>Publishing Date</dt>
-<dd class="book-publishing-date">{{ bookDetail?.publishingDate }}</dd>
-<!-- ... -->
-<dt class="bold">Editorial</dt>
-<dd class="book-editorial">{{ bookDetail?.editorial?.name }}</dd>
-<!-- ... -->
-<dt class="bold">Description</dt>
-<dd class="book-description">{{ bookDetail?.description }}</dd>
-```
-
 ## Ejecución de las Pruebas
 
 Para ejecutar las pruebas en modo interactivo, como se mostró a lo largo del tutorial (con la interfaz gráfica de Cypress), ejecuta en una terminal:
@@ -216,6 +196,4 @@ Y verifica que los resultados sean todos exitosos.
 
 ---
 
-¡Con esto, has aprendido cómo implementar pruebas básicas para el componente de detalle de libro en tu aplicación Angular utilizando Cypress! Estas pruebas aseguran que el componente de detalle se muestra correctamente y que toda la información esencial del libro está presente.
-
-¡Feliz codificación!
+¡Con esto, has aprendido cómo implementar pruebas básicas para el componente de detalle de libro en tu aplicación Angular utilizando Cypress! Estas pruebas aseguran que el componente de detalle se muestra correctamente y que toda la información esencial del libro está presente. Recuerda revisar también el tutorial de pruebas con Cypress para el componente de Listar Libros, el cual se encuentra en la wiki del curso.
