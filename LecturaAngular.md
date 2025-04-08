@@ -120,6 +120,11 @@ export class AppComponent { }
 #  ![](https://i.imgur.com/TxMjTBf.png) <a id="2crear"></a> Crear una aplicación Angular
 
 En el siguiente vídeo creamos una aplicación Angular en VSCode y explicamos su estructura. Esta aplicación por defecto tiene un módulo, el principal llamado `AppModule`.
+
+|-----|
+|`ng new nombre delaaplicacion --no-standalone`|
+|La opción `--no-standalone` es muy importante para que la apliación tenga módulos. Por defecto la aplicación se creará solo con componentes.|
+
 El módulo `AppModule` es cargado desde el código en el archivo main.ts. Ese módulo declara y exporta el  componentes `AppComponent`.
 
 El componente `AppComponent` tiene definido un selector llamado `app-root`. Este selector es utilizado desde el `index.html`. El código en el template asociado con el componente es el que va a remplazar esta directiva.
