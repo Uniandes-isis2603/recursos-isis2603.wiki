@@ -13,8 +13,8 @@
 * [Pruebas en Angular](https://uniandes.sharepoint.com/:v:/s/isis_csw/Eb3DfgKOI0xGqDB4n1UuWAABFxowGXzV0wfyQs7OsU34Lw)
 
 ## Tutoriales
-* [Crear una aplicación vacía en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Aplicacion_Vacia/index.html#0)
-* [Crear una aplicación básica en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Aplicacion_Basica/index.html#0) 
+* [Crear una aplicación vacía en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Aplicacion_Vacia_202520/#0)
+* [Crear una aplicación básica en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Aplicacion_Basica_202520/#0) 
 * [Listar books](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Listar/index.html#0)
 * [Maestro/Detalle en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Maestro_Detalle/index.html#0)
 * [Rutas en Angular](https://misovirtual.virtual.uniandes.edu.co/codelabs/ISIS2603_Angular_Routing/index.html#0) 
