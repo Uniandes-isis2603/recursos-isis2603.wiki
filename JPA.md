@@ -7,7 +7,7 @@
   * [Anotaciones básicas para definir las Entidades](12anotaciones)
 * [Acceso a la base de datos utilizando JPA.](2acceso)
   * [Contexto de Persistencia y ciclo de vida de las entidades](23contexto)
-* [Referencias y material complementario ](24referencias) 
+* [JPA interactivo ](https://Uniandes-isis2603/recursos-isis2603/jpa_V2_gemini.html) 
 
 
 ## ![](https://i.imgur.com/SGWYM1c.png) <a id="1Intro"></a>Introducción
