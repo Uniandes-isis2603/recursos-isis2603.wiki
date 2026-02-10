@@ -2,7 +2,7 @@
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1capa"></a>La capa de lógica
 
-* [Arquitectura por capas](https://uniandes-isis2603.github.io/recursos-isis2603//layered-arch-tutorial.html)
+* [Arquitectura por capas](https://uniandes-isis2603.github.io/recursos-isis2603/layered-arch-tutorial.html)
 * [Introducción capa de lógica](#1Intro)
 * [La capa de lógica en nuestros proyectos](#12logica)
 * [Inyección de Dependencias](#2inyeccion)
