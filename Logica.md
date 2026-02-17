@@ -2,7 +2,11 @@
 
 # ![](https://i.imgur.com/TxMjTBf.png) <a id="1capa"></a>La capa de lógica
 
+
 * [Arquitectura por capas](https://uniandes-isis2603.github.io/recursos-isis2603/layered-arch-tutorial.html)
+* [Capa de lógica de negocio](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/docs/capa-logica-negocio.html)
+* [Pruebas de la de lógica de negocio](https://github.com/Uniandes-isis2603/recursos-isis2603/blob/master/docs/capa-logica-negocio-pruebas.html)
+
 * [Introducción capa de lógica](#1Intro)
 * [La capa de lógica en nuestros proyectos](#12logica)
 * [Inyección de Dependencias](#2inyeccion)
