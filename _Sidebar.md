@@ -1,6 +1,6 @@
 ## Recursos Interactivos
 
-* [Artefactos interactivos](https://uniandes-isis2603.github.io/recursos-isis2603/)
+* [**Nuevo** Recursos interactivos](https://uniandes-isis2603.github.io/recursos-isis2603/)
 
 
 ## Ambiente de desarrollo
